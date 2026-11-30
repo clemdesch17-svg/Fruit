@@ -76,7 +76,7 @@ def _morceaux(repliques, mots, d):
             groupes.append(cur)
             cur = []
         cur.append(i)
-        if len(cur) == 3 or j[-1] in ".?!,…" or (len(cur) == 2 and len(j) > 7):
+        if len(cur) == 2 or j[-1] in ".?!,…" or len(j) > 7:
             groupes.append(cur)
             cur = []
     if cur:
@@ -95,8 +95,8 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None):
     styles = []
     for pid, p in bib["personnages"].items():
         # gros texte style TikTok, couleur du personnage, contour noir épais, au tiers bas
-        styles.append(f"Style: {pid},{POLICE},86,{_ass_couleur(p['couleur'])},&H00FFFFFF,&H00000000,"
-                      "&H80000000,-1,0,0,0,100,100,0,0,1,8,3,2,70,70,520,1")
+        styles.append(f"Style: {pid},{POLICE},96,&H00FFFFFF,&H00FFFFFF,&H00000000,"
+                      "&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,70,70,560,1")
     styles.append(f"Style: ecran,{POLICE},56,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,-1,0,0,0,"
                   "100,100,0,0,3,14,0,8,80,80,380,1")
     ev, t = [], 0.0
@@ -137,8 +137,8 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
             # le dernier plan garde sa fin (réaction / cliffhanger avant la carte « Abonne-toi »)
             b = d0 if (not couper or k == len(plans) - 1) else min(d0, max(m[-1][2] + 0.25, a + 2.5))
             m = [[w, s0 - a, s1 - a] for w, s0, s1 in m]
-        else:   # plan muet : on le garde entier
-            a, b = 0.0, d0
+        else:   # plan muet (plan de coupe / insert) : on garde `garder` secondes (défaut : tout)
+            a, b = 0.0, min(d0, float(p.get("garder", d0)))
         fenetres.append((a, b))
         mots_par_plan.append(m)
     # 1) normaliser chaque clip (1080x1920, 30 i/s, audio stéréo 48 kHz, silence si absent)
@@ -182,7 +182,8 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
         fin1, fin2 = "ABONNE-TOI ET LIKE", "POUR LA SAISON 2 !"
     police = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     # pas de « Partie N » au début : il est dans la description et la miniature TikTok
-    vf = (f"ass='{ass}',"
+    vf = ("eq=contrast=1.07:saturation=1.15:gamma=0.98,unsharp=5:5:0.7:5:5:0.0,"
+          f"ass='{ass}',"
           # fin : appel à s'abonner pour la partie suivante
           f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gte(t,{debut_carte})',"
           f"drawtext=fontfile={police}:text='{fin1}':fontcolor=white:fontsize=80:borderw=7:"
@@ -194,8 +195,10 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
     if musique:
         cmd += ["-stream_loop", "-1", "-i", musique, "-filter_complex",
                 f"[1:a]volume=0.18,afade=t=out:st={max(0, total - 2)}:d=2[m];"
-                "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                "[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
                 "-map", "0:v", "-map", "[a]"]
+    if not musique:
+        cmd += ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11"]
     cmd += ["-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", sortie]
     subprocess.run(cmd, check=True)

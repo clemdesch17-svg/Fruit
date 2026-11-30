@@ -38,3 +38,11 @@ But : que le spectateur ait l'impression de regarder une série, pas une suite d
 - Coupe juste avant la première parole et 0,25 s après la dernière (ça enchaîne).
 - Le dernier plan garde sa fin (réaction), puis carte « Abonne-toi et like pour la Partie N+1 ».
 - Sous-titres 2-3 mots synchronisés, couleur par personnage.
+
+## Niveau « film » (analyse d'un compte de référence, 30/11/2026)
+- **Rythme** : un plan toutes les 1,5-2,5 s (≈ 25-30 plans/minute), encore plus vite pendant l'action. Notre base : 10 clips dialogués + **4 à 6 plans de coupe muets** (inserts : mains, objets, regards, décor) gardés 1,5-2 s chacun au montage (`garder: 2` dans prod-partie-N.md).
+- **Variété** : plan large d'établissement → action → réaction en très gros plan (visage qui crie, yeux) → insert détail → contre-plongée héroïque → ralenti sur le moment fort.
+- **Peu de mots, beaucoup d'images** : les répliques sont courtes et l'image raconte le reste.
+- **Sous-titres** : 1-2 mots à la fois, très gros, blancs, contour noir (fait par le montage).
+- **Son** : musique de tension en fond + impacts (coups, whoosh) + voix normalisées à -14 LUFS (fait par le montage ; la musique se dépose en `series/<titre>/musique.mp3` ou s'ajoute dans TikTok).
+- **Image** : étalonnage commun (contraste, saturation) + netteté (fait par le montage).

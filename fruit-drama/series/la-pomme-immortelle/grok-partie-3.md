@@ -6,15 +6,15 @@
 
 **Montage :** coupe sèche entre tous les plans (pas de « Précédemment », pas de flash). JOUR 5 / 7 sur les plans 1-9, JOUR 6 / 7 sur les plans 10-18 (au montage, jamais dans les prompts).
 
-## PLAN 1 — PLAN DE COUPE (hook : le filet tombe, ralenti) — image P_golda_ananas
+## PLAN 1 — DIALOGUE (hook : le filet tombe, ralenti) — image P_golda_ananas
 ```
 Pixar-style 3D animation, vertical 9:16, cinematic lighting, glossy realistic fruit skin, expressive big eyes. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a wide establishing shot of the night aisle with Golda large in the foreground and Ananas Jo half hidden in the shadows behind her, then slow motion as a huge rope fishing net unfolds from the ceiling and falls over Golda, the camera tilting down with the net.
 Setting: a supermarket fruit aisle at night, lights dimmed, cool blue moonlight through high windows, neon price signs glowing, wooden fruit crates and shelves. Fixed palette: deep night blue and silver moonlight with pink and green neon accents, wet reflections on the tiled floor.
 Characters from the image: Golda, the golden apple woman (glossy golden-yellow apple head and body, short brown stem with one green leaf, amber eyes, long cream vintage lace dress, glowing gold apple-seed pendant) and Ananas Jo, the pineapple man (tall golden pineapple head with a spiky green crown, black sunglasses, muscular, black tank top, camo cargo pants, gold chain). They keep their fruit heads the whole time, never human, no morphing.
 Golda looks up in surprise as the big net drops softly over her in slow motion, neon light flickering through the ropes; Ananas Jo, behind her, holds the rope of the net. Comic surprise, no violence, nothing hurts.
-No dialogue.
-Sound: quiet night ambience, fridge hum and neon buzzing; a loud cinematic whoosh as the net falls in slow motion; a soft comic rope "flump" when it lands on her; a deep heavy boom at the very end.
+They talk from the first second: Golda, low velvety young female voice, panicked for the first time (very different from the other characters): "Lâchez-moi ! Kiwo !" Ananas Jo, extremely deep booming slow male voice, gentle and a bit dumb, like a big bear (very different from the other characters), almost apologetic: "Pardon, madame… ordre du patron." All in French. Only these lines of dialogue, no other words.
+Sound: quiet night ambience, fridge hum and neon buzzing; a loud cinematic whoosh as the net falls in slow motion; a soft comic rope "flump" when it lands on her; a deep heavy boom at the very end. Sound effects under the dialogue, voices stay clear.
 No subtitles, no music.
 ```
 

@@ -7,7 +7,7 @@
 partie: 3
 total: 4
 plans:
-  - {n: 1, duree: 6, decor: rayon_nuit, persos: [golda, ananas], image: "", video: "", repliques: [], garder: 2}
+  - {n: 1, duree: 6, decor: rayon_nuit, persos: [golda, ananas], image: "", video: "", repliques: [{perso: golda, texte: "Lâchez-moi ! Kiwo !"}, {perso: ananas, texte: "Pardon, madame… ordre du patron."}]}
   - {n: 2, duree: 6, decor: rayon_nuit, persos: [golda, ananas], image: "", video: "", repliques: [{perso: golda, texte: "Lâchez-moi ! Au secours !"}, {perso: ananas, texte: "Pardon madame… c'est le travail."}, {perso: golda, texte: "Vous êtes sérieux ?!"}, {perso: ananas, texte: "Le patron est pas gentil."}]}
   - {n: 3, duree: 6, decor: rayon_nuit, persos: [ananas], image: "", video: "", repliques: [], garder: 2}
   - {n: 4, duree: 6, decor: rayon_nuit, persos: [kiwo, clementine], image: "", video: "", repliques: [{perso: kiwo, texte: "Ils ont pris Golda !"}, {perso: clementine, texte: "J'hallucine ! Qui ça ?"}, {perso: kiwo, texte: "L'ananas à lunettes !"}, {perso: clementine, texte: "Ok. Mission sauvetage. Maintenant."}]}

@@ -37,3 +37,5 @@ Réécrit seulement ce plan : action simplifiée, cadrage plus serré, une émot
 - `fruit-drama-jeu-et-voix` : caractères, signatures vocales, dialogues remplis, émotion juste, réactions.
 - `fruit-drama-decors-ambiance` : décors fixes, figurants qui réagissent, lumière, sons d'ambiance.
 - `fruit-drama-plans-par-genre` : recettes de plans selon le genre (romance, comédie, drame, thriller, action/bagarre, fantastique, horreur, télé-réalité) + plans de coupe.
+- `fruit-drama-effets-sonores` : ligne Sound: détaillée (ambiance + bruitages + accent), placée dans le temps.
+- `fruit-drama-look-cinema` : bloc look cinéma, palette par décor, très gros plans d'émotion, plans de coupe, « Précédemment » (--precedemment) et transitions flash.

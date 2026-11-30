@@ -90,7 +90,7 @@ def _morceaux(repliques, mots, d):
     return out
 
 
-def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None):
+def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None, decalage=0.0):
     mots_par_plan = mots_par_plan or [None] * len(plans)
     styles = []
     for pid, p in bib["personnages"].items():
@@ -99,7 +99,7 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None):
                       "&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,70,70,560,1")
     styles.append(f"Style: ecran,{POLICE},56,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,-1,0,0,0,"
                   "100,100,0,0,3,14,0,8,80,80,380,1")
-    ev, t = [], 0.0
+    ev, t = [], decalage
     for plan, d, mots in zip(plans, durees, mots_par_plan):
         for a, b, perso, txt in _morceaux(plan.get("repliques", []), mots or [], d):
                 # petit effet « pop » à l'apparition
@@ -118,7 +118,7 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None):
                 + "\n".join(ev) + "\n")
 
 
-def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
+def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, rappel=None):
     tmp = os.path.join(os.path.dirname(sortie), "_montage")
     os.makedirs(tmp, exist_ok=True)
     # 0) repérer les mots prononcés (sous-titres + coupe des silences)
@@ -149,13 +149,33 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", c, "-ss", f"{a:.3f}", "-to", f"{b:.3f}"]
         if not a_audio(c):
             cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest"]
-        cmd += ["-vf", "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1",
+        vf_clip = "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1"
+        if plans[i].get("transition") == "flash":     # changement de scène : flash blanc à l'entrée
+            vf_clip += ",fade=t=in:st=0:d=0.25:color=white"
+        cmd += ["-vf", vf_clip,
                 "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-ar", "48000", "-ac", "2", o]
         subprocess.run(cmd, check=True)
         norm.append(o)
         durees.append(duree(o))
-    total = sum(durees)
+    # 1 bis) « Précédemment » express : 3 flashs de 0,7 s tirés de la partie précédente
+    rappel_dur = 0.0
+    if rappel:
+        flashs = []
+        for j, (c, milieu) in enumerate(rappel):
+            o = os.path.join(tmp, f"r{j}.mp4")
+            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0, milieu - 0.35):.2f}", "-t", "0.7", "-i", c]
+            if not a_audio(c):
+                cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest"]
+            cmd += ["-vf", "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,"
+                    "fps=30,setsar=1,fade=t=in:st=0:d=0.12:color=white,eq=saturation=0.6",
+                    "-af", "volume=0.5", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", "-ac", "2", o]
+            subprocess.run(cmd, check=True)
+            flashs.append(o)
+        rappel_dur = sum(duree(f) for f in flashs)
+        norm = flashs + norm
+    total = sum(durees) + rappel_dur
     # 2) concat
     lst = os.path.join(tmp, "liste.txt")
     with open(lst, "w") as f:
@@ -172,7 +192,7 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
     # 3) sous-titres + carte de fin + musique
     ass = os.path.join(tmp, "sous-titres.ass")
     # sous-titres calés sur le moment où chaque mot est prononcé
-    ecrire_ass(ass, bib, plans, durees, mots_par_plan)
+    ecrire_ass(ass, bib, plans, durees, mots_par_plan, decalage=rappel_dur)
     debut_carte = total
     total += FIN
     n, tot = partie["partie"], partie["total"]

@@ -60,3 +60,8 @@ hex des sous-titres, `visuel` en anglais copié dans chaque prompt, `voix`),
 ## Sorties
 `series/<titre>/rendus/` : `fiches/`, `partie-N/planXX_keyframe.png`,
 `partie-N/planXX.mp4`, `<titre>_partieN.mp4`, `couts.jsonl`.
+
+## Montage « film » (options)
+- `python3 fruitpipe.py montage <titre> N --precedemment` : 3 flashs de la partie précédente au début.
+- Dans `prod-partie-N.md` : `transition: flash` (flash blanc au début d'une nouvelle scène), `garder: 2` (plan de coupe muet réduit à 2 s).
+- Automatique : étalonnage + netteté, sous-titres 1-2 mots blancs, son normalisé -14 LUFS, durée ≥ 1:01.

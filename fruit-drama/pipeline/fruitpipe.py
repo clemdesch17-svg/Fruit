@@ -15,6 +15,7 @@ Avant toute dépense, le coût estimé est affiché et une confirmation est dema
 series/<titre>/rendus/couts.jsonl.
 """
 import argparse
+import glob
 import datetime
 import json
 import os
@@ -213,7 +214,12 @@ def cmd_montage(args):
         raise SystemExit("Aucun clip à assembler.")
     part = dict(part, plans=plans_ok)
     sortie = os.path.join(rendus(args.titre), f"{args.titre}_partie{args.n}.mp4")
-    total, musique = montage.assembler(serie.dossier(args.titre), bib, part, clips, sortie,
+    rappel = None
+    if args.precedemment and args.n > 1:   # 3 plans forts de la partie précédente
+        prec = sorted(glob.glob(os.path.join(rendus(args.titre, f"partie-{args.n - 1}"), "plan*.mp4")))
+        choix = [prec[i] for i in (len(prec) // 3, (2 * len(prec)) // 3, len(prec) - 1)] if len(prec) >= 3 else prec
+        rappel = [(c, montage.duree(c) * 0.6) for c in choix]
+    total, musique = montage.assembler(serie.dossier(args.titre), bib, part, clips, sortie, rappel=rappel,
                                        couper=not args.sans_coupe, fin=args.fin)
     print(f"→ {os.path.relpath(sortie)}  ({total:.1f} s, musique : {'oui' if musique else 'non — ajoute series/<titre>/musique.mp3'})")
     if total < 61:
@@ -254,6 +260,7 @@ def main():
     p = sp.add_parser("montage"); p.add_argument("titre"); p.add_argument("n", type=int)
     p.add_argument("--sans-coupe", action="store_true", help="ne pas couper les silences des clips")
     p.add_argument("--fin", type=float, default=4.0, help="durée de la carte « Abonne-toi » (s)")
+    p.add_argument("--precedemment", action="store_true", help="3 flashs de la partie précédente au début")
 
     args = ap.parse_args()
     {"estimer": cmd_estimer, "fiches": cmd_fiches, "valider": cmd_valider, "partie": cmd_partie,

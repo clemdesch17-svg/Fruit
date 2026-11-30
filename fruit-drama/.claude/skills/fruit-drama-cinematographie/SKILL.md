@@ -47,3 +47,5 @@ But : que le spectateur ait l'impression de regarder une série, pas une suite d
 - **Son** : musique de tension en fond + impacts (coups, whoosh) + voix normalisées à -14 LUFS (fait par le montage ; la musique se dépose en `series/<titre>/musique.mp3` ou s'ajoute dans TikTok).
 - **Image** : étalonnage commun (contraste, saturation) + netteté (fait par le montage).
 - `fruit-drama-plans-par-genre` : recettes de plans selon le genre (romance, comédie, drame, thriller, action/bagarre, fantastique, horreur, télé-réalité) + plans de coupe.
+- `fruit-drama-effets-sonores` : ligne Sound: détaillée (ambiance + bruitages + accent), placée dans le temps.
+- `fruit-drama-look-cinema` : bloc look cinéma, palette par décor, très gros plans d'émotion, plans de coupe, « Précédemment » (--precedemment) et transitions flash.

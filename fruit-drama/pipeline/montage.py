@@ -150,7 +150,7 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
         if not a_audio(c):
             cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest"]
         cmd += ["-vf", "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1",
-                "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-ar", "48000", "-ac", "2", o]
         subprocess.run(cmd, check=True)
         norm.append(o)
@@ -167,7 +167,7 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
     FIN = max(fin, min(8.0, 61.5 - total))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
                     "-vf", f"tpad=stop_mode=clone:stop_duration={FIN}", "-af", f"apad=pad_dur={FIN}",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-ar", "48000", brut], check=True)
     # 3) sous-titres + carte de fin + musique
     ass = os.path.join(tmp, "sous-titres.ass")
@@ -196,7 +196,7 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0):
                 f"[1:a]volume=0.18,afade=t=out:st={max(0, total - 2)}:d=2[m];"
                 "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
                 "-map", "0:v", "-map", "[a]"]
-    cmd += ["-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+    cmd += ["-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", sortie]
     subprocess.run(cmd, check=True)
     return total, bool(musique)

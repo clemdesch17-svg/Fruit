@@ -82,6 +82,7 @@ personnages:
   grenad: {nom: Grenad, couleur: "#FF4545", voix: "loud raspy young male voice, very fast, always hyped", visuel: "Grenad, pomegranate man, red basketball jersey, bandana, sticker 64"}
   coco: {nom: Coco, couleur: "#C8A27A", voix: "extremely deep soft male voice, slow and gentle", visuel: "Coco, giant coconut man, fiber dreadlocks, white tank top, tribal tattoos, sticker 80"}
   star: {nom: Star, couleur: "#FFE14D", voix: "high cold young female voice, mocking, drawling", visuel: "Star, star fruit woman, yellow star head, white and gold tracksuit, sticker 88"}
+  boss: {nom: "Le Boss", couleur: "#9A9AA8", voix: "deep distorted calm voice through speakers, slow and chilling", visuel: "a hooded silhouette in shadow, only a glowing sticker visible"}
   piment: {nom: Monsieur Piment, couleur: "#FF7A1A", voix: "very loud excited male announcer voice, fast, dramatic", visuel: "Mister Piment, red chili pepper man, gold sequin suit, golden microphone"}
 decors:
   arene: a giant arena inside an old juice factory at night, huge metal juice press in the center, packed stands, giant screens, spotlights and smoke.

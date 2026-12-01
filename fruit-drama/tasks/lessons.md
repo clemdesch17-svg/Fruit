@@ -24,3 +24,4 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 - [2026-12-01] | ENCHAÎNE depuis une dernière image où le visage est caché (filet) → Grok a réinventé Golda (couleur et taille) | Ne jamais enchaîner depuis une image où un visage est masqué ou trop petit : repartir de l'image de référence + préciser « exactly as in the image, no change of size or color »
 - [2026-12-01] | Que des scènes à 2 personnages = pénible | Scènes de groupe (3-4 persos) avec images G_* verticales ; « the same three characters the whole time, all fully visible » ; alterner groupe (plan large/moyen) et gros plans
 - [2026-12-01] | Utilisateur : pas besoin d'être toujours à 3 | Varier librement la taille des scènes (1 à 4 persos, plus en plan large) selon ce qui sert la scène
+- [2026-12-01] | Sous-titres qui se chevauchaient (0,05 s) puis disparus après un correctif mal indenté | Toujours vérifier une planche des sous-titres (crop bas d'écran, fps=2) après chaque changement du montage

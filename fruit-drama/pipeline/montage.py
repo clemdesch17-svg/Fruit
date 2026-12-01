@@ -101,10 +101,16 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None, decalage=0.0):
                   "100,100,0,0,3,14,0,8,80,80,380,1")
     ev, t = [], decalage
     for plan, d, mots in zip(plans, durees, mots_par_plan):
-        for a, b, perso, txt in _morceaux(plan.get("repliques", []), mots or [], d):
-                # petit effet « pop » à l'apparition
-                ev.append(f"Dialogue: 0,{_t(t + a)},{_t(t + b)},{perso},,0,0,0,,"
-                          f"{{\\fscx80\\fscy80\\t(0,90,\\fscx100\\fscy100)}}{_echappe(txt)}")
+        morceaux = _morceaux(plan.get("repliques", []), mots or [], d)
+        # jamais deux sous-titres à l'écran en même temps
+        morceaux = [(a, min(b, morceaux[k + 1][0] - 0.02) if k + 1 < len(morceaux) else b, p_, t_)
+                    for k, (a, b, p_, t_) in enumerate(morceaux)]
+        for a, b, perso, txt in morceaux:
+            if b - a < 0.08:
+                continue
+            # petit effet « pop » à l'apparition
+            ev.append(f"Dialogue: 0,{_t(t + a)},{_t(t + b)},{perso},,0,0,0,,"
+                      f"{{\\fscx80\\fscy80\\t(0,90,\\fscx100\\fscy100)}}{_echappe(txt)}")
         if plan.get("texte_ecran"):
             ev.append(f"Dialogue: 0,{_t(t + 0.1)},{_t(t + d - 0.1)},ecran,,0,0,0,,{_echappe(plan['texte_ecran'])}")
         t += d

@@ -1,6 +1,6 @@
 # La Pomme Immortelle — Production Partie 3/4
 
-10 clips dialogués + 8 plans de coupe muets (`repliques: []`, `garder: 2`). Coupe sèche partout (pas de `transition`, pas de « Précédemment »).
+11 clips dialogués (dont 7 de groupe à 3) + 7 plans de coupe muets (`repliques: []`, `garder: 2`). Coupe sèche partout (pas de `transition`, pas de « Précédemment »).
 
 ```yaml
 # fruitpipe:partie
@@ -15,14 +15,14 @@ plans:
   - {n: 6, duree: 6, decor: rayon_nuit, persos: [prune, clementine], image: "", video: "", repliques: [], garder: 2}
   - {n: 7, duree: 6, decor: reserve, persos: [bananito, clementine], image: "", video: "", repliques: [{perso: bananito, texte: "Mission secrète, la team !"}, {perso: clementine, texte: "Chut !"}, {perso: bananito, texte: "On chuchote, la team !"}, {perso: clementine, texte: "Éteins ce téléphone, ou je t'épluche !"}]}
   - {n: 8, duree: 6, decor: labo, persos: [golda, pasteque], image: "", video: "", repliques: [], garder: 2}
-  - {n: 9, duree: 6, decor: labo, persos: [pasteque, golda], image: "", video: "", repliques: [{perso: pasteque, texte: "Donnez-moi votre pépin, et vous sortez."}, {perso: golda, texte: "Jamais. Pas à vous."}, {perso: pasteque, texte: "Tout le monde a un prix."}]}
-  - {n: 10, duree: 6, decor: reserve, persos: [kiwo, prune], image: "", video: "", repliques: [], garder: 2}
-  - {n: 11, duree: 6, decor: reserve, persos: [kiwo, prune], image: "", video: "", repliques: [{perso: kiwo, texte: "Plus qu'un jour, Mamie… j'vois déjà flou."}, {perso: prune, texte: "Tiens bon, mon petit."}, {perso: kiwo, texte: "Pour elle…"}, {perso: prune, texte: "Écoute-moi bien."}]}
+  - {n: 9, duree: 6, decor: labo, persos: [golda, pasteque, ananas], image: "", video: "", repliques: [{perso: pasteque, texte: "Votre pépin, et vous sortez."}, {perso: golda, texte: "Jamais. Pas à vous."}, {perso: ananas, texte: "Elle est gentille, patron…"}, {perso: pasteque, texte: "Tout le monde a un prix."}]}
+  - {n: 10, duree: 6, decor: reserve, persos: [kiwo, prune, clementine], image: "", video: "", repliques: [], garder: 2}
+  - {n: 11, duree: 6, decor: reserve, persos: [kiwo, prune, clementine], image: "", video: "", repliques: [{perso: clementine, texte: "L'ananas garde la porte, c'est mort !"}, {perso: kiwo, texte: "Plus qu'un jour… j'vois flou."}, {perso: prune, texte: "Tiens bon, mon petit. Écoute-moi."}]}
   - {n: 12, duree: 6, decor: reserve, persos: [kiwo], image: "", video: "", repliques: [], garder: 2}
-  - {n: 13, duree: 6, decor: reserve, persos: [prune, kiwo], image: "", video: "", repliques: [{perso: prune, texte: "Il y a cent vingt ans, ce pépin était à moi."}, {perso: kiwo, texte: "Quoi ?!"}, {perso: prune, texte: "Je lui ai donné."}]}
-  - {n: 14, duree: 6, decor: reserve, persos: [kiwo, prune], image: "", video: "", repliques: [{perso: kiwo, texte: "Tu regrettes ?"}, {perso: prune, texte: "Jamais. Vieillir, c'est le plus beau cadeau."}, {perso: kiwo, texte: "Même avec les rides ?"}, {perso: prune, texte: "Surtout avec les rides."}]}
+  - {n: 13, duree: 6, decor: reserve, persos: [kiwo, prune, clementine], image: "", video: "", repliques: [{perso: prune, texte: "Il y a cent vingt ans, ce pépin était à moi."}, {perso: kiwo, texte: "Quoi ?!"}, {perso: clementine, texte: "Mamie… t'étais immortelle ?!"}, {perso: prune, texte: "Je lui ai donné."}]}
+  - {n: 14, duree: 6, decor: reserve, persos: [kiwo, prune, clementine], image: "", video: "", repliques: [{perso: kiwo, texte: "Tu regrettes ?"}, {perso: prune, texte: "Jamais. Vieillir, c'est le plus beau cadeau."}, {perso: clementine, texte: "Même avec les rides ?"}, {perso: prune, texte: "Surtout avec les rides."}]}
   - {n: 15, duree: 6, decor: reserve, persos: [prune], image: "", video: "", repliques: [], garder: 2}
-  - {n: 16, duree: 6, decor: labo, persos: [pasteque, golda], image: "", video: "", repliques: [{perso: pasteque, texte: "Votre kiwi s'abîme. Regardez."}, {perso: golda, texte: "Kiwo… non."}, {perso: pasteque, texte: "Il lui reste un jour."}, {perso: golda, texte: "Laissez-le tranquille."}, {perso: pasteque, texte: "Tic tac, ma dorée."}]}
+  - {n: 16, duree: 6, decor: labo, persos: [golda, pasteque, ananas], image: "", video: "", repliques: [{perso: pasteque, texte: "Votre kiwi s'abîme. Regardez."}, {perso: golda, texte: "Kiwo… non."}, {perso: ananas, texte: "Il a l'air malade, patron…"}, {perso: pasteque, texte: "Tic tac, ma dorée."}]}
   - {n: 17, duree: 6, decor: labo, persos: [golda], image: "", video: "", repliques: [], garder: 2}
-  - {n: 18, duree: 6, decor: labo, persos: [pasteque, golda], image: "", video: "", repliques: [{perso: pasteque, texte: "Le pépin pour moi… ou pour lui."}, {perso: golda, texte: "Vous êtes un monstre."}, {perso: pasteque, texte: "Choisissez. Maintenant."}]}
+  - {n: 18, duree: 6, decor: labo, persos: [golda, pasteque, ananas], image: "", video: "", repliques: [{perso: pasteque, texte: "Le pépin pour moi… ou pour lui."}, {perso: golda, texte: "Vous êtes un monstre."}, {perso: ananas, texte: "Patron… c'est pas gentil, ça."}, {perso: pasteque, texte: "Choisissez. Maintenant."}]}
 ```

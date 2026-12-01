@@ -1,7 +1,7 @@
 # La Pomme Immortelle — Partie 3/4 : L'enlèvement
 
 ## Méta
-- **Durée :** ~1:10 (10 clips dialogués de 6 s + 8 plans de coupe muets gardés 2 s, Grok Imagine)
+- **Durée :** ~1:12 (11 clips dialogués de 6 s, dont 7 scènes de groupe à 3, + 7 plans de coupe muets gardés 2 s, Grok Imagine)
 - **Résumé :** Ananas Jo capture Golda dans un filet pour le Docteur Pastèque. Clémentine, Bananito et Mamie Prune montent un sauvetage… et Mamie Prune avoue qu'il y a 120 ans, le pépin d'or était à elle.
 - **Genres :** thriller (labo, enlèvement) · action (mission sauvetage) · émotion (Kiwo faible, twist de Mamie Prune).
 - **Compte à rebours :** JOUR 5 / 7 (plans 1-9) · JOUR 6 / 7 (plans 10-18, à partir de l'horloge qui passe minuit) — au montage, jamais en texte dans les prompts.
@@ -32,15 +32,15 @@ Golda enfermée dans le labo, Kiwo qui fane, et Mamie Prune qui cachait le plus 
 | 6 | coupe | action | I2 | travelling au ras du sol, pieds qui courent, ralenti | — (chausson qui glisse dans la flaque) |
 | 7 | dialogue | thriller / comédie | P_clementine_bananito | plan caché derrière les cartons, dolly lent, snap zoom | Bananito : « Mission secrète, la team ! » → Clémentine : « Chut ! » → Bananito : « On chuchote, la team… » → Clémentine : « Éteins ce téléphone, ou je t'épluche ! » |
 | 8 | coupe | thriller | P_golda_pasteque | dolly entre les bocaux, rack focus sur la main de Golda | — (Golda dans le bocal) |
-| 9 | dialogue | thriller | P_golda_pasteque | contre-plongée depuis l'intérieur du bocal, push-in | Docteur Pastèque : « Donnez-moi votre pépin, et vous sortez. » → Golda : « Jamais. Pas à vous. » → Docteur Pastèque : « Tout le monde a un prix. » |
-| 10 | coupe | thriller | P_kiwo_prune | plan large puis tilt rapide sur l'horloge (minuit) | — (**JOUR 6 / 7**) |
-| 11 | dialogue | émotion | P_kiwo_prune | plongée sur Kiwo, lent recul | Kiwo : « Plus qu'un jour, Mamie… j'vois déjà flou. » → Mamie Prune : « Tiens bon, mon petit. » → Kiwo : « Pour elle… » → Mamie Prune : « Écoute-moi bien. » |
-| 12 | coupe | émotion | P_kiwo_prune | macro ralenti sur la tache brune qui s'étend | — |
-| 13 | dialogue | émotion / révélation | ENCHAÎNE : dernière image du plan 11 | push-in très gros plan Mamie, crash zoom sur Kiwo choqué | **TWIST** · Mamie Prune : « Il y a cent vingt ans, ce pépin était à moi. » → Kiwo : « Quoi ?! » → Mamie Prune : « Je lui ai donné. » |
-| 14 | dialogue | émotion | ENCHAÎNE : dernière image du plan 13 | travelling circulaire, lumière chaude | **PHRASE CULTE** · Kiwo : « Tu regrettes ? » → Mamie Prune : « Jamais. Vieillir, c'est le plus beau cadeau. » → Kiwo : « Même avec les rides ? » → Mamie Prune : « Surtout avec les rides. » |
-| 15 | coupe | émotion | P_kiwo_prune | insert, push-in sur la vieille photo sépia | — (Mamie jeune avec le pendentif, à côté d'une petite pomme dorée) |
-| 16 | dialogue | thriller | P_golda_pasteque | rack focus de la tablette au visage de Golda | Docteur Pastèque : « Votre kiwi s'abîme. Regardez. » → Golda : « Kiwo… non. » → Docteur Pastèque : « Il lui reste un jour. » → Golda : « Laissez-le tranquille. » → Docteur Pastèque : « Tic tac, ma dorée. » |
-| 17 | coupe | thriller / émotion | P_golda_pasteque | très gros plan ralenti, larme sur le pendentif qui pulse | — |
-| 18 | dialogue | thriller | ENCHAÎNE : dernière image du plan 16 | contre-plongée extrême sur Pastèque, push-in très gros plan sur les yeux de Golda | **CLIFFHANGER** · Docteur Pastèque : « Le pépin pour moi… ou pour lui. » → Golda : « Vous êtes un monstre. » → Docteur Pastèque : « Choisissez. Maintenant. » |
+| 9 | dialogue (groupe 3) | thriller | G_labo_golda_pasteque_ananas | plan moyen large en légère contre-plongée, push-in très lent | Docteur Pastèque : « Votre pépin, et vous sortez. » → Golda : « Jamais. Pas à vous. » → Ananas Jo : « Elle est gentille, patron… » → Docteur Pastèque : « Tout le monde a un prix. » |
+| 10 | coupe | thriller | G_kiwo_prune_clementine | plan large puis tilt rapide sur l'horloge (minuit) | — (**JOUR 6 / 7**) |
+| 11 | dialogue (groupe 3) | émotion | G_kiwo_prune_clementine | plan moyen large en légère plongée, lent recul | Clémentine : « L'ananas garde la porte, c'est mort ! » → Kiwo : « Plus qu'un jour… j'vois flou. » → Mamie Prune : « Tiens bon, mon petit. Écoute-moi. » |
+| 12 | coupe | émotion | G_kiwo_prune_clementine | macro ralenti sur la tache brune qui s'étend | — |
+| 13 | dialogue (groupe 3) | émotion / révélation | G_kiwo_prune_clementine | plan moyen stable, push-in sur Mamie, zoom arrière sur les deux visages choqués | **TWIST** · Mamie Prune : « Il y a cent vingt ans, ce pépin était à moi. » → Kiwo : « Quoi ?! » → Clémentine : « Mamie… t'étais immortelle ?! » → Mamie Prune : « Je lui ai donné. » |
+| 14 | dialogue (groupe 3) | émotion | G_kiwo_prune_clementine | demi-cercle lent autour du trio, lumière chaude | **PHRASE CULTE** · Kiwo : « Tu regrettes ? » → Mamie Prune : « Jamais. Vieillir, c'est le plus beau cadeau. » → Clémentine : « Même avec les rides ? » → Mamie Prune : « Surtout avec les rides. » |
+| 15 | coupe | émotion | G_kiwo_prune_clementine | insert, push-in sur la vieille photo sépia | — (Mamie jeune avec le pendentif, à côté d'une petite pomme dorée) |
+| 16 | dialogue (groupe 3) | thriller | G_labo_golda_pasteque_ananas | plan moyen large, rack focus de la tablette au visage de Golda | Docteur Pastèque : « Votre kiwi s'abîme. Regardez. » → Golda : « Kiwo… non. » → Ananas Jo : « Il a l'air malade, patron… » → Docteur Pastèque : « Tic tac, ma dorée. » |
+| 17 | coupe | thriller / émotion | G_labo_golda_pasteque_ananas | très gros plan ralenti, larme sur le pendentif qui pulse | — |
+| 18 | dialogue (groupe 3) | thriller | G_labo_golda_pasteque_ananas | contre-plongée stable sur le trio, push-in lent jusqu'aux yeux en larmes de Golda | **CLIFFHANGER** · Docteur Pastèque : « Le pépin pour moi… ou pour lui. » → Golda : « Vous êtes un monstre. » → Ananas Jo : « Patron… c'est pas gentil, ça. » → Docteur Pastèque : « Choisissez. Maintenant. » |
 
 Bloc technique : `prod-partie-3.md` · Prompts : `grok-partie-3.md`.

@@ -21,8 +21,6 @@ plans:
   - {n: 12, duree: 6, decor: reserve, persos: [kiwo], image: "", video: "", repliques: [], garder: 2}
   - {n: 13, duree: 6, decor: reserve, persos: [kiwo, prune, clementine, bananito], image: "", video: "", repliques: [{perso: prune, texte: "Il y a cent vingt ans, ce pépin était à moi."}, {perso: kiwo, texte: "Quoi ?!"}, {perso: clementine, texte: "Mamie… t'étais immortelle ?!"}, {perso: bananito, texte: "La team… j'ai pas filmé ça !"}, {perso: prune, texte: "Je l'ai donné à Golda."}]}
   - {n: 14, duree: 6, decor: reserve, persos: [kiwo, prune, clementine], image: "", video: "", repliques: [{perso: kiwo, texte: "Tu regrettes ?"}, {perso: prune, texte: "Jamais. Vieillir, c'est le plus beau cadeau."}, {perso: clementine, texte: "Même avec les rides ?"}, {perso: prune, texte: "Surtout avec les rides."}]}
-  - {n: 15, duree: 6, decor: reserve, persos: [prune], image: "", video: "", repliques: [], garder: 2}
   - {n: 16, duree: 6, decor: labo, persos: [golda, pasteque, ananas], image: "", video: "", repliques: [{perso: pasteque, texte: "Votre kiwi s'abîme. Regardez."}, {perso: golda, texte: "Kiwo… non."}, {perso: ananas, texte: "Il a l'air malade, patron…"}, {perso: pasteque, texte: "Tic tac, ma dorée."}]}
-  - {n: 17, duree: 6, decor: labo, persos: [golda], image: "", video: "", repliques: [], garder: 2}
   - {n: 18, duree: 6, decor: labo, persos: [golda, pasteque, ananas], image: "", video: "", repliques: [{perso: pasteque, texte: "Le pépin pour moi… ou pour lui."}, {perso: golda, texte: "Vous êtes un monstre."}, {perso: ananas, texte: "Patron… c'est pas gentil, ça."}, {perso: pasteque, texte: "Choisissez. Maintenant."}]}
 ```

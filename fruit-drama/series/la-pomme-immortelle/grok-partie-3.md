@@ -182,7 +182,7 @@ Sound: soft stockroom room tone, the lamp chain creaking gently; a soft magical 
 No subtitles, no music.
 ```
 
-## PLAN 15 — PLAN DE COUPE (la vieille photo de Mamie Prune) — image G_kiwo_prune_clementine
+## PLAN 15 — (SUPPRIMÉ pour la durée) PLAN DE COUPE (la vieille photo de Mamie Prune) — image G_kiwo_prune_clementine
 ```
 Pixar-style 3D animation, vertical 9:16, cinematic lighting, glossy realistic fruit skin, expressive big eyes. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on Mamie Prune large in frame in the center, then a slow push-in to an insert extreme close-up of her wrinkled hand pulling an old faded sepia photograph from her cardigan pocket.
@@ -207,7 +207,7 @@ Sound: lab hum and bubbling liquids; a soft electronic beep from the tablet at t
 No subtitles, no music.
 ```
 
-## PLAN 17 — PLAN DE COUPE (larme sur le pendentif qui pulse, ralenti) — image G_labo_golda_pasteque_ananas
+## PLAN 17 — (SUPPRIMÉ pour la durée) PLAN DE COUPE (larme sur le pendentif qui pulse, ralenti) — image G_labo_golda_pasteque_ananas
 ```
 Pixar-style 3D animation, vertical 9:16, cinematic lighting, glossy realistic fruit skin, expressive big eyes. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on Golda large in frame on the left inside the jar, then a slow push-in to an extreme close-up in slow motion of a single tear rolling down her golden cheek and falling onto her glowing apple-seed pendant.

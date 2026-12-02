@@ -61,7 +61,10 @@ def _morceaux(repliques, mots, d):
         debut, fin = mots[0][1], mots[-1][2]
     else:                                   # pas de voix repérée : répliques sur tout le plan
         debut, fin = 0.3, d - 0.3
-    if len(mots) == len(jetons):
+    mots = [m for m in mots if any(ch.isalnum() for ch in m[0])] if mots else mots   # « ! » seul = pas un mot
+    if mots:
+        debut, fin = mots[0][1], mots[-1][2]
+    if len(mots or []) == len(jetons):
         temps = [(m[1], m[2]) for m in mots]
     else:                                   # répartition proportionnelle à la longueur des mots
         poids = [len(j) + 1 for _, j in jetons]
@@ -84,7 +87,8 @@ def _morceaux(repliques, mots, d):
     out = []
     for k, g in enumerate(groupes):
         a = temps[g[0]][0]
-        b = temps[groupes[k + 1][0]][0] if k + 1 < len(groupes) else min(d - 0.05, temps[g[-1]][1] + 0.35)
+        fin_dit = temps[g[-1]][1] + 0.6          # pas de sous-titre qui traîne pendant un silence
+        b = min(temps[groupes[k + 1][0]][0], fin_dit) if k + 1 < len(groupes) else min(d - 0.05, temps[g[-1]][1] + 0.35)
         out.append((max(0.0, a - 0.05), max(b, a + 0.25), jetons[g[0]][0],
                     " ".join(jetons[i][1] for i in g)))
     return out
@@ -148,6 +152,12 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
             m = [[w, s0 - a, s1 - a] for w, s0, s1 in m]
         else:   # plan muet (plan de coupe / insert) : on garde `garder` secondes (défaut : tout)
             a, b = 0.0, min(d0, float(p.get("garder", d0)))
+        # réglage à la main (prod-partie-N.md) : `debut` / `fin` en secondes dans le clip
+        if p.get("debut") is not None or p.get("fin") is not None:
+            a2 = float(p.get("debut", a)); b2 = min(d0, float(p.get("fin", b)))
+            if m:
+                m = [[w, s0 + a - a2, s1 + a - a2] for w, s0, s1 in m]
+            a, b = a2, b2
         fenetres.append((a, b))
         mots_par_plan.append(m)
     # 1) normaliser chaque clip (1080x1920, 30 i/s, audio stéréo 48 kHz, silence si absent)

@@ -152,7 +152,23 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 11 — PLAN DE COUPE (toute l'arène se lève et scande pour Figo) — image S_figo-infini
+## PLAN 11 — COMBAT 10 s (Durian enchaîne toutes ses attaques, Figo ∞ esquive et pare d'une main… le Roi panique) — image P_figo-infini_durian
+**Grok Imagine : 10 s** (pas 6 s).
+```
+Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
+CAMERA: 0-3 s: over-the-shoulder shot from behind Figo, King Durian large in frame in front of him; 3-6 s: high-angle top-down shot looking down on the two fighters; 6-8 s: ground-level shot at their feet, slow motion on the green shockwave; 8-10 s: handheld push-in on King Durian's panicked face, Figo still in frame.
+Setting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens showing contestants and their power numbers, spotlights and smoke, orange and purple lighting. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke, bright orange sparks. The crowd jumps, waves glowing signs and lights the whole time.
+Characters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both characters are visible in every frame, nobody leaves the shot. On the left: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, where the fake "5" was torn off, a glowing purple sticker that reads "∞" (the infinity symbol). On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads "99". They keep their fruit heads the whole time, never human, no morphing.
+Forehead stickers stay clearly readable: Figo "∞", King Durian "99".
+A real, clearly readable fight that starts at the very first frame, fast and fluid like an anime fight scene, one clear action per character in each beat: 0-3 s: King Durian, on the right, throws a furious flurry of spiky punches; Figo, on the left, calm, dodges each one with tiny moves of his head and shoulders, one hand in his hoodie pocket. 3-6 s: Durian grows a dome-shaped shield of sharp green thorns and rams Figo with it; Figo stops the shield with one open palm, violet sparks bursting, and does not move back. 6-8 s: in slow motion, Durian releases a thick green stinking shockwave from his whole body; Figo simply raises one hand and the green cloud splits around him like water around a rock. 8-10 s: Durian, breathing hard, swings a desperate punch; Figo parries it with the back of his hand without even looking, still calm; sweat drops fly from Durian's thorns, his narrow yellow eyes wide with panic.
+Playful anime-style action, bare hands and fruit powers only, everyone stays safe and fine: impacts shown with shockwaves, speed lines, bright colorful sparkles and splashes of colorful juice, never anything graphic. Whoever is beaten is only PRESSED: their sticker turns grey and, dizzy but fine, they give a thumbs up before vanishing in a bright flash of light, teleported safely out of the arena.
+Short battle cries shouted during the fight, nothing else is said: King Durian, very deep growling male voice, slow and menacing, mocking laugh (very different from the other characters), roaring, at 2 s: "Tombe !" King Durian, panicking, at 7 s: "TOMBE !!!" Figo, calm low young male voice, few words, quiet confidence (very different from the other characters), calmly, at 9 s: "Non." All in French. Only these lines of dialogue, no other words. Apart from these lines, only wordless grunts, breaths and battle cries.
+The fight energy is still going on at the end, no ending pose, ends mid-action.
+Sound: a huge crowd of thousands roaring and chanting in the background the whole time, cheers swelling on each hit, a big wordless "OHHH!" from the crowd on every impact, whistles, stomping feet, drums echoing in the stadium, loud boos and whistles every time King Durian strikes; a rapid series of heavy punch whooshes from the very first frame (0-3 s); a heavy thud and a violet crackle as the shield hits his palm (3-6 s); a deep bass shockwave boom in slow motion and green smoke hissing around Figo (6-8 s); a sharp slap of the parry and Durian's heavy panting (8-10 s). Sound effects and crowd under the voices, voices stay clear.
+No subtitles, no music.
+```
+
+## PLAN 12 — PLAN DE COUPE (toute l'arène se lève et scande pour Figo) — image S_figo-infini
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle medium shot of Figo large in frame, the packed stands behind him, then a slow rising crane shot over the stands.
@@ -166,7 +182,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 12 — COMBAT 10 s (PRESSOIR ROYAL : Figo ne bouge pas… une seule onde violette presse le Roi) — image P_figo-infini_durian
+## PLAN 13 — COMBAT 10 s (PRESSOIR ROYAL : Figo ne bouge pas… une seule onde violette presse le Roi) — image P_figo-infini_durian
 **Grok Imagine : 10 s** (pas 6 s).
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
@@ -182,7 +198,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 13 — DIALOGUE (« LE ROI EST PRESSÉ !!! ») — image S_piment
+## PLAN 14 — DIALOGUE (« LE ROI EST PRESSÉ !!! ») — image S_piment
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle shot of Mister Piment large in frame, jumping on his desk, then a fast handheld push-in on his screaming face.
@@ -195,7 +211,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 14 — PLAN DE COUPE (l'écran géant affiche ∞, la foule explose) — image S_figo-infini
+## PLAN 15 — PLAN DE COUPE (l'écran géant affiche ∞, la foule explose) — image S_figo-infini
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle wide shot with Figo large in frame in the center of the arena, then a slow rising crane shot up to the giant screen above him.
@@ -208,7 +224,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 15 — DIALOGUE (la bande réunie — Coco et Grenad reviennent dans un flash de lumière) — image G_pitaya_figo-infini_grenad-gris_coco-gris
+## PLAN 16 — DIALOGUE (la bande réunie — Coco et Grenad reviennent dans un flash de lumière) — image G_pitaya_figo-infini_grenad-gris_coco-gris
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a stable medium-wide shot with all four characters large in frame, glowing confetti falling, then a slow half-circle tracking shot around them, all four staying in frame.
@@ -222,7 +238,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 16 — DIALOGUE (OUVERTURE SAISON 2 : la silhouette de la loge VIP apparaît sur l'écran géant) — image G_pitaya_figo-infini_grenad-gris_coco-gris
+## PLAN 17 — DIALOGUE (OUVERTURE SAISON 2 : la silhouette de la loge VIP apparaît sur l'écran géant) — image G_pitaya_figo-infini_grenad-gris_coco-gris
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle medium-wide shot with all four characters large in frame looking up, then a slow tilt up to the giant screen glitching above them, ending on the hooded figure on the screen.

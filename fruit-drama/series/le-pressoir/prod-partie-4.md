@@ -17,10 +17,11 @@ plans:
   - {n: 8, duree: 6, decor: arene, persos: [pitaya, star, durian], image: "", video: "", repliques: [], garder: 2}
   - {n: 9, duree: 6, decor: arene, persos: [pitaya, figo], image: "", video: "", repliques: [{perso: pitaya, texte: "Elle m'a protégée… Star."}, {perso: figo, texte: "Je sais. Reste là."}, {perso: pitaya, texte: "Figo… presse-le."}]}
   - {n: 10, duree: 6, decor: arene, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "Un cinq… ne bat pas un roi !"}, {perso: figo, texte: "J'ai jamais été un cinq."}]}
-  - {n: 11, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [], garder: 2}
-  - {n: 12, duree: 10, decor: arene, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "PRESSOIR ROYAL !!!"}], entier: true}
-  - {n: 13, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "LE ROI EST PRESSÉ !!!"}, {perso: piment, texte: "Nouveau champion du Pressoir… niveau INFINI !!!"}, {perso: piment, texte: "Le Pressoir a jamais vu ça !"}]}
-  - {n: 14, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [], garder: 2}
-  - {n: 15, duree: 6, decor: arene, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "On est revenus, frérot ! T'es INFINI ?!"}, {perso: coco, texte: "Je savais… petit."}, {perso: pitaya, texte: "Pas mal, pour un cinq."}, {perso: figo, texte: "Grâce à vous."}]}
-  - {n: 16, duree: 6, decor: arene, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "C'est qui, lui ?!"}, {perso: boss, texte: "Joli, le cinq. Maintenant… viens me presser, moi."}, {perso: figo, texte: "Lui aussi."}]}
+  - {n: 11, duree: 10, decor: arene, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "Tombe !"}, {perso: durian, texte: "TOMBE !!!"}, {perso: figo, texte: "Non."}], entier: true}
+  - {n: 12, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [], garder: 2}
+  - {n: 13, duree: 10, decor: arene, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "PRESSOIR ROYAL !!!"}], entier: true}
+  - {n: 14, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "LE ROI EST PRESSÉ !!!"}, {perso: piment, texte: "Nouveau champion du Pressoir… niveau INFINI !!!"}, {perso: piment, texte: "Le Pressoir a jamais vu ça !"}]}
+  - {n: 15, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [], garder: 2}
+  - {n: 16, duree: 6, decor: arene, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "On est revenus, frérot ! T'es INFINI ?!"}, {perso: coco, texte: "Je savais… petit."}, {perso: pitaya, texte: "Pas mal, pour un cinq."}, {perso: figo, texte: "Grâce à vous."}]}
+  - {n: 17, duree: 6, decor: arene, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "C'est qui, lui ?!"}, {perso: boss, texte: "Joli, le cinq. Maintenant… viens me presser, moi."}, {perso: figo, texte: "Lui aussi."}]}
 ```

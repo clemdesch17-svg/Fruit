@@ -6,7 +6,7 @@
 
 **Règles du tournoi (garde-fous TikTok) :** pas d'armes, pas de sang, personne ne meurt. Combats au corps à corps et pouvoirs de fruit. Un combattant K.O. est « PRESSÉ » : son étiquette devient grise et il est téléporté hors de l'arène dans un flash de jus. Pas de violence graphique : impacts façon anime, ralentis, éclaboussures de jus coloré (pas de sang).
 
-**Format :** 4 parties de 1:20 à 1:28 (jamais au-delà de 1:30), pour que le public « se pose » sur la série. Clips Grok de 6 s (dialogues, plans de coupe) et clips COMBAT de 10 s (vrai échange de coups, chorégraphie minutée en 3-4 temps, gardés en entier) ; images de référence verticales (solo, duo, groupe). Style « film » (voir skills). Ambiance sonore de grande arène (foule vivante) dans chaque plan.
+**Format :** 4 parties de 1:20 à 1:28 (jamais au-delà de 1:30 ; P4 finale : jusqu'à 1:40), pour que le public « se pose » sur la série. Clips Grok de 6 s (dialogues, plans de coupe) et clips COMBAT de 10 s (vrai échange de coups, chorégraphie minutée en 3-4 temps, gardés en entier) ; images de référence verticales (solo, duo, groupe). Style « film » (voir skills). Ambiance sonore de grande arène (foule vivante) dans chaque plan.
 
 **Compte :** @lepotagerdrama · **Hashtags :** #LePressoir #fruitdrama #tournoi #iafr #anime
 
@@ -69,7 +69,7 @@
 - **P4 — ∞ :** finale. Durian domine, Pitaya est à terre. Figo arrache enfin son étiquette : « ∞ ». Combat épique, Durian est pressé. Star change de camp. Ouverture saison 2 : le vrai organisateur du Pressoir apparaît sur l'écran géant…
 
 ## Règles de production
-Combats : 1 à 2 clips COMBAT de 10 s par partie (3 en finale), une action claire par temps et par perso (« 0-3 s / 3-6 s / 6-8 s / 8-10 s »), ralentis sur les impacts, réactions de la foule, Monsieur Piment qui commente entre les combats. Voix très typées par personnage. Méchant vraiment menaçant (mépris, rire, humiliation verbale) sans insultes visant un groupe. Plans « film » : contre-plongées, très gros plans sur les étiquettes et les yeux, plans de coupe (poings, pieds, foule, écran géant). Pas d'armes, pas de sang, pas de mort.
+Combats : 1 à 2 clips COMBAT de 10 s par partie (jusqu'à 4 en finale), une action claire par temps et par perso (« 0-3 s / 3-6 s / 6-8 s / 8-10 s »), ralentis sur les impacts, réactions de la foule, Monsieur Piment qui commente entre les combats. Voix très typées par personnage. Méchant vraiment menaçant (mépris, rire, humiliation verbale) sans insultes visant un groupe. Plans « film » : contre-plongées, très gros plans sur les étiquettes et les yeux, plans de coupe (poings, pieds, foule, écran géant). Pas d'armes, pas de sang, pas de mort.
 
 ```yaml
 # fruitpipe:bible

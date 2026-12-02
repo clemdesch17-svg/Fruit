@@ -1,10 +1,10 @@
 # Le Pressoir — Partie 4/4 : ∞ (FINALE)
 
 ## Méta
-- **Durée :** ~1:25 (3 COMBAT de 10 s gardés entiers + 10 dialogues de 6 s resserrés à ~4,5 s + 3 plans de coupe de 2 s + carte de fin 4 s, Grok Imagine)
+- **Durée :** ~1:35 (4 COMBAT de 10 s gardés entiers + 10 dialogues de 6 s resserrés à ~4,5 s + 3 plans de coupe de 2 s + carte de fin 4 s, Grok Imagine) — finale plus longue, jusqu'à 1:40
 - **Résumé :** La finale commence avant la cloche : Durian met Pitaya à terre. Figo arrache enfin sa fausse étiquette : « ∞ ». Star se retourne et protège Pitaya, Durian la presse d'un revers. Le « Pressoir royal » ne fait pas reculer Figo d'un centimètre ; une seule onde violette presse le Roi. Puis la silhouette de la loge VIP apparaît sur l'écran géant…
 - **Enjeu :** sauver Pitaya et battre le Roi Durian (99) devant toute l'arène.
-- **Combats :** ① HOOK : Pitaya contre Durian, feu rose contre bouclier d'épines, projetée contre le pressoir (COMBAT 10 s) · ② premier échange Figo « ∞ » contre Durian : esquive, parade, l'onde violette arrête la charge (COMBAT 10 s) · ③ Star protège Pitaya, Durian la balaie (88 → gris, coupe) · ④ PRESSOIR ROYAL : Figo ne bouge pas, une seule onde violette brise le bouclier et presse le Roi (99 → gris) (COMBAT 10 s).
+- **Combats :** ① HOOK : Pitaya contre Durian, feu rose contre bouclier d'épines, projetée contre le pressoir (COMBAT 10 s) · ② premier échange Figo « ∞ » contre Durian : esquive, parade, l'onde violette arrête la charge (COMBAT 10 s) · ③ Star protège Pitaya, Durian la balaie (88 → gris, coupe) · ④ Durian enchaîne toutes ses attaques (coups de poing, bouclier d'épines, onde puante), Figo esquive et pare d'une main, le Roi panique (COMBAT 10 s) · ⑤ PRESSOIR ROYAL : Figo ne bouge pas, une seule onde violette brise le bouclier et presse le Roi (99 → gris) (COMBAT 10 s).
 - **Force de Figo :** RÉVÉLATION PUBLIQUE — il arrache le « 5 » : « ∞ ».
 - **Boss saison 2 :** la silhouette de la loge VIP (P1, P3) apparaît sur l'écran géant, étiquette « ∞ ».
 - **Montage :** coupe sèche entre tous les plans, pas de « Précédemment », pas de flash.
@@ -36,11 +36,12 @@ Le petit « 5 » arrache enfin son étiquette. Le Roi tombe. Mais l'ombre de la 
 | 8 | coupe (2 s) | 3 | G_pitaya_star_durian | ralenti sur le revers, push-in sur l'étiquette 88 qui grise | — (Durian balaie Star d'un revers — 88 vire au gris) |
 | 9 | dialogue | 2 | P_pitaya_figo-infini | plan bas à deux contre le pressoir, push-in lent sur Pitaya | Pitaya : « Elle m'a protégée… Star. » → Figo : « Je sais. Reste là. » → Pitaya : « Figo… presse-le. » |
 | 10 | dialogue | 2 | P_figo-infini_durian | par-dessus l'épaule de Figo, push-in sur Durian sonné | Durian : « Un cinq… ne bat pas un roi ! » → Figo : « J'ai jamais été un cinq. » |
-| 11 | coupe (2 s) | 1 | S_figo-infini | contre-plongée, grue qui monte au-dessus des tribunes | — (toute l'arène se lève et scande pour Figo, pancartes ∞) |
-| 12 | COMBAT 10 s | 2 | P_figo-infini_durian | contre-plongée large ralentie, tilt sur les baskets, travelling latéral, ralenti sur l'onde, crash zoom sur le 99 | Durian : « PRESSOIR ROYAL !!! » |
-| 13 | dialogue | 1 | S_piment | contre-plongée, il saute sur son bureau, push-in caméra épaule | Monsieur Piment : « LE ROI EST PRESSÉ !!! » → Monsieur Piment : « Nouveau champion du Pressoir… niveau INFINI !!! » → Monsieur Piment : « Le Pressoir a jamais vu ça ! » |
-| 14 | coupe (2 s) | 1 | S_figo-infini | grue qui monte jusqu'à l'écran géant | — (l'écran géant affiche ∞, la foule explose) |
-| 15 | dialogue | 4 | G_pitaya_figo-infini_grenad-gris_coco-gris | plan moyen large, demi-cercle lent autour des quatre | Grenad : « On est revenus, frérot ! T'es INFINI ?! » → Coco : « Je savais… petit. » → Pitaya : « Pas mal, pour un cinq. » → Figo : « Grâce à vous. » |
-| 16 | dialogue | 4 | G_pitaya_figo-infini_grenad-gris_coco-gris | contre-plongée, tilt lent vers l'écran géant | **CLIFFHANGER SAISON 2** · Grenad : « C'est qui, lui ?! » → Le Boss (écran géant) (off) : « Joli, le cinq. Maintenant… viens me presser, moi. » → Figo : « Lui aussi. » |
+| 11 | COMBAT 10 s | 2 | P_figo-infini_durian | par-dessus l'épaule de Figo, plongée verticale, plan au ras du sol ralenti, caméra épaule sur le visage paniqué de Durian | Durian : « Tombe ! » → Durian : « TOMBE !!! » → Figo : « Non. » |
+| 12 | coupe (2 s) | 1 | S_figo-infini | contre-plongée, grue qui monte au-dessus des tribunes | — (toute l'arène se lève et scande pour Figo, pancartes ∞) |
+| 13 | COMBAT 10 s | 2 | P_figo-infini_durian | contre-plongée large ralentie, tilt sur les baskets, travelling latéral, ralenti sur l'onde, crash zoom sur le 99 | Durian : « PRESSOIR ROYAL !!! » |
+| 14 | dialogue | 1 | S_piment | contre-plongée, il saute sur son bureau, push-in caméra épaule | Monsieur Piment : « LE ROI EST PRESSÉ !!! » → Monsieur Piment : « Nouveau champion du Pressoir… niveau INFINI !!! » → Monsieur Piment : « Le Pressoir a jamais vu ça ! » |
+| 15 | coupe (2 s) | 1 | S_figo-infini | grue qui monte jusqu'à l'écran géant | — (l'écran géant affiche ∞, la foule explose) |
+| 16 | dialogue | 4 | G_pitaya_figo-infini_grenad-gris_coco-gris | plan moyen large, demi-cercle lent autour des quatre | Grenad : « On est revenus, frérot ! T'es INFINI ?! » → Coco : « Je savais… petit. » → Pitaya : « Pas mal, pour un cinq. » → Figo : « Grâce à vous. » |
+| 17 | dialogue | 4 | G_pitaya_figo-infini_grenad-gris_coco-gris | contre-plongée, tilt lent vers l'écran géant | **CLIFFHANGER SAISON 2** · Grenad : « C'est qui, lui ?! » → Le Boss (écran géant) (off) : « Joli, le cinq. Maintenant… viens me presser, moi. » → Figo : « Lui aussi. » |
 
 Bloc technique : `prod-partie-4.md` · Prompts : `grok-partie-4.md`.

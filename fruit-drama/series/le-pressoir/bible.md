@@ -6,7 +6,7 @@
 
 **Règles du tournoi (garde-fous TikTok) :** pas d'armes, pas de sang, personne ne meurt. Combats au corps à corps et pouvoirs de fruit. Un combattant K.O. est « PRESSÉ » : son étiquette devient grise et il est téléporté hors de l'arène dans un flash de jus. Pas de violence graphique : impacts façon anime, ralentis, éclaboussures de jus coloré (pas de sang).
 
-**Format :** 4 parties de 1:08 à 1:20 max. Clips Grok de 6 s (dialogues, plans de coupe) et clips COMBAT de 10 s (vrai échange de coups, chorégraphie minutée en 3-4 temps, gardés en entier) ; images de référence verticales (solo, duo, groupe). Style « film » (voir skills). Ambiance sonore de grande arène (foule vivante) dans chaque plan.
+**Format :** 4 parties de 1:20 à 1:28 (jamais au-delà de 1:30), pour que le public « se pose » sur la série. Clips Grok de 6 s (dialogues, plans de coupe) et clips COMBAT de 10 s (vrai échange de coups, chorégraphie minutée en 3-4 temps, gardés en entier) ; images de référence verticales (solo, duo, groupe). Style « film » (voir skills). Ambiance sonore de grande arène (foule vivante) dans chaque plan.
 
 **Compte :** @lepotagerdrama · **Hashtags :** #LePressoir #fruitdrama #tournoi #iafr #anime
 

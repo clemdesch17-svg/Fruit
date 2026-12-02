@@ -50,7 +50,21 @@ Sound: the roar of a huge crowd muffled through the walls and the ceiling above 
 No subtitles, no music.
 ```
 
-## PLAN 4 — DIALOGUE (Piment lance l'épreuve 2 : le labyrinthe) — image S_piment
+## PLAN 4 — DIALOGUE (Durian et Star complotent : « Et filme tout. ») — image P_star_durian-vestiaire
+```
+Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
+CAMERA: starts on a medium two-shot with Star and King Durian large in frame in a dark corner of the locker room, then a slow push-in on Durian's gold-tooth grin, both staying in frame.
+Setting: a dark locker room under the arena, metal lockers, a single flickering light, benches, bandages and water bottles. Fixed palette: dirty green-grey under one flickering cold white bulb, deep black shadows, rusty metal.
+Characters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both characters are visible in every frame, nobody leaves the shot. On the left: Star is a young star fruit woman with a slim athletic body and a glossy yellow star-shaped carambola head with sharp ridges styled like a sleek ponytail, cold golden eyes with glitter makeup, a white and gold tracksuit, gold hoop earrings, white platform sneakers, star tattoos on her neck. On her forehead, a gold fruit sticker that reads "88". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads "99". They keep their fruit heads the whole time, never human, no morphing.
+Forehead stickers stay clearly readable: Star "88", King Durian "99".
+King Durian, on the right, sits on a bench and crushes a water bottle in one hand, splashing water; Star, on the left, leans on a locker, scrolling on her glittering phone, then looks up with a cold smile. Each one reacts to the other.
+A fast, natural back-and-forth conversation that fills the whole shot, no pauses between lines, they talk from the first second to the last: King Durian, very deep growling male voice, slow and menacing, mocking laugh (very different from the other characters): "Star. Le cinq… je le veux dehors." Star, high cold young female voice, mocking, drawling (very different from the other characters): "Le labyrinthe ? Je m'en occupe, mon roi." King Durian, with a low mocking laugh: "Et filme tout." All in French. Only these lines of dialogue, no other words.
+Cold conspiracy: King Durian slow and menacing, Star drawling and amused. The action is still going on at the end, no ending pose, ends mid-action.
+Sound: the roar of a huge crowd muffled through the walls and the ceiling above the whole time, drums thumping faintly; a plastic bottle crunching and water splashing at the very first frame; the flickering bulb buzzing; a phone screen tapping; a low drone under Durian's last line. Sound effects and crowd under the dialogue, voices stay clear.
+No subtitles, no music.
+```
+
+## PLAN 5 — DIALOGUE (Piment lance l'épreuve 2 : le labyrinthe) — image S_piment
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a dutch-angle medium shot of Mister Piment large in frame, then a quick crash zoom on his face as he screams.
@@ -63,7 +77,21 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 5 — DIALOGUE (Star bloque le passage) — image P_grenad_star-labyrinthe
+## PLAN 6 — DIALOGUE (la bande perdue dans le labyrinthe — Coco gentil) — image G_pitaya_grenad_coco-labyrinthe
+```
+Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
+CAMERA: starts on a medium-wide shot with the three characters large in frame walking in a misty corridor of the maze, then a quick whip pan between Grenad and Pitaya, all three staying in frame.
+Setting: a giant maze made of stacked fruit crates and fridge doors, cold blue mist, flashing red lights. Fixed palette: icy blue mist and steel grey, pulsing red alarm lights, cold white fridge light.
+Characters from the image, exactly as they look in the image, no change of size or color, the same three characters the whole time, all three characters are visible in every frame, nobody leaves the shot. On the left: Pitaya is a young dragon fruit woman with an athletic body and a hot-pink dragon fruit head with green-tipped scale-like leaves styled into a spiky mohawk, sharp green eyes with eyeliner, a cropped black leather jacket, a pink sports top, black joggers with green stripes, high-top sneakers, dragon tattoos on her arms. On her forehead, a white fruit sticker that reads "72". In the center: Grenad is a young pomegranate man with a stocky muscular body and a deep red pomegranate head with a small crown-shaped top cut into a sharp fade haircut, wide excited eyes, a red bandana around his neck, an oversized red and black basketball jersey, gold chain, baggy shorts, red sneakers, seed-pattern tattoos on his arms. On his forehead, a white fruit sticker that reads "64". On the right: Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads "80". They keep their fruit heads the whole time, never human, no morphing.
+Forehead stickers stay clearly readable: Pitaya "72", Grenad "64", Coco "80".
+Grenad, in the center, turns around in circles, pointing at two identical corridors; Pitaya, on the left, crosses her arms and rolls her eyes; Coco, on the right, kneels down slightly and offers his huge back with a gentle smile, like a big brother. Each one reacts to the others.
+A fast, natural back-and-forth conversation that fills the whole shot, no pauses between lines, they talk from the first second to the last: Grenad, loud raspy young male voice, very fast, always hyped (very different from the other characters): "Wesh, on tourne en rond depuis une heure !" Pitaya, confident young female voice, fast and sharp, sarcastic (very different from the other characters): "T'as dit « à droite », génie." Coco, extremely deep soft male voice, slow and gentle (very different from the other characters): "Je vous porte… si vous êtes fatigués." Grenad: "…Ouais, vas-y." All in French. Only these lines of dialogue, no other words.
+Light comedy between friends: Grenad loud and lost, Pitaya sarcastic, Coco gentle and sweet. The action is still going on at the end, no ending pose, ends mid-action.
+Sound: the distant echo of a huge crowd roaring far away through the maze the whole time, wailing sirens; cold mist hissing; red alarm lights buzzing; Grenad's sneakers squeaking as he spins; a soft warm laugh from Coco at the end. Sound effects and crowd under the dialogue, voices stay clear.
+No subtitles, no music.
+```
+
+## PLAN 7 — DIALOGUE (Star bloque le passage) — image P_grenad_star-labyrinthe
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle shot from behind Grenad looking up at Star standing on top of a wall of crates, both large in frame, then a quick snap zoom on Star's smile.
@@ -77,7 +105,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 6 — COMBAT 10 s (Grenad contre Star dans le labyrinthe — Star déclenche le piège) — image P_grenad_star-labyrinthe
+## PLAN 8 — COMBAT 10 s (Grenad contre Star dans le labyrinthe — Star déclenche le piège) — image P_grenad_star-labyrinthe
 **Grok Imagine : 10 s** (pas 6 s).
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
@@ -93,7 +121,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 7 — DIALOGUE (la porte géante écrase Coco, Pitaya et Grenad) — image G_pitaya_grenad_coco-labyrinthe
+## PLAN 9 — DIALOGUE (la porte géante écrase Coco, Pitaya et Grenad) — image G_pitaya_grenad_coco-labyrinthe
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a stable low-angle medium-wide shot with all three characters large in frame, the giant fridge door pressing down above them, then a slow push-in on Coco's straining face, all three staying in frame.
@@ -107,7 +135,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 8 — PLAN DE COUPE (Figo soulève la porte géante d'une main — ses yeux virent au violet) — image G_pitaya_figo_grenad_coco-labyrinthe
+## PLAN 10 — PLAN DE COUPE (Figo soulève la porte géante d'une main — ses yeux virent au violet) — image G_pitaya_figo_grenad_coco-labyrinthe
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a low-angle medium-wide shot with all four characters large in frame under the huge fridge door, then slow motion as Figo lifts it, ending on a quick push-in on Figo's glowing violet eyes.
@@ -121,7 +149,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 9 — DIALOGUE (les alliés découvrent sa force) — image G_pitaya_figo_grenad_coco-labyrinthe
+## PLAN 11 — DIALOGUE (les alliés découvrent sa force) — image G_pitaya_figo_grenad_coco-labyrinthe
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a stable medium-wide shot with all four characters large in frame, Figo still holding the giant door up with one hand, then a slow push-in that keeps all four faces clearly visible in frame until the last frame.
@@ -135,7 +163,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 10 — DIALOGUE (« Personne doit savoir. ») — ENCHAÎNE : dernière image du plan 9
+## PLAN 12 — DIALOGUE (« Personne doit savoir. ») — ENCHAÎNE : dernière image du plan 11
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: continues smoothly from the last frame with all four characters large in frame, then a slow half-circle tracking shot around them as Figo gently lowers the door behind them, all four staying in frame.
@@ -149,7 +177,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 11 — DIALOGUE (Star envoie une brute contre Figo… et filme) — image P_figo_star-labyrinthe
+## PLAN 13 — DIALOGUE (Star envoie une brute contre Figo… et filme) — image P_figo_star-labyrinthe
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a high-angle shot looking down at Figo alone in a closed corner of the maze, Star large in the foreground on top of the crate wall, then a slow push-in on Star's phone.
@@ -163,7 +191,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 12 — COMBAT 10 s (la brute patate (70) attaque, Figo esquive les mains dans les poches… et l'arrête d'un seul doigt → PRESSÉE) — image P_figo_brute-labyrinthe
+## PLAN 14 — COMBAT 10 s (la brute patate (70) attaque, Figo esquive les mains dans les poches… et l'arrête d'un seul doigt → PRESSÉE) — image P_figo_brute-labyrinthe
 **Grok Imagine : 10 s** (pas 6 s).
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
@@ -179,7 +207,7 @@ Sound: the distant echo of a huge crowd roaring far away through the maze the wh
 No subtitles, no music.
 ```
 
-## PLAN 13 — DIALOGUE (Piment : le cinq sort premier… les caméras ont planté ?!) — image S_piment
+## PLAN 15 — DIALOGUE (Piment : le cinq sort premier… les caméras ont planté ?!) — image S_piment
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a medium shot of Mister Piment large in frame pressed against the booth window with golden binoculars, then a quick snap zoom on his baffled face.
@@ -192,7 +220,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 14 — DIALOGUE (CLIFFHANGER : Star montre la vidéo à Durian — « Ce cinq ment. ») — image P_star_durian-vestiaire
+## PLAN 16 — DIALOGUE (CLIFFHANGER : Star montre la vidéo à Durian — « Ce cinq ment. ») — image P_star_durian-vestiaire
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a stable medium two-shot with Star and King Durian large in frame, the phone screen glowing between them, then a very slow push-in to an extreme close-up of King Durian's narrow yellow eyes reflecting the violet light of the video.

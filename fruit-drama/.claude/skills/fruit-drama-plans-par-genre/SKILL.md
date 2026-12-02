@@ -46,6 +46,7 @@ Rythme de base d'une partie (~1:01) : 8-10 clips dialogués + 4-6 plans de coupe
 - **Plans de coupe** : mains qu'on bande, gants qui se serrent, pieds qui glissent, sueur qui gicle au ralenti, public qui hurle, objet qui vole.
 - **Lumière / son** : contraste fort, contre-jour, golden hour ou projecteurs ; impacts lourds, whoosh, foule, respiration, musique épique.
 - **Règle** : 1 seule action principale par clip (le générateur rate les combats complexes) — enchaîner plusieurs petits clips plutôt qu'un long combat.
+- **Grok Imagine (10 s)** : préférer 1 à 2 vrais clips COMBAT de 10 s par partie (3 en finale) à des combats morcelés en plans de coupe de 2 s : chorégraphie minutée « 0-3 s / 3-6 s / 6-8 s / 8-10 s », une action claire par temps et par perso, une caméra par temps, 2-3 cris courts max, clip gardé en entier (`duree: 10`, `entier: true` s'il y a des cris).
 
 ## ✨ Fantastique / magie / science-fiction
 - **Rythme** : moyen, avec des plans « waouh » plus longs.

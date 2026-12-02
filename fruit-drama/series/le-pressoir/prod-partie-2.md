@@ -1,6 +1,6 @@
 # Le Pressoir — Production Partie 2/4
 
-11 clips dialogués + 4 plans de coupe muets (`repliques: []`, `garder: 2`). Coupe sèche partout (pas de `transition`, pas de « Précédemment »). Images : voir `grok-partie-2.md`.
+Plans COMBAT de 10 s (`duree: 10`, `entier: true` quand il y a des cris : le montage garde tout le clip), dialogues de 6 s resserrés autour de la voix, plans de coupe muets `garder: 2`. Le plan 10 ENCHAÎNE depuis la dernière image du plan 9. Coupe sèche partout (pas de `transition`, pas de « Précédemment »). Images : voir `grok-partie-2.md`.
 
 ```yaml
 # fruitpipe:partie
@@ -12,14 +12,13 @@ plans:
   - {n: 3, duree: 6, decor: vestiaire, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [], garder: 2}
   - {n: 4, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq a survécu ?! Par miracle !"}, {perso: piment, texte: "Épreuve deux : le LABYRINTHE !"}, {perso: piment, texte: "Sortez vite… ou finissez PRESSÉS !"}]}
   - {n: 5, duree: 6, decor: labyrinthe, persos: [grenad, star], image: "", video: "", repliques: [{perso: star, texte: "Coucou, les losers. Perdus ?"}, {perso: grenad, texte: "La star ! Descends si t'es chaude !"}, {perso: star, texte: "Avec plaisir, chéri."}, {perso: grenad, texte: "Viens !"}]}
-  - {n: 6, duree: 6, decor: labyrinthe, persos: [grenad, star], image: "", video: "", repliques: [], garder: 2}
-  - {n: 7, duree: 6, decor: labyrinthe, persos: [grenad, star], image: "", video: "", repliques: [{perso: grenad, texte: "Reviens ici, l'étoile !"}, {perso: star, texte: "On finira ça en duel, pépin."}, {perso: grenad, texte: "Quand tu veux !"}, {perso: star, texte: "Là, j'ai mieux à faire."}]}
-  - {n: 8, duree: 6, decor: labyrinthe, persos: [pitaya, grenad, coco], image: "", video: "", repliques: [{perso: coco, texte: "Trop… lourd…"}, {perso: grenad, texte: "Lâche pas, Coco !"}, {perso: pitaya, texte: "Poussez ! Poussez !"}, {perso: coco, texte: "Partez… sans moi."}]}
-  - {n: 9, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [], garder: 2}
-  - {n: 10, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: figo, texte: "Sortez. Maintenant."}, {perso: grenad, texte: "Frérot… tes yeux… ils sont VIOLETS !"}, {perso: pitaya, texte: "D'une main ?!"}, {perso: coco, texte: "Petit… qui es-tu ?"}]}
-  - {n: 11, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: figo, texte: "Personne doit savoir. Promettez."}, {perso: grenad, texte: "Juré ! …Mais c'était trop stylé, frérot."}, {perso: pitaya, texte: "Ton secret est en sécurité, le cinq."}]}
-  - {n: 12, duree: 6, decor: labyrinthe, persos: [figo, star], image: "", video: "", repliques: [{perso: star, texte: "Je t'ai trouvé un copain. Soixante-dix. Souris, je filme."}, {perso: figo, texte: "J'veux pas me battre."}]}
-  - {n: 13, duree: 6, decor: labyrinthe, persos: [figo], image: "", video: "", repliques: [], garder: 2}
-  - {n: 14, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq sort PREMIER !"}, {perso: piment, texte: "Je l'ai même pas vu passer !"}, {perso: piment, texte: "Les caméras ont planté ?!"}]}
-  - {n: 15, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: star, texte: "Regarde ça, mon roi."}, {perso: durian, texte: "…Lui ? Ça ?"}, {perso: star, texte: "Ce cinq ment."}, {perso: durian, texte: "Alors on le presse. Lui… et ses amis."}]}
+  - {n: 6, duree: 10, decor: labyrinthe, persos: [grenad, star], image: "", video: "", repliques: [{perso: grenad, texte: "Reviens ici, l'étoile !"}, {perso: star, texte: "En duel… plus tard, pépin."}], entier: true}
+  - {n: 7, duree: 6, decor: labyrinthe, persos: [pitaya, grenad, coco], image: "", video: "", repliques: [{perso: coco, texte: "Trop… lourd…"}, {perso: grenad, texte: "Lâche pas, Coco !"}, {perso: pitaya, texte: "Poussez ! Poussez !"}, {perso: coco, texte: "Partez… sans moi."}]}
+  - {n: 8, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [], garder: 2}
+  - {n: 9, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: figo, texte: "Sortez. Maintenant."}, {perso: grenad, texte: "Frérot… tes yeux… ils sont VIOLETS !"}, {perso: pitaya, texte: "D'une main ?!"}, {perso: coco, texte: "Petit… qui es-tu ?"}]}
+  - {n: 10, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: figo, texte: "Personne doit savoir. Promettez."}, {perso: grenad, texte: "Juré ! …Mais c'était trop stylé, frérot."}, {perso: pitaya, texte: "Ton secret est en sécurité, le cinq."}]}
+  - {n: 11, duree: 6, decor: labyrinthe, persos: [figo, star], image: "", video: "", repliques: [{perso: star, texte: "Je t'ai trouvé un copain. Soixante-dix. Souris, je filme."}, {perso: figo, texte: "J'veux pas me battre."}]}
+  - {n: 12, duree: 10, decor: labyrinthe, persos: [figo], image: "", video: "", repliques: [{perso: figo, texte: "Pardon."}], entier: true}
+  - {n: 13, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq sort PREMIER !"}, {perso: piment, texte: "Je l'ai même pas vu passer !"}, {perso: piment, texte: "Les caméras ont planté ?!"}]}
+  - {n: 14, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: star, texte: "Regarde ça, mon roi."}, {perso: durian, texte: "…Lui ? Ça ?"}, {perso: star, texte: "Ce cinq ment."}, {perso: durian, texte: "Alors on le presse. Lui… et ses amis."}]}
 ```

@@ -91,7 +91,7 @@ Forehead stickers stay clearly readable: Figo "5", King Durian "99".
 King Durian, on the right, leans down over Figo and taps Figo's forehead sticker with one thick finger; Figo, on the left, does not move at all and looks back calmly. In the blurred background, the spectators hold their breath.
 A fast, natural back-and-forth conversation that fills the whole shot, no pauses between lines, they talk from the first second to the last: King Durian, very deep growling male voice, slow and menacing, mocking laugh (very different from the other characters): "Un cinq ? Dans MON arène ?" Figo, calm low young male voice, few words, quiet confidence (very different from the other characters): "Je veux pas d'histoires." King Durian, with a low mocking laugh: "Les faibles… on les presse en premier." All in French. Only these lines of dialogue, no other words.
 Cold, slow and menacing: King Durian mocking and cruel, Figo calm and quiet. The action is still going on at the end, no ending pose, ends mid-action.
-Sound: a huge crowd of thousands roaring and chanting in the background the whole time, whistles, stomping feet, drums echoing in the stadium; the arena going quiet; Durian's golden chains clinking; a heavy thud on each finger tap; a low rumbling drone rising on the last line. Sound effects and crowd under the dialogue, voices stay clear.
+Sound: a huge crowd of thousands murmuring and booing Durian in the background, a few whistles, then the arena slowly going quiet, tense; Durian's golden chains clinking; a heavy thud on each finger tap; a low rumbling drone rising on the last line. Sound effects and crowd under the dialogue, voices stay clear.
 No subtitles, no music.
 ```
 

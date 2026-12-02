@@ -48,8 +48,8 @@ def partie(titre, n, bib):
         for k in ("n", "duree", "decor", "persos", "image", "video"):
             if k not in plan:
                 raise SystemExit(f"prod-partie-{n}.md : plan {plan.get('n')}, champ « {k} » manquant")
-        if not 3 <= plan["duree"] <= 8:
-            raise SystemExit(f"Plan {plan['n']} : durée {plan['duree']} s hors limites (3-8 s)")
+        if not 3 <= plan["duree"] <= 10:
+            raise SystemExit(f"Plan {plan['n']} : durée {plan['duree']} s hors limites (3-10 s)")
         if plan["decor"] not in bib["decors"]:
             raise SystemExit(f"Plan {plan['n']} : décor « {plan['decor']} » absent de la bible")
         for pid in plan["persos"]:

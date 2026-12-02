@@ -135,7 +135,10 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
     for k, (p, c) in enumerate(zip(plans, clips)):
         m = mots.get(os.path.basename(c)) if p.get("repliques") else None
         d0 = duree(c)
-        if m:   # on coupe les longs silences avant le 1er mot et après le dernier
+        if m and p.get("entier"):   # plan COMBAT : on garde tout le clip (cris sous-titrés)
+            a, b = 0.0, d0
+            m = [[w, s0, s1] for w, s0, s1 in m]
+        elif m:   # on coupe les longs silences avant le 1er mot et après le dernier
             # le plan 1 garde son début (image d'accroche) ; ailleurs 0,5 s d'air avant la voix
             # coupe serrée « série » : on entre juste avant la 1re parole et on sort juste après la
             # dernière → pas de pose de fin (tête baissée, personnages figés), ça enchaîne

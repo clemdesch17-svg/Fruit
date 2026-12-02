@@ -225,8 +225,8 @@ def cmd_montage(args):
     if total < 61:
         print(f"ATTENTION : {total:.1f} s — TikTok ne rémunère que les vidéos de PLUS d'une minute "
               "(ajoute un plan, --fin 6 ou --sans-coupe).")
-    elif total > 90:
-        print(f"ATTENTION : {total:.1f} s — un peu long, vise 65-75 s.")
+    elif total > 92:
+        print(f"ATTENTION : {total:.1f} s — au-delà d'1:30, vise 65-90 s.")
 
 
 def bilan(titre):

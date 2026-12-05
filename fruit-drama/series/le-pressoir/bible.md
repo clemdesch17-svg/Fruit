@@ -18,43 +18,43 @@
 ### 1. FIGO — le héros (figue) · étiquette FAUSSE « 5 », vraie « ∞ »
 - Calme, discret, gentil, sous-estimé ; se fait passer pour faible pour protéger un secret. Il ne frappe jamais en premier.
 - **Visuel :** Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads "5".
-- **Voix :** calm low young male voice, few words, quiet confidence.
+- **Voix (verrouillée, mot pour mot) :** young man in his early twenties, low husky voice, speaks slowly and quietly in very short sentences, a short tired sigh before he talks, quiet confidence.
 - **Pouvoir (révélé petit à petit) :** une énergie violette qui fait trembler le sol ; ses yeux s'illuminent en violet.
 
 ### 2. ROI DURIAN — le grand méchant (durian) · étiquette « 99 »
 - Champion invaincu, cruel, arrogant, humilie les faibles, veut que personne ne dépasse son chiffre.
 - **Visuel :** King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads "99".
-- **Voix :** very deep growling male voice, slow and menacing, mocking laugh.
+- **Voix (verrouillée, mot pour mot) :** middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences.
 - **Pouvoir :** bouclier d'épines, onde de choc puante (nuage vert).
 
 ### 3. PITAYA — l'alliée (fruit du dragon) · « 72 »
 - Rapide, fière, impulsive, cœur loyal. Premier soutien de Figo.
 - **Visuel :** Pitaya is a young dragon fruit woman with an athletic body and a hot-pink dragon fruit head with green-tipped scale-like leaves styled into a spiky mohawk, sharp green eyes with eyeliner, a cropped black leather jacket, a pink sports top, black joggers with green stripes, high-top sneakers, dragon tattoos on her arms. On her forehead, a white fruit sticker that reads "72".
-- **Voix :** confident young female voice, fast and sharp, sarcastic.
+- **Voix (verrouillée, mot pour mot) :** young woman in her twenties, clear bright alto voice, fast and punchy, Parisian street accent, sarcastic, clicks her tongue.
 - **Pouvoir :** coups de pied de feu rose.
 
 ### 4. GRENAD — l'allié tête brûlée (grenade) · « 64 »
 - Bavard, drôle, explosif, se bat avant de réfléchir.
 - **Visuel :** Grenad is a young pomegranate man with a stocky muscular body and a deep red pomegranate head with a small crown-shaped top cut into a sharp fade haircut, wide excited eyes, a red bandana around his neck, an oversized red and black basketball jersey, gold chain, baggy shorts, red sneakers, seed-pattern tattoos on his arms. On his forehead, a white fruit sticker that reads "64".
-- **Voix :** loud raspy young male voice, very fast, always hyped.
+- **Voix (verrouillée, mot pour mot) :** teenage boy, loud raspy high-pitched voice, talks very fast, French street slang accent, always hyped, laughs while talking.
 - **Pouvoir :** rafale de pépins explosifs (petites explosions rouges, sans danger réaliste).
 
 ### 5. COCO — le géant au grand cœur (noix de coco) · « 80 »
 - Énorme, calme, protecteur, parle peu, très gentil.
 - **Visuel :** Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads "80".
-- **Voix :** extremely deep soft male voice, slow and gentle.
+- **Voix (verrouillée, mot pour mot) :** giant gentle man, extremely deep soft warm bass voice, very slow, almost whispering, long calm pauses.
 - **Pouvoir :** poings de pierre, coquille indestructible.
 
 ### 6. STAR — la rivale (carambole) · « 88 »
 - Arrogante, star des réseaux, bras droit de Durian, peut trahir… ou changer de camp.
 - **Visuel :** Star is a young star fruit woman with a slim athletic body and a glossy yellow star-shaped carambola head with sharp ridges styled like a sleek ponytail, cold golden eyes with glitter makeup, a white and gold tracksuit, gold hoop earrings, white platform sneakers, star tattoos on her neck. On her forehead, a gold fruit sticker that reads "88".
-- **Voix :** high cold young female voice, mocking, drawling.
+- **Voix (verrouillée, mot pour mot) :** young woman, high nasal soprano voice, cold and bored influencer tone, drawls the ends of words, little mocking laugh.
 - **Pouvoir :** coups de pied rotatifs en étoile, éclairs de lumière jaune.
 
 ### 7. MONSIEUR PIMENT — le commentateur
 - Présentateur hystérique et drôle, adore le spectacle ; « ON PRESSE OU ON PRESSE PAS ?! ».
 - **Visuel :** Mister Piment is a tall thin red chili pepper man with a long glossy red chili head curved at the tip and a green stem like a slick quiff, wide crazy eyes, a huge white grin, a shiny gold sequin suit, a black bow tie, holding a golden microphone, standing in a commentator booth above the arena.
-- **Voix :** very loud excited male announcer voice, fast, dramatic, like a wrestling commentator.
+- **Voix (verrouillée, mot pour mot) :** middle-aged man, very loud excited high tenor announcer voice, rolls his R's, stretches the words, screams like a wrestling commentator.
 
 ## Décors fixes (EN)
 - **arene :** a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens showing contestants and their power numbers, spotlights and smoke, orange and purple lighting.
@@ -84,6 +84,7 @@ personnages:
   star: {nom: Star, couleur: "#FFE14D", voix: "high cold young female voice, mocking, drawling", visuel: "Star, star fruit woman, yellow star head, white and gold tracksuit, sticker 88"}
   boss: {nom: "Le Boss", couleur: "#9A9AA8", voix: "deep distorted calm voice through speakers, slow and chilling", visuel: "a hooded silhouette in shadow, only a glowing sticker visible"}
   piment: {nom: Monsieur Piment, couleur: "#FF7A1A", voix: "very loud excited male announcer voice, fast, dramatic", visuel: "Mister Piment, red chili pepper man, gold sequin suit, golden microphone"}
+  brute: {nom: La Brute, couleur: "#A0785A", voix: "huge man, slow dumb booming voice, deep and heavy", visuel: "the potato brute, huge muscular potato man, grey tank top, white sticker 70"}
 decors:
   arene: a giant arena inside an old juice factory at night, huge metal juice press in the center, packed stands, giant screens, spotlights and smoke.
   cabine: a commentator booth high above the arena, neon lights, screens, golden microphone.

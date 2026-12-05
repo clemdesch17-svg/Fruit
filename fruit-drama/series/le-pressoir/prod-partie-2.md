@@ -16,6 +16,6 @@ plans:
   - {n: 6, duree: 10, decor: labyrinthe, persos: [grenad, star], image: "", video: "", repliques: [{perso: grenad, texte: "Descends si t'es chaude, l'étoile !"}, {perso: star, texte: "Avec plaisir, chéri."}, {perso: star, texte: "En duel… plus tard, pépin."}], entier: true}
   - {n: 7, duree: 6, decor: labyrinthe, persos: [pitaya, grenad, coco], image: "", video: "", repliques: [{perso: coco, texte: "Trop… lourd…"}, {perso: grenad, texte: "Lâche pas, Coco !"}, {perso: pitaya, texte: "Pousse ! Pousse !"}, {perso: coco, texte: "Partez… sans moi."}]}
   - {n: 8, duree: 6, decor: labyrinthe, persos: [figo], image: "", video: "", repliques: [], debut: 4.9, fin: 7.6}
-  - {n: 9, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "Frérot… tes yeux… ils sont VIOLETS !"}, {perso: pitaya, texte: "Tu l'as soulevée… d'une main ?!"}, {perso: figo, texte: "Personne doit savoir."}]}
+  - {n: 9, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "Tes yeux… ils sont VIOLETS !"}, {perso: pitaya, texte: "D'une main ?!"}, {perso: figo, texte: "Personne doit savoir."}]}
   - {n: 10, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: star, texte: "Regarde ça, mon roi."}, {perso: durian, texte: "…Lui ? Ça ?"}, {perso: star, texte: "Ce cinq ment."}, {perso: durian, texte: "Alors on le presse. Lui… et ses amis."}]}
 ```

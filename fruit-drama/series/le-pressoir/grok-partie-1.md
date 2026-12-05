@@ -122,21 +122,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 9 — PLAN DE COUPE (pluie de cageots : Coco, Grenad et Pitaya cassent tout) — image G_pitaya_grenad_coco
-```
-Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
-CAMERA: handheld medium shot close to the three characters, they stay large in frame the whole time, the camera never pulls back to a wide shot; slow motion on Coco's stone punch (2-4 s), then back to normal speed.
-Setting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens showing contestants and their power numbers, spotlights and smoke, orange and purple lighting. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke, bright orange sparks. The crowd jumps, waves glowing signs and lights the whole time.
-Characters from the image, exactly as they look in the image, no change of size or color. On the left: Pitaya is a young dragon fruit woman with an athletic body and a hot-pink dragon fruit head with green-tipped scale-like leaves styled into a spiky mohawk, sharp green eyes with eyeliner, a cropped black leather jacket, a pink sports top, black joggers with green stripes, high-top sneakers, dragon tattoos on her arms. On her forehead, a white fruit sticker that reads "72". In the center: Grenad is a young pomegranate man with a stocky muscular body and a deep red pomegranate head with a small crown-shaped top cut into a sharp fade haircut, wide excited eyes, a red bandana around his neck, an oversized red and black basketball jersey, gold chain, baggy shorts, red sneakers, seed-pattern tattoos on his arms. On his forehead, a white fruit sticker that reads "64". On the right: Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads "80". They keep their fruit heads the whole time, never human, no morphing.
-Forehead stickers stay clearly readable: Pitaya "72", Grenad "64", Coco "80".
-Natural, reactive action in the middle of the chaos: the three characters never pose and never look at the camera, they look up at the crates falling on them. 0-2 s: a heavy wooden crate falls right on Grenad, in the center; surprised, he jumps back and the crate smashes at his feet into wood splinters and bouncing apples. 2-4 s: Coco, on the right, steps in front of Grenad to protect him, turns his fist into glowing grey stone and smashes the next falling crate in slow motion. 4-6 s: Pitaya, on the left, spins and kicks a third crate away with a high kick wrapped in pink fire, laughing; Grenad fires a few glowing red seeds that pop like tiny harmless firecrackers.
-Playful anime-style action, everyone stays safe and fine: impacts shown with shockwaves, speed lines and bright colorful sparkles.
-No dialogue.
-Sound: a huge crowd of thousands roaring and chanting in the background the whole time, whistles, stomping feet, drums echoing in the stadium; crates crashing everywhere; a deep stone punch impact with bass; quick popping firecracker sounds; a fire whoosh. Sound effects and wordless crowd noise only, no spoken words, voices stay clear.
-No subtitles, no music.
-```
-
-## PLAN 10 — COMBAT 10 s (Star contre Pitaya façon boxe : jab-cross, esquives, crochet de feu, coup de pied étoile) — image P_star_pitaya
+## PLAN 9 — COMBAT 10 s (Star contre Pitaya façon boxe : jab-cross, esquives, crochet de feu, coup de pied étoile) — image P_star_pitaya
 **Grok Imagine : 10 s** (pas 6 s).
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
@@ -144,7 +130,7 @@ CAMERA: 0-3 s: ring-level low-angle two-shot, both fighters large in frame in th
 Setting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens showing contestants and their power numbers, spotlights and smoke, orange and purple lighting. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke, bright orange sparks. The crowd jumps, waves glowing signs and lights the whole time.
 Characters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both characters are visible in every frame, nobody leaves the shot. On the left: Star is a young star fruit woman with a slim athletic body and a glossy yellow star-shaped carambola head with sharp ridges styled like a sleek ponytail, cold golden eyes with glitter makeup, a white and gold tracksuit, gold hoop earrings, white platform sneakers, star tattoos on her neck. On her forehead, a gold fruit sticker that reads "88". On the right: Pitaya is a young dragon fruit woman with an athletic body and a hot-pink dragon fruit head with green-tipped scale-like leaves styled into a spiky mohawk, sharp green eyes with eyeliner, a cropped black leather jacket, a pink sports top, black joggers with green stripes, high-top sneakers, dragon tattoos on her arms. On her forehead, a white fruit sticker that reads "72". They keep their fruit heads the whole time, never human, no morphing.
 Forehead stickers stay clearly readable: Star "88", Pitaya "72".
-A boxing-style fight mixed with anime fighting magic: guards up, light footwork, fast dodges by slipping, ducking and weaving, parries and counters, every punch charged with fruit power (glowing fists, auras, light trails, shockwaves). Both fighters stay in profile or three-quarters to the camera, faces always visible. Each beat is one clear exchange, one attack and one dodge, parry or counter: 0-3 s: Star, on the left, guard up, fires a quick jab-cross, her fists trailing yellow light; Pitaya, on the right, slips her head to the side, then weaves under the cross. 3-6 s: Pitaya counters with a left hook and a rising uppercut wrapped in bright pink fire; in slow motion Star ducks under the hook and leans back from the uppercut, the flames passing just above her face. 6-8 s: Star spins and throws a star-shaped kick of yellow lightning; Pitaya blocks it with both crossed forearms and slides back on her sneakers, pink juice sparkles flying. 8-10 s: Pitaya charges with a fiery jab; Star parries it with her palm and pushes Pitaya back, right under a giant metal crate hanging high above by a creaking chain.
+A boxing-style fight mixed with anime fighting magic: guards up, light footwork, fast dodges by slipping, ducking and weaving, parries and counters, every punch charged with fruit power (glowing fists, auras, light trails, shockwaves). The fight starts at the very first frame, they never pose. Both fighters stay in profile or three-quarters to the camera, faces always visible, and keep moving all the time; heavy wooden crates keep falling around them and they dodge them while fighting, crates smashing into splinters and bouncing apples at their feet. Each beat is one clear exchange, one attack and one dodge, parry or counter: 0-3 s: Star, on the left, guard up, fires a quick jab-cross, her fists trailing yellow light; Pitaya, on the right, slips her head to the side, then weaves under the cross. 3-6 s: Pitaya counters with a left hook and a rising uppercut wrapped in bright pink fire; in slow motion Star ducks under the hook and leans back from the uppercut, the flames passing just above her face. 6-8 s: Star spins and throws a star-shaped kick of yellow lightning; Pitaya blocks it with both crossed forearms and slides back on her sneakers, pink juice sparkles flying. 8-10 s: Pitaya charges with a fiery jab; Star parries it with her palm and pushes Pitaya back, right under a giant metal crate hanging high above by a creaking chain.
 Playful anime-style action, bare hands and fruit powers only, everyone stays safe and fine: impacts shown with shockwaves, speed lines, bright colorful sparkles and splashes of colorful juice, never anything graphic. Nobody vanishes and nobody gives a thumbs up in this shot.
 Short battle cries shouted during the fight, nothing else is said: Star, high cold young female voice, mocking, drawling (very different from the other characters), at the very start: "On danse, ma rose ?" Pitaya, confident young female voice, fast and sharp, sarcastic (very different from the other characters), on her fire hook: "Rêve pas, la paillette !" Star, at the end: "Trop lente, chérie." All in French. Only these lines of dialogue, no other words. Apart from these lines, only wordless grunts, breaths and battle cries.
 The fight energy is still going on at the end, no ending pose, ends mid-action.
@@ -152,7 +138,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 11 — DIALOGUE (le piège de Star : un cageot géant au-dessus de Pitaya) — image P_star_pitaya
+## PLAN 10 — DIALOGUE (le piège de Star : un cageot géant au-dessus de Pitaya) — image P_star_pitaya
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a medium two-shot with Star and Pitaya large in frame, then a quick tilt up to a giant metal crate swinging and breaking loose from a chain high above Pitaya.
@@ -166,7 +152,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 12 — PLAN DE COUPE (Figo esquive les cageots sans les regarder, les mains dans les poches) — image S_figo
+## PLAN 11 — PLAN DE COUPE (Figo esquive les cageots sans les regarder, les mains dans les poches) — image S_figo
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a side tracking shot following Figo large in frame, slow motion from the very first frame, then a quick push-in on his calm eyes looking up.
@@ -180,7 +166,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 13 — PLAN DE COUPE (3 s) (ralenti : Figo retient le cageot géant d'une main, caché par la poussière) — image P_pitaya_figo
+## PLAN 12 — PLAN DE COUPE (3 s) (ralenti : Figo retient le cageot géant d'une main, caché par la poussière) — image P_pitaya_figo
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts at the very first frame in slow motion as the giant crate comes down on Pitaya and Figo steps in, both large in frame, then a quick push-in through the dust on Figo's glowing eyes.
@@ -194,7 +180,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 14 — DIALOGUE (« Qui m'a sauvée ? ») — image P_pitaya_figo
+## PLAN 13 — DIALOGUE (« Qui m'a sauvée ? ») — image P_pitaya_figo
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a close two-shot as the dust settles, Pitaya and Figo large in frame, the smashed crate lying beside them, then a slow circular tracking shot around them.
@@ -208,7 +194,7 @@ Sound: a huge crowd of thousands roaring and chanting in the background the whol
 No subtitles, no music.
 ```
 
-## PLAN 15 — DIALOGUE (CLIFFHANGER : l'étiquette 5 se décolle… lueur violette) — image S_figo
+## PLAN 14 — DIALOGUE (CLIFFHANGER : l'étiquette 5 se décolle… lueur violette) — image S_figo
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts on a medium close-up of Figo large in frame, alone in a dark corner of the arena, then a very slow push-in on his hand on the corner of his sticker "5" peeling off, a purple glow shining from under it, then a slow rack focus to a dark VIP box high in the stands behind him.

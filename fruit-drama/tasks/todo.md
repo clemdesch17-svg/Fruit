@@ -36,4 +36,4 @@ Outil réel de l'utilisateur : Grok Imagine / Grok Image (prompts compatibles Ve
 - [ ] ~~3.~~ abandonné (P1 déjà en ligne, demande utilisateur) S01E01 : rushes existants copiés dans episodes/S01E01/rushes/, montage ~1 min sans remplissage, QA + planches regardées
 - [ ] ~~4.~~ abandonné (P1) prompts/LISTE_PLANS.md : plans manquants à générer (nouveau hook « fruit dans le pressoir » + alternatives, retour du Durian au climax…)
 - [ ] ~~5.~~ abandonné (P1) Livrer final.mp4, qa_report.md, publish.md + résumé des changements ; commit + push
-- [ ] 6. PROCHAIN : P2 au format ~1 min (rushes/ + LISTE_PLANS + rushes.py/edit.py/qa.py V2 testés dessus) (remplace la proposition 30 s)
+- [x] 6. P2 montée (53,2 s, QA passe) au format ~1 min (rushes/ + LISTE_PLANS + rushes.py/edit.py/qa.py V2 testés dessus) (remplace la proposition 30 s)

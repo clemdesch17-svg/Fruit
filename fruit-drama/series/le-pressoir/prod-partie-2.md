@@ -21,6 +21,7 @@ plans:
   - {n: 12, duree: 6, decor: labyrinthe, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: figo, texte: "Personne doit savoir. Promettez."}, {perso: grenad, texte: "Juré ! …Mais c'était trop stylé, frérot."}, {perso: pitaya, texte: "Ton secret est en sécurité, le cinq."}]}
   - {n: 13, duree: 6, decor: labyrinthe, persos: [figo, star], image: "", video: "", repliques: [{perso: star, texte: "Je t'ai trouvé un copain. Soixante-dix. Souris, je filme."}, {perso: figo, texte: "J'veux pas me battre."}]}
   - {n: 14, duree: 10, decor: labyrinthe, persos: [figo], image: "", video: "", repliques: [{perso: figo, texte: "Pardon."}], entier: true}
-  - {n: 15, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq sort PREMIER !"}, {perso: piment, texte: "Je l'ai même pas vu passer !"}, {perso: piment, texte: "Les caméras ont planté ?!"}]}
-  - {n: 16, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: star, texte: "Regarde ça, mon roi."}, {perso: durian, texte: "…Lui ? Ça ?"}, {perso: star, texte: "Ce cinq ment."}, {perso: durian, texte: "Alors on le presse. Lui… et ses amis."}]}
+  - {n: 15, duree: 6, decor: labyrinthe, persos: [figo], image: "", video: "", repliques: [], garder: 2}
+  - {n: 16, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq sort PREMIER !"}, {perso: piment, texte: "Je l'ai même pas vu passer !"}, {perso: piment, texte: "Les caméras ont planté ?!"}]}
+  - {n: 17, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: star, texte: "Regarde ça, mon roi."}, {perso: durian, texte: "…Lui ? Ça ?"}, {perso: star, texte: "Ce cinq ment."}, {perso: durian, texte: "Alors on le presse. Lui… et ses amis."}]}
 ```

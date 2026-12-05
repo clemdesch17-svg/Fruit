@@ -7,7 +7,7 @@ COMBAT de 10 s gardés entiers (`entier: true`), plan 9 dialogue de 10 s, dialog
 partie: 2
 total: 4
 plans:
-  - {n: 1, duree: 6, decor: vestiaire, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "Tu respires encore, le cinq ?"}, {perso: figo, texte: "Apparemment."}, {perso: durian, texte: "Au labyrinthe… je t'écrase."}, {perso: figo, texte: "On verra."}]}
+  - {n: 1, duree: 6, decor: vestiaire, persos: [figo, durian], image: "", video: "", repliques: [{perso: durian, texte: "Tu respires encore, le cinq ?"}, {perso: figo, texte: "Apparemment."}, {perso: durian, texte: "Au labyrinthe… je t'écrase."}, {perso: figo, texte: "On verra."}], debut: 0, fin: 8.5}
   - {n: 2, duree: 6, decor: vestiaire, persos: [pitaya, figo, grenad, coco], image: "", video: "", repliques: [{perso: grenad, texte: "Wesh, le piquant t'a dans le viseur, frérot !"}, {perso: pitaya, texte: "On fait équipe. Tous les quatre."}, {perso: coco, texte: "…Je vous protège."}, {perso: figo, texte: "…D'accord."}]}
   - {n: 3, duree: 6, decor: vestiaire, persos: [star, durian], image: "", video: "", repliques: [{perso: durian, texte: "Star. Le cinq… je le veux dehors."}, {perso: star, texte: "Le labyrinthe ? Laisse-moi faire, mon roi."}, {perso: durian, texte: "Et filme tout."}]}
   - {n: 4, duree: 6, decor: cabine, persos: [piment], image: "", video: "", repliques: [{perso: piment, texte: "Le petit cinq est encore là ?! Par miracle !"}, {perso: piment, texte: "Épreuve deux : le LABYRINTHE !"}, {perso: piment, texte: "Sortez vite… ou finissez PRESSÉS !"}]}

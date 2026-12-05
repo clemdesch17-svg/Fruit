@@ -18,7 +18,7 @@ plans:
   - {n: 9, duree: 10, decor: arene, persos: [star, pitaya], image: "", video: "", repliques: [{perso: star, texte: "On danse, ma rose ?"}, {perso: pitaya, texte: "Rêve pas, la paillette !"}, {perso: star, texte: "Trop lente, chérie."}], entier: true}
   - {n: 10, duree: 6, decor: arene, persos: [star, pitaya], image: "", video: "", repliques: [{perso: star, texte: "Raté. Regarde en haut, ma belle."}, {perso: pitaya, texte: "Hein ?… Oh non."}, {perso: star, texte: "Bye bye, la rose !"}], entier: true}
   - {n: 11, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [], debut: 0.5, fin: 3.0}
-  - {n: 12, duree: 6, decor: arene, persos: [pitaya, figo], image: "", video: "", repliques: [], garder: 3}
+  - {n: 12, duree: 6, decor: arene, persos: [pitaya, figo], image: "", video: "", repliques: [], entier: true}
   - {n: 13, duree: 6, decor: arene, persos: [pitaya, figo], image: "", video: "", repliques: [{perso: pitaya, texte: "Qui m'a sauvée ? Il pèse une tonne !"}, {perso: figo, texte: "Personne. Les cageots, ça glisse."}, {perso: pitaya, texte: "Ça glisse ?! Sérieux ?!"}]}
   - {n: 14, duree: 6, decor: arene, persos: [figo], image: "", video: "", repliques: [{perso: piment, texte: "Figo, niveau cinq… QUALIFIÉ ?! Personne a rien vu !"}, {perso: figo, texte: "Tiens encore un peu… jusqu'à la finale."}]}
 ```

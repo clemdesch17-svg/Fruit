@@ -1,0 +1,225 @@
+{
+ "serie": "le-pressoir",
+ "episode": "S01E03",
+ "partie": 3,
+ "total": 4,
+ "accroche": "IL PRESSE SES AMIS|UN PAR UN",
+ "accroche_duree": 2.0,
+ "plans": [
+  {
+   "id": "P01",
+   "role": "HOOK (2 variantes : P01 + P01b)",
+   "clip": "P01.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "coco",
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Tes amis vont te regarder tomber."
+    },
+    {
+     "perso": "coco",
+     "texte": "Je tiens… pour eux."
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-2 s: tight low-angle two-shot, slow motion on the impact as Durian's spiky fist slams into Coco's crossed stone forearms; 2-4 s: close shot on Durian's cruel grin; 4-6 s: close shot on Coco's calm brave face, Durian still in frame.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads \"80\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Coco \"80\", King Durian \"99\".\n0-2 s: King Durian, on the right, slams a huge spiky punch into Coco's guard; Coco, on the left, blocks with both forearms turned to grey stone, thin cracks spreading on the stone. 2-4 s: Durian leans in, pressing harder. 4-6 s: Coco holds, teeth clenched, the stone cracking more. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), at the very first frame, mocking: \"Tes amis vont te regarder tomber.\" Coco, giant gentle man, extremely deep soft warm bass voice, very slow, almost whispering, long calm pauses (very different from the other characters), at 3.5 seconds, gently but firmly: \"Je tiens… pour eux.\" Then one second of silence, only the stone cracking. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nBrutal tension: Durian cruel and mocking, Coco calm and brave. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; a massive bass punch impact in slow motion at the very first frame (0-2 s); stone cracking and the crowd gasping (2-4 s); a deeper crack (4-6 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "P_coco_durian (n°9)"
+  },
+  {
+   "id": "P02",
+   "role": "ESCALADE — combat",
+   "clip": "P02.mp4",
+   "duree_grok": 10,
+   "persos": [
+    "coco",
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Craque !"
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-3 s: handheld camera circling around the two fighters, both large in frame in three-quarters; 3-6 s: ring-level low-angle shot, slow motion on Durian leaning back from the stone uppercut; 6-8 s: wide side shot, slow motion on the green shockwave; 8-10 s: extreme close-up of Coco's gentle dizzy face.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads \"80\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Coco \"80\", King Durian \"99\".\nA boxing-style fight mixed with anime fighting magic: guards up, light footwork, fast dodges by slipping, ducking and weaving, every punch charged with fruit power (glowing fists, auras, light trails, shockwaves). Both fighters stay in profile or three-quarters, faces always visible. 0-3 s: Coco, on the left, fires a jab-cross with fists of glowing grey stone; King Durian, on the right, slips the jab and blocks the cross on a dome-shaped shield of sharp green thorns, sparks bursting. 3-6 s: Durian swings a heavy spiky hook; Coco blocks it with crossed stone forearms, cracks appearing, then counters with a stone uppercut that Durian dodges by leaning back with a cruel grin. 6-8 s: in slow motion, Durian releases a thick green stinking shockwave from his thorny body; Coco's stone guard crumbles into harmless dust. 8-10 s: Coco is pushed back across the floor and drops to sit, dizzy but fine, little stars spinning over his head. Nobody gives a thumbs up in this shot.\nPlayful anime-style action, bare hands and fruit powers only, everyone stays safe and fine: impacts shown with shockwaves, speed lines and bright colorful sparkles, never anything graphic.\nShort lines shouted during the action, nothing else is said: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), on the shockwave, roaring: \"Craque !\" Apart from this line, only wordless grunts, breaths and battle cries. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nThe fight energy is still going on at the end. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium, a big wordless \"OHHH!\" from the crowd on every impact, boos every time King Durian strikes; two heavy stone punches and a crackle of thorns (0-3 s); stone cracking and a whoosh (3-6 s); a deep bass shockwave boom and stone crumbling in slow motion (6-8 s); bare feet sliding and a soft thud (8-10 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "P_coco_durian (n°9)"
+  },
+  {
+   "id": "P03",
+   "role": "ESCALADE — Coco PRESSÉ",
+   "clip": "P03.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "coco",
+    "durian"
+   ],
+   "repliques": [],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on a medium shot with Coco sitting large in frame and King Durian standing behind, then a slow push-in on Coco's sticker turning grey.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Coco is a giant coconut man with a huge muscular body and a hairy brown coconut head with short braided coconut-fiber dreadlocks tied back, gentle small eyes, a thick beard of coconut fibers, a sleeveless white tank top, tribal tattoos covering his arms, green cargo pants, bare feet. On his forehead, a white fruit sticker that reads \"80\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Coco \"80\", King Durian \"99\".\nAt the very first frame, Coco, on the left, sitting dizzy on the floor, smiles gently and raises a big thumbs up as his sticker \"80\" turns grey, then he vanishes in a bright sparkling flash of orange light, teleported safely out of the arena; King Durian, on the right, does not move. Nobody looks at the camera.\nNo dialogue.\nSad but gentle. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; the crowd falling silent; a soft bell-like tone as the sticker turns grey; a sparkling whoosh. Sound effects and wordless crowd noise only, no spoken words.\nNo subtitles, no music.",
+   "image": "P_coco_durian (n°9)"
+  },
+  {
+   "id": "P04",
+   "role": "ESCALADE — Figo veut riposter",
+   "clip": "P04.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "pitaya",
+    "figo"
+   ],
+   "repliques": [
+    {
+     "perso": "figo",
+     "texte": "Il va payer."
+    },
+    {
+     "perso": "pitaya",
+     "texte": "Pas ici. Tout le monde regarde."
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-2 s: medium two-shot, both large in frame; 2-4 s: quick crash zoom on Figo's eyes flashing violet; 4-6 s: close shot on Pitaya holding his arm, Figo still in frame.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Pitaya is a young dragon fruit woman with an athletic body and a hot-pink dragon fruit head with green-tipped scale-like leaves styled into a spiky mohawk, sharp green eyes with eyeliner, a cropped black leather jacket, a pink sports top, black joggers with green stripes, high-top sneakers, dragon tattoos on her arms. On her forehead, a white fruit sticker that reads \"72\". On the right: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Pitaya \"72\", Figo \"5\".\n0-2 s: Figo, on the right, clenches his fists, the metal floor trembling under his sneakers. 2-4 s: his calm dark eyes flash violet for a split second; Pitaya, on the left, grabs his arm firmly. 4-6 s: Figo breathes out, his eyes turn dark again; Pitaya keeps holding him, glancing at the crowd. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: Figo, young man in his early twenties, low husky voice, speaks slowly and quietly in very short sentences, a short tired sigh before he talks, quiet confidence (very different from the other characters), at 0.5 seconds, very low: \"Il va payer.\" Pitaya, young woman in her twenties, clear bright alto voice, fast and punchy, Parisian street accent, sarcastic, clicks her tongue (very different from the other characters), at 2.5 seconds, fast and firm: \"Pas ici. Tout le monde regarde.\" Then one second of silence. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nAnger held back: Figo burning inside, Pitaya firm. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; the metal floor rumbling (0-2 s); a deep violet hum on the eye flash (2-4 s); a single heavy heartbeat (4-6 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "P_pitaya_figo (n°7)"
+  },
+  {
+   "id": "P05",
+   "role": "ESCALADE — Durian nargue",
+   "clip": "P05.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Huez plus fort ! J'adore ça."
+    },
+    {
+     "perso": "durian",
+     "texte": "Le prochain… c'est votre petit cinq."
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-3 s: low-angle medium shot of King Durian large in frame, arms wide open, glowing foam signs flying past; 3-6 s: slow push-in on his face as he points.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: King Durian \"99\".\n0-3 s: King Durian spreads his arms toward the booing stands and soaks it up with a cruel grin; foam signs bounce harmlessly on his thorns. 3-6 s: he slowly points one thick finger toward a corner of the arena off-screen. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), at the very first frame, laughing: \"Huez plus fort ! J'adore ça.\" King Durian, at 3 seconds, pointing: \"Le prochain… c'est votre petit cinq.\" Then one second of silence. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nPure provocation. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; the whole arena booing at the very first frame (0-3 s); his low cruel chuckle and a low drone under his last line (3-6 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "S_durian (n°2)"
+  },
+  {
+   "id": "P06",
+   "role": "ESCALADE — Piment (1-2 s à l'écran)",
+   "clip": "P06.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "piment"
+   ],
+   "repliques": [
+    {
+     "perso": "piment",
+     "texte": "Le Roi Durian… prend le micro !"
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on a medium shot of Mister Piment large in frame pressing his headset to his ear, then a quick snap zoom on his shocked face.\nSetting: a commentator booth high above the arena, neon lights, screens, golden microphone. Fixed palette: neon pink and gold, glowing screens, orange and purple arena spotlights flashing through the big window.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Mister Piment is a tall thin red chili pepper man with a long glossy red chili head curved at the tip and a green stem like a slick quiff, wide crazy eyes, a huge white grin, a shiny gold sequin suit, a black bow tie, holding a golden microphone, standing in a commentator booth above the arena. They keep their fruit heads the whole time, never human, no morphing.\nAt the very first frame, Mister Piment listens to his headset, eyes going wide, then grabs his golden microphone with both hands and leans over the arena; the screens behind him flash red, no readable text. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: Mister Piment, middle-aged man, very loud excited high tenor announcer voice, rolls his R's, stretches the words, screams like a wrestling commentator (very different from the other characters), at the very first frame, shocked then thrilled: \"Le Roi Durian… prend le micro !\" Then he freezes, mouth open, the crowd roaring. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nShock turning into excitement. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; a headset crackle at the very first frame; a drum roll; a heavy boom at the end. Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "S_piment (n°1)"
+  },
+  {
+   "id": "P07",
+   "role": "RELANCE (2 variantes : P07 + P07b)",
+   "clip": "P07.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Regardez votre petit cinq !"
+    },
+    {
+     "perso": "durian",
+     "texte": "Il TRICHE !"
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-2 s: low-angle medium shot of King Durian large in frame with the golden microphone, the giant screen glowing violet behind him; 2-4 s: quick push-in on the giant screen behind him (it is already in the image); 4-6 s: back on Durian, roaring into the microphone.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: King Durian \"99\".\n0-2 s: King Durian raises the golden microphone and points behind him at the giant screen. 2-4 s: on the giant screen, the blurry violet-lit image of a small hooded figure holding a giant steel door with one hand, no readable text. 4-6 s: Durian roars into the microphone; the crowd stands up and boos. The screen stays exactly the same the whole time, flat, never changes shape. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), at the very first frame, booming into the microphone: \"Regardez votre petit cinq !\" King Durian, at 3 seconds, roaring: \"Il TRICHE !\" Then one second of silence, only the crowd booing. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nPublic accusation, a scandal. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium; his voice echoing through giant speakers (0-2 s); the giant screen buzzing and a violet hum (2-4 s); the whole arena booing (4-6 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "S_durian-micro-ecran (n°30, NOUVELLE image)"
+  },
+  {
+   "id": "P08",
+   "role": "RELANCE — Figo hué",
+   "clip": "P08.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "figo"
+   ],
+   "repliques": [],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on a medium shot of Figo large in frame alone in the middle of the arena, then a slow push-in to a close-up of his calm face.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\".\nAt the very first frame, glowing foam signs and paper cups rain around Figo and bounce off harmlessly; he stays perfectly still, hands in his hoodie pocket, then slowly raises his eyes toward Durian off-screen. Nobody looks at the camera.\nNo dialogue.\nAlone against everyone, calm. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium booing and whistling; foam signs bouncing; a slow heartbeat. Sound effects and wordless crowd noise only, no spoken words.\nNo subtitles, no music.",
+   "image": "S_figo (n°3)"
+  },
+  {
+   "id": "P09",
+   "role": "CLIMAX — Durian frappe, Figo esquive (2 variantes : P09 + P09b)",
+   "clip": "P09.mp4",
+   "duree_grok": 10,
+   "persos": [
+    "figo",
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Montre-leur, tricheur !"
+    },
+    {
+     "perso": "figo",
+     "texte": "J'ai rien fait."
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-3 s: handheld camera circling around the two, both large in frame in three-quarters; 3-6 s: ring-level low angle, slow motion on Figo ducking under the hook; 6-8 s: wide shot, the green cloud exploding; 8-10 s: close shot inside the thinning cloud, both faces visible.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\", King Durian \"99\".\nBoxing-style action with anime magic, only King Durian attacks, Figo never hits back. 0-3 s: King Durian, on the right, throws a heavy spiky jab-cross; Figo, on the left, hands in his hoodie pocket, slips each punch by an inch. 3-6 s: Durian swings a huge hook charged with green aura; Figo ducks under it in slow motion, calm. 6-8 s: Durian roars and a thick green stinking cloud bursts out of all his thorns, swallowing them both. 8-10 s: inside the cloud, Durian pulls back his fist for a massive punch; Figo stands still, his eyes starting to glow violet.\nPlayful anime-style action, bare hands and fruit powers only, everyone stays safe and fine: impacts shown with shockwaves, speed lines and bright colorful sparkles, never anything graphic.\nShort lines shouted during the action, nothing else is said: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), at the very first frame, roaring: \"Montre-leur, tricheur !\" Figo, young man in his early twenties, low husky voice, speaks slowly and quietly in very short sentences, a short tired sigh before he talks, quiet confidence (very different from the other characters), at 4 seconds, calm, ducking: \"J'ai rien fait.\" Apart from these lines, only wordless grunts and breaths. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nRage against calm. The action is still going on at the end, no ending pose, ends mid-action.\nSound: a huge crowd of thousands roaring in the background the whole time, drums echoing in the stadium booing; heavy punch whooshes missing by an inch (0-3 s); a slow-motion whoosh (3-6 s); a deep roar and green smoke hissing violently (6-8 s); muffled arena, a low violet hum (8-10 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "P_figo_durian (n°6)"
+  },
+  {
+   "id": "P10",
+   "role": "CLIMAX — il attrape le poing (2 variantes : P10 + P10b)",
+   "clip": "P10.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "figo",
+    "durian"
+   ],
+   "repliques": [],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on a medium two-shot inside a thick green cloud, both large in frame, then slow motion on the impact, then a quick push-in on Figo's hand gripping the huge fist.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\", King Durian \"99\".\nAt the very first frame, King Durian, on the right, throws a massive spiky punch through the green cloud; Figo, on the left, catches the whole fist in his open hand without moving back at all, his eyes glowing violet, a ring of violet shockwave pushing the smoke away around them. Nobody looks at the camera.\nPlayful anime-style action, bare hands and fruit powers only, everyone stays safe and fine: impacts shown with shockwaves, speed lines and bright colorful sparkles, never anything graphic.\nNo dialogue.\nSilent power. The action is still going on at the end, no ending pose, ends mid-action.\nSound: the crowd muffled and coughing far away; a heavy punch impact frozen in slow motion at the very first frame; a deep violet hum; a bass boom. Sound effects only, no spoken words.\nNo subtitles, no music.",
+   "image": "P_figo_durian (n°6)"
+  },
+  {
+   "id": "P11",
+   "role": "CLIFFHANGER (2 variantes : P11 + P11b)",
+   "clip": "P11.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "figo",
+    "durian"
+   ],
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Ta main… a pas bougé."
+    },
+    {
+     "perso": "figo",
+     "texte": "Touche à mes amis… et tu verras."
+    }
+   ],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame. 0-2 s: close two-shot, face to face in the thinning green smoke, both large in frame; 2-3 s: tilt down to Durian's trembling hand; 3-6 s: slow push-in on Figo's face, Durian blurred beside him.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same two characters the whole time, both visible in every frame, nobody leaves the shot, nobody changes places. On the left: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". On the right: King Durian is a huge muscular durian man with a massive spiky green-brown durian head covered in sharp thorns, narrow yellow eyes, a cruel grin with a gold tooth, a black sleeveless fur-lined coat over a bare tattooed chest, golden chains, black combat boots. On his forehead, a gold supermarket fruit sticker that reads \"99\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\", King Durian \"99\".\n0-2 s: King Durian, on the right, pulls his fist back and stares at his own trembling hand, shaken. 2-4 s: Figo, on the left, looks straight at him, calm. 4-6 s: Figo's eyes ignite bright violet and the vine tattoos on his forearms light up. Nobody looks at the camera.\nThe talking starts at the very first frame, no silence before the first line, short lines: King Durian, middle-aged man, booming deep bass voice, gravelly and rough, slow heavy words, a low cruel chuckle between sentences (very different from the other characters), at the very first frame, whispering, shaken: \"Ta main… a pas bougé.\" Figo, young man in his early twenties, low husky voice, speaks slowly and quietly in very short sentences, a short tired sigh before he talks, quiet confidence (very different from the other characters), at 2.5 seconds, quietly, coldly: \"Touche à mes amis… et tu verras.\" Then one second of silence while his eyes light up. All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.\nWhispered menace: Durian shaken for the first time, Figo cold. The action is still going on at the end, no ending pose, ends mid-action.\nSound: the arena muffled; green smoke hissing (0-2 s); a slow heartbeat (2-4 s); a deep violet hum rising, then a heavy boom at the very end (4-6 s). Sound effects and crowd under the voices, voices stay clear.\nNo subtitles, no music.",
+   "image": "P_figo_durian (n°6)"
+  },
+  {
+   "id": "P12",
+   "role": "CLIFFHANGER — insert final (2 variantes : P12 + P12b)",
+   "clip": "P12.mp4",
+   "duree_grok": 6,
+   "persos": [
+    "figo"
+   ],
+   "repliques": [],
+   "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on an extreme close-up of Figo's face in green smoke, then a very slow push-in on his eyes.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\".\nAt the very first frame, Figo's calm dark eyes ignite bright violet, violet light spilling on the smoke around his face, his sticker \"5\" flickering with violet light. Nobody looks at the camera.\nNo dialogue.\nThe secret is out. The action is still going on at the end, no ending pose, ends mid-action.\nSound: total silence, then a deep violet hum swelling and a heavy bass boom. Sound effects only, no spoken words.\nNo subtitles, no music.",
+   "image": "S_figo (n°3)"
+  }
+ ]
+}

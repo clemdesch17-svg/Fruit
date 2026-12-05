@@ -10,3 +10,10 @@
 - [ ] Kit de publication + calendrier (tiktok-trend-scout étape 3)
 - [ ] Publier P1 avec étiquette « contenu IA » ; P2-P4 à J+1, J+2, J+3
 - [ ] Bilan stats après P4 (tiktok-trend-scout étape 4) → lessons.md
+
+## LE PRESSOIR — Partie 2 (refonte « plus naturel, plus intéressant ») — 2026-12-05
+- [x] P1 montée (1:32) + description ; couverture P1 = prompt Grok Image donné
+- [ ] Valider le nouveau découpage P2 (13 plans au lieu de 17, ~1:28)
+- [ ] Réécrire partie-2.md, prod-partie-2.md, grok-partie-2.md
+- [ ] 2 nouvelles images de référence : G_pitaya_grenad_coco-porte (porte déjà visible), S_figo-porte (Figo tient la porte)
+- [ ] Production plan par plan (vérif planche + transcription) → montage → description

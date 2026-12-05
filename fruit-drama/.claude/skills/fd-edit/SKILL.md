@@ -11,6 +11,7 @@ description: Montage d'un épisode fruit drama d'environ 1 minute à partir des 
 - Plans de **1 à 2,5 s** ; 3-4 s seulement pour un gros plan émotion ou une réplique longue ; > 4 s refusé par edit.py.
 - **Couper dans le mouvement** (cut on action), jamais après la fin du geste. Toujours couper les frames figées / le morphing du début et de la fin des clips IA.
 - Coupes sèches ; flash blanc (`"transition": "flash"`) ou whip pan seulement sur un impact. Punch-in 5-10 % (`"punch": 1.08`) sur les répliques fortes.
+- **Logo réel visible (ex. virgule sur les baskets de Figo)** : 1) choisir une fenêtre où il est hors cadre ; 2) sinon `"flou": [[x, y, l, h, t0, t1]]` (coords 1080x1920, t0/t1 en secondes du rush source) → filtre delogo ; vérifier sur une planche recadrée.
 - **Dernière frame = pic du cliffhanger**, coupe nette, aucun écran de fin (seul « PARTIE N ? » en surimpression). Option boucle : dernière image en écho de la première.
 - 1 héros + 1 antagoniste à l'écran ; secondaires ≤ 2 qui parlent.
 
@@ -23,7 +24,7 @@ description: Montage d'un épisode fruit drama d'environ 1 minute à partir des 
 6. Lancer **fd-qa** immédiatement.
 
 ## shots.json (champs lus par edit.py)
-`{"partie", "total", "accroche": "L1|L2", "justification_duree": "", "plans": [{"id", "role", "clip": "P06.mp4", "debut", "fin", "repliques": [{"perso", "texte"}], "raison", "punch", "transition", "texte_ecran"}]}`
+`{"partie", "total", "accroche": "L1|L2", "justification_duree": "", "plans": [{"id", "role", "clip": "P06.mp4", "debut", "fin", "repliques": [{"perso", "texte"}], "raison", "punch", "flou", "transition", "texte_ecran"}]}`
 
 ## Export
 H.264 1080×1920 30 i/s, AAC 48 kHz, `-movflags +faststart`, loudnorm -14 LUFS (fait par `pipeline/montage.py`). Fichiers intermédiaires (listes concat) plutôt que la substitution de processus bash.

@@ -198,6 +198,12 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
         if plans[i].get("punch"):   # punch-in léger (5-10 %) sur une réplique forte
             f = float(plans[i]["punch"])
             vf_clip += f",scale={round(1080 * f / 2) * 2}:{round(1920 * f / 2) * 2},crop=1080:1920"
+        for z in plans[i].get("flou", []):   # effacer un logo : [x, y, l, h] (+ t0, t1 en secondes du rush source) en coords 1080x1920
+            x, y, l, h = (int(v) for v in z[:4])
+            x, y = max(1, x), max(1, y)
+            l, h = min(l, 1078 - x), min(h, 1918 - y)
+            quand = f":enable='between(t,{z[4]},{z[5]})'" if len(z) >= 6 else ""
+            vf_clip += f",delogo=x={x}:y={y}:w={l}:h={h}{quand}"
         if plans[i].get("transition") == "flash":     # changement de scène : flash blanc à l'entrée
             vf_clip += ",fade=t=in:st=0:d=0.25:color=white"
         cmd += ["-vf", vf_clip,

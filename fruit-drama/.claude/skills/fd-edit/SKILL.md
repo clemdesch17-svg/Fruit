@@ -1,37 +1,39 @@
 ---
 name: fd-edit
-description: Montage d'un épisode fruit drama de 30-45 s à partir des clips validés — coupes serrées de 1 à 2,5 s, frame 1 en mouvement, accroche texte, sous-titres fd-captions, coupe nette sur le cliffhanger (pas d'écran de fin). Lit episodes/<EP>/shots.json et produit final.mp4 via scripts/edit.py. À utiliser dès qu'on assemble des clips en vidéo.
+description: Montage d'un épisode fruit drama d'environ 1 minute à partir des rushes de l'utilisateur (episodes/<ID>/rushes/) — inventaire ffprobe, planches 4 i/s à regarder, choix des meilleurs passages et des variantes, coupes dans le mouvement (1-2,5 s), sous-titres fd-captions, coupe nette sur le cliffhanger, edit/montage.md. Scripts rushes.py + edit.py. À utiliser dès que l'utilisateur dépose ou envoie des clips.
 ---
 
-# fd-edit — montage 30-45 s
+# fd-edit — monter à partir de MES rushes
 
-## Règles non négociables
-- **Durée 30-45 s** (edit.py refuse de monter hors de cette plage).
-- **Frame 1 = mouvement** : le 1er plan démarre au milieu d'une action (impact, vol, coup), jamais sur une pose.
-- **Plans de 1 à 2,5 s** ; jamais > 4 s (edit.py refuse) ; plan moyen ≤ 3 s.
-- **1 héros + 1 antagoniste** à l'écran ; les autres = figurants ≤ 2 s, sans sous-intrigue.
-- **Enjeu compris en < 2 s** : image + champ `accroche` (2 lignes max, MAJUSCULES).
-- **Coupe nette** sur le cliffhanger : pas de fondu, pas de carte noire, pas d'écran de fin. Seul « PARTIE N ? » en surimpression.
-- **Compréhensible seul** : le héros est nommé et son chiffre est dit dans l'épisode.
+## Règles
+- Durée **~1 min (50-75 s)** : elle suit l'histoire. **Aucune seconde morte.** Si l'histoire tient en moins, on ne rallonge pas : on liste les plans à générer en plus (avec prompts) dans `prompts/LISTE_PLANS.md`.
+- **Frame 1 = mouvement/choc**, accroche texte (`accroche`) si l'enjeu n'est pas évident.
+- Plans de **1 à 2,5 s** ; 3-4 s seulement pour un gros plan émotion ou une réplique longue ; > 4 s refusé par edit.py.
+- **Couper dans le mouvement** (cut on action), jamais après la fin du geste. Toujours couper les frames figées / le morphing du début et de la fin des clips IA.
+- Coupes sèches ; flash blanc (`"transition": "flash"`) ou whip pan seulement sur un impact. Punch-in 5-10 % (`"punch": 1.08`) sur les répliques fortes.
+- **Dernière frame = pic du cliffhanger**, coupe nette, aucun écran de fin (seul « PARTIE N ? » en surimpression). Option boucle : dernière image en écho de la première.
+- 1 héros + 1 antagoniste à l'écran ; secondaires ≤ 2 qui parlent.
 
 ## Étapes
-1. Planche de chaque clip validé (`fps=2,tile=10x2`) + mots whisper (`rendus/partie-N/mots.json`).
-2. Choisir les fenêtres `debut`/`fin` au dixième de seconde : entrer 0,1-0,3 s avant le 1er mot, sortir juste après le dernier. Une réplique trop longue → deux fenêtres (jump cut) ou on la coupe.
-3. Écrire `episodes/<EP>/shots.json` (format fd-shots) : `clip` relatif au dossier série, `repliques` = **seulement** ce qui est dit dans la fenêtre, mot-clé en MAJUSCULES.
-4. `python3 .claude/skills/fd-edit/scripts/edit.py <serie> <EP>` → `final.mp4` + `coupes.json`.
-5. Lancer **fd-qa** immédiatement. Rien n'est livré sans QA qui passe.
+1. **Inventaire** : `python3 .claude/skills/fd-edit/scripts/rushes.py <serie> <EP>` → `edit/rushes.md` (durée, résolution, fps, audio, paroles whisper) + plans manquants.
+2. **Analyse** : REGARDER chaque `edit/planches_rushes/<clip>.png` (4 i/s) : meilleur passage, frames mortes, défauts IA (mains, visage qui change, objets qui fondent) → couper autour ou prendre la variante.
+3. **Variantes** : pour `P01` / `P01b`, garder la meilleure, raison en une ligne (`raison`).
+4. **Fenêtres** : `debut`/`fin` au dixième (entrer 0,1-0,3 s avant le 1er mot, sortir juste après le dernier) ; `repliques` = seulement ce qui est dit dans la fenêtre, mot-clé en MAJUSCULES.
+5. `python3 .claude/skills/fd-edit/scripts/edit.py <serie> <EP>` → `final.mp4`, `coupes.json`, `edit/montage.md` (ordre, clip, entrée, sortie, durée, raison).
+6. Lancer **fd-qa** immédiatement.
 
-## Structure type (35-40 s)
-| Temps | Rôle | Contenu |
-|---|---|---|
-| 0-3 s | hook | action violente + accroche texte (l'enjeu) |
-| 3-8 s | héros | nom + faiblesse (« niveau CINQ ») |
-| 8-17 s | conflit | l'antagoniste menace / démontre sa force |
-| 17-28 s | épreuve | le héros s'en sort de façon inattendue |
-| 28-37 s | cliffhanger | révélation (œil violet) → coupe sèche |
+## shots.json (champs lus par edit.py)
+`{"partie", "total", "accroche": "L1|L2", "justification_duree": "", "plans": [{"id", "role", "clip": "P06.mp4", "debut", "fin", "repliques": [{"perso", "texte"}], "raison", "punch", "transition", "texte_ecran"}]}`
+
+## Export
+H.264 1080×1920 30 i/s, AAC 48 kHz, `-movflags +faststart`, loudnorm -14 LUFS (fait par `pipeline/montage.py`). Fichiers intermédiaires (listes concat) plutôt que la substitution de processus bash.
+
+## Exemples
+- ✅ Garder 1,6 s d'un clip de 10 s : de l'impact à la réaction, entrée en plein mouvement.
+- ❌ Garder les 10 s d'un clip parce qu'« il est beau » ; ajouter un plan large muet pour atteindre 1 minute.
 
 ## Checklist
-- [ ] 30-45 s · aucun plan > 4 s · plan moyen ≤ 3 s
-- [ ] 1er plan en mouvement + accroche lisible
-- [ ] Sous-titres = texte exact, synchronisés
-- [ ] Dernière image = révélation, pas de noir
+- [ ] Planches de tous les rushes regardées · variantes choisies et justifiées
+- [ ] ~1 min sans seconde morte · relance vers 25-35 s · aucun plan > 4 s
+- [ ] 1er plan en mouvement · dernière image = cliffhanger, pas de noir
+- [ ] `edit/montage.md` rempli

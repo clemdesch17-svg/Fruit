@@ -22,8 +22,18 @@
 ## MISSION « Fruit Drama Viral » — système de skills fd-* (2026-12-05)
 Règles non négociables : épisode 30-45 s, frame 1 = mouvement, 1 héros + 1 antagoniste, enjeu < 2 s, plans 1-2,5 s, coupe nette sans écran de fin, compréhensible seul, design héros fixe.
 Outils réels : Grok Imagine (vidéo) + Grok Image (images) ; ffmpeg + faster-whisper ici ; police Anton (assets/fonts).
-- [ ] 1. Créer les 11 skills dans .claude/skills/ : fd-director, fd-series-bible, fd-story, fd-hook, fd-shots, fd-voice, fd-edit, fd-captions, fd-qa, fd-publish, fd-learn (reprendre les règles Grok déjà validées des anciens skills, les anciens doublons renvoient vers fd-*)
-- [ ] 2. Scripts : fd-edit/scripts/edit.py (montage depuis shots.json, réutilise pipeline/montage.py), fd-captions (sous-titres Anton MAJ 1-3 mots, mot-clé jaune, pop, zone sûre), fd-qa/scripts/qa.py (durée, planches, coupes, ouverture, fin, audio → qa_report.md)
-- [ ] 3. Test : nouvelle P1 du Pressoir 35-45 s à partir des clips existants → series/le-pressoir/episodes/S01E01/{script.md, shots.json, final.mp4, qa_report.md, publish.md}
-- [ ] 4. QA passée avec preuves (ffprobe, planches regardées) + résumé des changements
-- [ ] 5. Appliquer les nouvelles règles à la P2 en cours (resserrer à 30-45 s)
+- [x] 1. Créer les 11 skills dans .claude/skills/ : fd-director, fd-series-bible, fd-story, fd-hook, fd-shots, fd-voice, fd-edit, fd-captions, fd-qa, fd-publish, fd-learn (reprendre les règles Grok déjà validées des anciens skills, les anciens doublons renvoient vers fd-*)
+- [x] 2. Scripts : fd-edit/scripts/edit.py (montage depuis shots.json, réutilise pipeline/montage.py), fd-captions (sous-titres Anton MAJ 1-3 mots, mot-clé jaune, pop, zone sûre), fd-qa/scripts/qa.py (durée, planches, coupes, ouverture, fin, audio → qa_report.md)
+- [x] 3. Test : nouvelle P1 du Pressoir 35-45 s à partir des clips existants → series/le-pressoir/episodes/S01E01/{script.md, shots.json, final.mp4, qa_report.md, publish.md}
+- [x] 4. QA passée avec preuves (ffprobe, planches regardées) + résumé des changements
+- [ ] ~~5.~~ (remplacé par la V2 ci-dessous) Appliquer les nouvelles règles à la P2 en cours (resserrer à 30-45 s)
+
+## MISSION V2 « Fruit Drama Viral » — épisodes ~1 min, montage depuis rushes/ (2026-12-05)
+Règles : 50-75 s (la durée suit l'histoire, zéro seconde morte), relance vers 25-35 s, frame 1 = mouvement/choc, 1 héros + 1 antagoniste (≤ 2 secondaires qui parlent), enjeu < 2 s, plans 1-2,5 s (≤ 3 s sauf gros plan émotion ; > 4 s = échec), coupe nette, compréhensible seul, héros fixe.
+Outil réel de l'utilisateur : Grok Imagine / Grok Image (prompts compatibles Veo / Nano Banana).
+- [x] 1. Mettre à jour les 11 skills fd-* (durée ~1 min, rushes/, LISTE_PLANS.md + noms P01/P02b, variantes des plans clés, 25-35 plans, hook 3/5 critères, bible/univers.md + bible/persos/, légende NUMÉRO X — PARTIE Y, edit/montage.md)
+- [x] 2. (écrits ; qa.py V2 à valider sur la P2) Scripts : fd-edit/scripts/rushes.py (inventaire ffprobe + planches 4 i/s + plans manquants), edit.py (rushes/ → final.mp4 + edit/montage.md, punch-in, texte écran), qa.py (alerte < 40 / > 75 s, temps mort > 1,5 s = échec, relance 25-35 s, 2 dernières s, coupes, ouverture, audio)
+- [ ] ~~3.~~ abandonné (P1 déjà en ligne, demande utilisateur) S01E01 : rushes existants copiés dans episodes/S01E01/rushes/, montage ~1 min sans remplissage, QA + planches regardées
+- [ ] ~~4.~~ abandonné (P1) prompts/LISTE_PLANS.md : plans manquants à générer (nouveau hook « fruit dans le pressoir » + alternatives, retour du Durian au climax…)
+- [ ] ~~5.~~ abandonné (P1) Livrer final.mp4, qa_report.md, publish.md + résumé des changements ; commit + push
+- [ ] 6. PROCHAIN : P2 au format ~1 min (rushes/ + LISTE_PLANS + rushes.py/edit.py/qa.py V2 testés dessus) (remplace la proposition 30 s)

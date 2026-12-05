@@ -36,12 +36,23 @@ Modèle : plan 9 de la P1 du Pressoir (combat de boxe Star/Pitaya, `series/le-pr
 - Image clé de chaque plan d'abord (Grok Image + références de la bible), puis image-to-video dans Grok Imagine. Mêmes références pour un même perso.
 - Bloc canonique du perso collé mot pour mot ; numéros sur le front rappelés : `Forehead stickers stay clearly readable: …`.
 
+## Volume et variantes (épisode ~1 min)
+- **25 à 35 plans** au montage. Un clip Grok de 6-10 s n'est gardé que sur son meilleur passage de 1-2,5 s (ou 2-3 passages s'il change de cadrage) → demander des clips avec **une action claire au milieu**, pas au tout début ni à la fin (les clips IA démarrent et finissent souvent figés).
+- **Plans clés (hook, relance, climax, cliffhanger) : 2 variantes** (`P01.mp4` + `P01b.mp4`), même prompt, autre essai ou autre cadrage.
+- Outil : Grok Imagine / Grok Image (utilisé par l'utilisateur) ; les mêmes prompts anglais fonctionnent dans Veo / Nano Banana (abonnement Gemini).
+
 ## Sortie
+- `episodes/S01E0N/prompts/LISTE_PLANS.md` (liste de tournage pour l'utilisateur) : par plan → numéro, rôle (hook/relance…), image de départ à utiliser, **prompt à copier**, durée Grok (6 ou 10 s), **nom de fichier attendu** (`P01.mp4`, `P02.mp4`, `P02b.mp4`…) à déposer dans `episodes/S01E0N/rushes/`.
 - `episodes/S01E0N/shots.json` : `{"accroche": "...", "plans": [{"id", "clip", "debut", "fin", "persos", "repliques": [{"perso", "texte"}], "prompt_image", "prompt_video", "son", "duree_cible"}]}` (`clip`/`debut`/`fin` remplis une fois le clip validé ; lu par `fd-edit`).
 - `episodes/S01E0N/prompts/planNN.md` prêts à copier.
+
+## Exemples
+- ✅ `CAMERA 0-2s: low angle close-up, fast push-in… ACTION 0-2s: Durian flicks the potato's forehead… 2-4s: the potato flies across the arena…` (une action par tranche, caméra qui change).
+- ❌ `Figo stands in the arena, looking at the camera, then the camera slowly zooms out to reveal the crates` (pose, regard caméra, objets absents de l'image de départ).
 
 ## Checklist
 - [ ] Partition minutée par tranche · caméra différente à chaque tranche
 - [ ] Persos et objets clés dans l'image de départ · solo/duo pour l'action
 - [ ] Personne face caméra · commence dès la 1re image · finit en mouvement
 - [ ] Sans le son, on comprend qui fait quoi
+- [ ] 25-35 plans prévus · 2 variantes pour hook/relance/climax/cliffhanger · noms de fichiers dans LISTE_PLANS.md

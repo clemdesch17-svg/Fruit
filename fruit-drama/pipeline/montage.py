@@ -195,6 +195,9 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
         if not a_audio(c):
             cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest"]
         vf_clip = "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1"
+        if plans[i].get("punch"):   # punch-in léger (5-10 %) sur une réplique forte
+            f = float(plans[i]["punch"])
+            vf_clip += f",scale={round(1080 * f / 2) * 2}:{round(1920 * f / 2) * 2},crop=1080:1920"
         if plans[i].get("transition") == "flash":     # changement de scène : flash blanc à l'entrée
             vf_clip += ",fade=t=in:st=0:d=0.25:color=white"
         cmd += ["-vf", vf_clip,

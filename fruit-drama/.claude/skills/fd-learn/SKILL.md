@@ -22,3 +22,7 @@ Comparer toujours à l'épisode précédent (tendance), pas seulement en absolu.
 ## Sortie
 - Une règle par conclusion dans `tasks/lessons.md` : `[date] | ce qui a mal tourné | règle pour l'éviter`.
 - Mise à jour du skill concerné (fd-hook, fd-story, fd-shots, fd-edit…).
+
+## Exemples
+- ✅ « Temps moyen 3,1 s sur la P1 » → règle : *[date] | ouverture statique, 1er mot à 2 s | frame 1 = impact + texte d'accroche* ; mise à jour de fd-hook.
+- ❌ Conclure « l'algorithme ne nous aime pas » sans regarder temps moyen ni complétion.

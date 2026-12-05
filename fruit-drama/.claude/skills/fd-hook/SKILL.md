@@ -20,5 +20,10 @@ Plan large statique · paysage · perso immobile qui regarde la caméra · logo 
 - Au montage, entrer dans un clip **au milieu du mouvement** (pas au début du clip Grok, souvent plus calme).
 - Prompt Grok du plan hook : `The action starts at the very first frame` + impact dans la tranche 0-1 s + son d'impact `at the very first frame`.
 
+## Exemples
+- ✅ 0 s : un fruit projeté dans le pressoir, gerbe de jus, cri de la foule, texte « LE PLUS FAIBLE FINIT EN JUS » ; 1,5 s : coupe sur Figo impassible → 5/5.
+- ✅ Pichenette du Durian, la patate s'envole + texte → 4/5 (pas de son d'impact fort à 0,2 s).
+- ❌ Plan large d'une patate et d'un durian debout, premier mot à 2 s (« Pathétique. ») → 0/5.
+
 ## Sortie
 Dans `script.md` : les 3 hooks proposés, la grille cochée pour chacun (x/5), le choix motivé.

@@ -7,13 +7,17 @@ description: Préparer la publication TikTok d'un épisode fruit drama — lége
 
 ## Légende
 ```
-<SÉRIE> — PARTIE Y
+NUMÉRO X — PARTIE Y   (NUMÉRO X = nom de la série ; ex. « LE PRESSOIR — PARTIE 1 »)
 <teaser 5-10 mots, suspense ouvert> (« Fig encaisse… ou pas. »)
 <question qui pousse au commentaire> (« Qui gagne : Figo ou Durian ? »)
 #<serie> #fruitdrama #histoireia #ia #animation
 ```
 - **3 à 5 hashtags** : 1-2 larges (#ia #animation), 2 de niche (#fruitdrama #histoireia), 1 au nom de la série. Pas de mur de hashtags.
 - **Toujours activer « Contient des médias générés par IA »**.
+
+## Exemples
+- ✅ « LE PRESSOIR — PARTIE 2 · Le 5 a soulevé la porte… d'une main. · Il cache quoi, d'après vous ? »
+- ❌ « Partie 2 du Pressoir abonnez-vous likez commentez #fyp #pourtoi #viral #tiktok #ia #fruit #drama #funny… » (pas de suspense, mur de hashtags).
 
 ## Couverture
 La frame la plus expressive (visage + action) avec le titre de série en gros (prompt Grok Image ou frame extraite + titre).

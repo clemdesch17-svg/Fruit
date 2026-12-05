@@ -28,6 +28,10 @@ Le Pressoir (verrouillées) — Figo : `young man in his early twenties, low hus
 - Musique (option `series/<serie>/musique.mp3`) : tension/trap/orchestral, montée vers le climax, coupe sèche au cliffhanger. Sinon musique ajoutée dans TikTok.
 - 2 prises si une voix sonne plate : garder la plus expressive.
 
+## Exemples
+- ✅ Figo : « …Salut. » (soupir avant, voix basse, presque rien) — la retenue fait le personnage.
+- ❌ « Bonjour, je m'appelle Figo et je suis niveau cinq. » (exposition, voix plate).
+
 ## Checklist
 - [ ] Lu à voix haute, ça sonne comme une vraie conversation
 - [ ] Voix verrouillée copiée + direction humaine + « Only these lines »

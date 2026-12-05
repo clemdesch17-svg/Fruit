@@ -29,6 +29,10 @@ description: Créer ou charger l'univers et les personnages d'une série fruit d
 - Un objet clé d'une scène (porte, cageot, téléphone) doit être **dans l'image de référence** du plan.
 - Pour Le Pressoir : héros **Figo** (figue « 5 », vrai niveau ∞), antagoniste **Roi Durian** (« 99 ») ; Piment = commentateur (apparitions ≤ 1-2 s) ; Pitaya, Grenad, Coco, Star = secondaires introduits progressivement.
 
+## Exemples
+- ✅ Bloc canonique Figo (EN), collé mot pour mot : « Figo is a young fig man with an athletic human body and a deep purple fig head… a slightly crooked white supermarket fruit sticker that reads "5". »
+- ❌ « a purple fruit guy in a hoodie » (description libre → Grok change le design à chaque plan).
+
 ## Checklist
 - [ ] Concept en 1 phrase compréhensible par un inconnu
 - [ ] Chaque perso : 3 marqueurs, couleur unique, voix verrouillée, bloc canonique

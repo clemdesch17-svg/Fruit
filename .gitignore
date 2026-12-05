@@ -1,3 +1,4 @@
 .env
 **/.env
 __pycache__/
+fruit-drama/series/*/rendus/_montage/

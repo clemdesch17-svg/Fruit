@@ -222,11 +222,11 @@ def cmd_montage(args):
     total, musique = montage.assembler(serie.dossier(args.titre), bib, part, clips, sortie, rappel=rappel,
                                        couper=not args.sans_coupe, fin=args.fin)
     print(f"→ {os.path.relpath(sortie)}  ({total:.1f} s, musique : {'oui' if musique else 'non — ajoute series/<titre>/musique.mp3'})")
-    if total < 61:
-        print(f"ATTENTION : {total:.1f} s — TikTok ne rémunère que les vidéos de PLUS d'une minute "
-              "(ajoute un plan, --fin 6 ou --sans-coupe).")
-    elif total > 92:
-        print(f"ATTENTION : {total:.1f} s — au-delà d'1:30, vise 65-90 s.")
+    # cible rétention : 60-70 s (juste au-dessus d'1 min pour la rémunération, regardé jusqu'au bout)
+    if total < 60:
+        print(f"NOTE : {total:.1f} s — sous 1 min (pas éligible à la rémunération TikTok).")
+    elif total > 70:
+        print(f"ATTENTION : {total:.1f} s — trop long pour la rétention, vise 60-70 s (coupe au script).")
 
 
 def bilan(titre):

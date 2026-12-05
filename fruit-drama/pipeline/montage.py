@@ -40,6 +40,12 @@ def _echappe(texte):
     return texte.replace("\\", "\\\\").replace("{", "(").replace("}", ")").replace("\n", "\\N")
 
 
+def _echappe_dt(texte):
+    """Texte sûr pour drawtext (apostrophes, deux-points, %)."""
+    return (str(texte).replace("\\", "\\\\").replace("'", "\u2019").replace(":", "\\:")
+            .replace("%", "\\%"))
+
+
 def _morceaux(repliques, mots, d):
     """Découpe les répliques en morceaux de 2-3 mots, chacun affiché pendant qu'il est prononcé.
 
@@ -200,35 +206,30 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
     with open(lst, "w") as f:
         f.writelines(f"file '{os.path.abspath(n)}'\n" for n in norm)
     brut = os.path.join(tmp, "brut.mp4")
-    # la carte « Abonne-toi » vient APRÈS le dernier plan (image figée 3 s) pour ne pas
-    # recouvrir le cliffhanger
-    # durée cible : entre 1:00 et 1:02 (TikTok paie au-delà d'1 min) → la carte de fin s'allonge si besoin
-    FIN = max(fin, min(8.0, 61.5 - total))
+    # pas de carte de fin (un écran noir fait swiper) : coupe nette sur le dernier plan
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-                    "-vf", f"tpad=stop_mode=clone:stop_duration={FIN}", "-af", f"apad=pad_dur={FIN}",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-ar", "48000", brut], check=True)
-    # 3) sous-titres + carte de fin + musique
+    # 3) sous-titres + accroche + « Partie N ? » + musique
     ass = os.path.join(tmp, "sous-titres.ass")
     # sous-titres calés sur le moment où chaque mot est prononcé
     ecrire_ass(ass, bib, plans, durees, mots_par_plan, decalage=rappel_dur)
-    debut_carte = total
-    total += FIN
     n, tot = partie["partie"], partie["total"]
-    if n < tot:
-        fin1, fin2 = "ABONNE-TOI ET LIKE", f"POUR LA PARTIE {n + 1} !"
-    else:
-        fin1, fin2 = "ABONNE-TOI ET LIKE", "POUR LA SAISON 2 !"
+    suite = f"PARTIE {n + 1} ?" if n < tot else "SAISON 2 ?"
     police = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    # pas de « Partie N » au début : il est dans la description et la miniature TikTok
     vf = ("eq=contrast=1.07:saturation=1.15:gamma=0.98,unsharp=5:5:0.7:5:5:0.0,"
-          f"ass='{ass}',"
-          # fin : appel à s'abonner pour la partie suivante
-          f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gte(t,{debut_carte})',"
-          f"drawtext=fontfile={police}:text='{fin1}':fontcolor=white:fontsize=80:borderw=7:"
-          f"x=(w-text_w)/2:y=(h-text_h)/2-70:enable='gte(t,{debut_carte})',"
-          f"drawtext=fontfile={police}:text='{fin2}':fontcolor=0xFFD93D:fontsize=84:borderw=8:"
-          f"x=(w-text_w)/2:y=(h-text_h)/2+60:enable='gte(t,{debut_carte})'")
+          f"ass='{ass}'")
+    # accroche : texte d'enjeu en gros dès la 1re image (champ `accroche` de prod-partie-N.md)
+    accroche = partie.get("accroche")
+    if accroche:
+        lignes = [l.strip() for l in str(accroche).split("|") if l.strip()]
+        for i, l in enumerate(lignes):
+            vf += (f",drawtext=fontfile={police}:text='{_echappe_dt(l)}':fontcolor=white:fontsize=74:"
+                   f"borderw=8:bordercolor=black:x=(w-text_w)/2:y=230+{i}*95:"
+                   f"enable='lt(t,{rappel_dur + float(partie.get('accroche_duree', 2.8))})'")
+    # fin : petit « Partie N ? » sur les 1,8 dernières secondes, par-dessus l'image (pas d'écran noir)
+    vf += (f",drawtext=fontfile={police}:text='{suite}':fontcolor=0xFFD93D:fontsize=64:borderw=7:"
+           f"bordercolor=black:x=(w-text_w)/2:y=h*0.80:enable='gte(t,{max(0.0, total - 1.8)})'")
     musique = next(iter(sorted(glob.glob(os.path.join(dossier_serie, "musique.*")))), None)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", brut]
     if musique:

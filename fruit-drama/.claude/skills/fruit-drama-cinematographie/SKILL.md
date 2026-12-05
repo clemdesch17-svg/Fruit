@@ -45,9 +45,12 @@ Répliques accrochées aux gestes + fiche voix + direction humaine (voir fruit-d
 | Dialogue à 2 | partition 0-2/2-4/4-6, chacun fait quelque chose (se dépoussière, croise les bras) et réagit, caméra qui tourne lentement | P1 plan 13 |
 | Plan de coupe | 1 seul geste fort, 2-3 s gardées, sans parole | P1 plans 7, 11 |
 
-## 4. Rythme d'une partie (Le Pressoir : ≤ 1:30)
-- **Compter avant de tourner** : 12-13 plans max, dont 2 combats de 10 s ; dialogues ≈ 5-6 s gardés, coupes 2-3 s, carte de fin 4 s. Au-delà → couper au script, pas au montage.
-- Plan 1 = hook visuel dès la 1re seconde. Alterner solo / duo / groupe et large / serré / insert. Les 3 derniers plans resserrent vers le cliffhanger.
+## 4. Rythme d'une partie (retour d'audience du 05/12/2026)
+- **60-70 s max** (rétention d'abord, juste au-dessus d'1 min pour la rémunération) : 9-10 plans, dont 1-2 combats de 10 s. Compter au script, pas au montage.
+- **Les 2 premières secondes posent l'enjeu** : on ouvre sur l'action la plus forte (impact, menace) + texte d'accroche à l'écran (`accroche: "LIGNE 1|LIGNE 2"` dans prod-partie-N.md, ~2,8 s).
+- **Peu de personnages à la fois** : une partie suit 1-2 persos principaux (P1 du Pressoir = le 5 contre le 99) ; les autres arrivent progressivement, en décor d'abord.
+- **Pas de carte de fin** (l'écran noir fait swiper) : coupe nette sur le meilleur plan (révélation, cliffhanger) + petit « Partie N ? » ajouté par le montage.
+- Alterner solo / duo / groupe et large / serré / insert. Les 3 derniers plans resserrent vers le cliffhanger.
 
 ## 5. Montage (`fruitpipe.py montage <serie> <N>`)
 - Dialogues resserrés autour de la voix ; `entier: true` pour garder tout le clip ; `garder: X` pour un plan muet ; `debut` / `fin` pour choisir la fenêtre à la main.

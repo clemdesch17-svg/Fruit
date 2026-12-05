@@ -114,13 +114,13 @@ No subtitles, no music.
 ```
 
 ## P08 — RELANCE — Figo hué
-**Image de départ :** S_figo (n°3) · **Grok Imagine : 6 s** · **Fichier :** `P08.mp4` · Au montage : 2 s
+**Image de départ :** S_figo-propre (n°31, S_figo refaite sans texte ni logo — la n°3 a des néons « BAY » et une virgule de marque) · **Grok Imagine : 6 s** · **Fichier :** `P08.mp4` · Au montage : 2 s
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
 CAMERA: starts at the very first frame on a medium shot of Figo large in frame alone in the middle of the arena, then a slow push-in to a close-up of his calm face.
 Setting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke, no readable text or letters anywhere in the background. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.
-Characters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads "5". They keep their fruit heads the whole time, never human, no morphing.
-Forehead stickers stay clearly readable: Figo "5".
+Characters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, plain worn white sneakers with no logo. On his forehead, a slightly crooked white supermarket fruit sticker that reads "5". He keeps his fruit head the whole time, never human, no morphing.
+Forehead sticker stays clearly readable: Figo "5".
 At the very first frame, glowing foam signs and paper cups rain around Figo and bounce off harmlessly; he stays perfectly still, hands in his hoodie pocket, then slowly raises his eyes toward Durian off-screen. Nobody looks at the camera.
 No dialogue.
 Alone against everyone, calm. The action is still going on at the end, no ending pose, ends mid-action.

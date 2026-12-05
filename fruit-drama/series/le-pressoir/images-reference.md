@@ -153,3 +153,8 @@ Keep Figo exactly as he is in this image: same face, same purple fig head, same 
 ```
 Keep King Durian exactly as he is in this image: same face, same spiky durian head, same black fur-lined coat, same gold chains, same gold sticker "99" on his forehead, same body proportions. Vertical 9:16 cinematic still, Pixar-style 3D animation, low-angle shot. Setting: a giant arena inside an old juice factory at night, packed stands, spotlights and smoke; palette hot orange and electric purple. King Durian stands full body, large in the frame, holding a golden microphone, pointing behind him with his other hand at a GIANT SCREEN above the arena; on the giant screen, a blurry violet-lit image of a small hooded figure holding a giant steel door above his head with one hand (no face detail, no readable text). Face three-quarters, cruel grin, he does not look at the camera. No text except the forehead sticker, no watermark.
 ```
+
+## 31. S_figo-propre (P3 plan P08 — à faire avec ton image S_figo)
+```
+Keep Figo exactly as he is in this image: same purple fig head, same face, same crooked sticker "5" on his forehead, same black hoodie, same purple vine tattoos, same black cargo pants, same body proportions. Same scene, same arena, same lighting and smoke. Change only this: his sneakers become plain white sneakers with no logo, no swoosh, no brand mark at all; every glowing sign in the crowd shows only simple shapes (hearts, stars, arrows) with no letters and no words anywhere. Figo stands calm and serious, hands in his hoodie pocket, not smiling. Vertical 9:16, Pixar-style 3D animation. No text anywhere except the forehead sticker, no watermark.
+```

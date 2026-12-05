@@ -10,7 +10,10 @@ import json
 import os
 import subprocess
 
-POLICE = "DejaVu Sans"
+POLICE = "Anton"   # fd-captions : police condensée grasse, MAJUSCULES
+DOSSIER_POLICES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts")
+FICHIER_POLICE = os.path.join(DOSSIER_POLICES, "Anton-Regular.ttf")
+JAUNE = "&H003DD9FF"   # #FFD93D en ASS (BGR)
 
 
 def duree(chemin):
@@ -100,14 +103,29 @@ def _morceaux(repliques, mots, d):
     return out
 
 
+def _texte_sous_titre(txt):
+    """MAJUSCULES ; un mot écrit en capitales dans le script (« CENT », « PRESSÉ ») passe en jaune (1 max)."""
+    out, jaune = [], False
+    for m in txt.split(" "):
+        lettres = [c for c in m if c.isalpha()]
+        cle = len(lettres) >= 3 and all(c.isupper() for c in lettres)
+        m2 = _echappe(m.upper())
+        if cle and not jaune:
+            m2 = f"{{\\c{JAUNE}}}{m2}{{\\c&H00FFFFFF}}"
+            jaune = True
+        out.append(m2)
+    return " ".join(out)
+
+
 def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None, decalage=0.0):
     mots_par_plan = mots_par_plan or [None] * len(plans)
     styles = []
     for pid, p in bib["personnages"].items():
-        # gros texte style TikTok, couleur du personnage, contour noir épais, au tiers bas
-        styles.append(f"Style: {pid},{POLICE},96,&H00FFFFFF,&H00FFFFFF,&H00000000,"
-                      "&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,70,70,560,1")
-    styles.append(f"Style: ecran,{POLICE},56,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,-1,0,0,0,"
+        # fd-captions : blanc, contour noir 5 px, légère ombre, centre à ~60 % de la hauteur,
+        # marges latérales larges (colonne de boutons TikTok à droite)
+        styles.append(f"Style: {pid},{POLICE},118,&H00FFFFFF,&H00FFFFFF,&H00000000,"
+                      "&H99000000,0,0,0,0,100,100,1,0,1,5,2,2,130,170,700,1")
+    styles.append(f"Style: ecran,{POLICE},64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,"
                   "100,100,0,0,3,14,0,8,80,80,380,1")
     ev, t = [], decalage
     for plan, d, mots in zip(plans, durees, mots_par_plan):
@@ -120,7 +138,7 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None, decalage=0.0):
                 continue
             # petit effet « pop » à l'apparition
             ev.append(f"Dialogue: 0,{_t(t + a)},{_t(t + b)},{perso},,0,0,0,,"
-                      f"{{\\fscx80\\fscy80\\t(0,90,\\fscx100\\fscy100)}}{_echappe(txt)}")
+                      f"{{\\fscx90\\fscy90\\t(0,80,\\fscx100\\fscy100)}}{_texte_sous_titre(txt)}")
         if plan.get("texte_ecran"):
             ev.append(f"Dialogue: 0,{_t(t + 0.1)},{_t(t + d - 0.1)},ecran,,0,0,0,,{_echappe(plan['texte_ecran'])}")
         t += d
@@ -164,6 +182,8 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
             if m:
                 m = [[w, s0 + a - a2, s1 + a - a2] for w, s0, s1 in m]
             a, b = a2, b2
+            if m:   # ne garder que les mots prononcés dans la fenêtre choisie
+                m = [w for w in m if w[1] >= -0.15 and w[2] <= (b - a) + 0.15]
         fenetres.append((a, b))
         mots_par_plan.append(m)
     # 1) normaliser chaque clip (1080x1920, 30 i/s, audio stéréo 48 kHz, silence si absent)
@@ -216,19 +236,19 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
     ecrire_ass(ass, bib, plans, durees, mots_par_plan, decalage=rappel_dur)
     n, tot = partie["partie"], partie["total"]
     suite = f"PARTIE {n + 1} ?" if n < tot else "SAISON 2 ?"
-    police = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    police = FICHIER_POLICE
     vf = ("eq=contrast=1.07:saturation=1.15:gamma=0.98,unsharp=5:5:0.7:5:5:0.0,"
-          f"ass='{ass}'")
+          f"ass='{ass}':fontsdir='{DOSSIER_POLICES}'")
     # accroche : texte d'enjeu en gros dès la 1re image (champ `accroche` de prod-partie-N.md)
     accroche = partie.get("accroche")
     if accroche:
         lignes = [l.strip() for l in str(accroche).split("|") if l.strip()]
         for i, l in enumerate(lignes):
-            vf += (f",drawtext=fontfile={police}:text='{_echappe_dt(l)}':fontcolor=white:fontsize=74:"
-                   f"borderw=8:bordercolor=black:x=(w-text_w)/2:y=230+{i}*95:"
+            vf += (f",drawtext=fontfile={police}:text='{_echappe_dt(l)}':fontcolor=white:fontsize=104:"
+                   f"borderw=8:bordercolor=black:shadowx=3:shadowy=3:x=(w-text_w)/2:y=210+{i}*125:"
                    f"enable='lt(t,{rappel_dur + float(partie.get('accroche_duree', 2.8))})'")
     # fin : petit « Partie N ? » sur les 1,8 dernières secondes, par-dessus l'image (pas d'écran noir)
-    vf += (f",drawtext=fontfile={police}:text='{suite}':fontcolor=0xFFD93D:fontsize=64:borderw=7:"
+    vf += (f",drawtext=fontfile={police}:text='{suite}':fontcolor=0xFFD93D:fontsize=80:borderw=7:"
            f"bordercolor=black:x=(w-text_w)/2:y=h*0.80:enable='gte(t,{max(0.0, total - 1.8)})'")
     musique = next(iter(sorted(glob.glob(os.path.join(dossier_serie, "musique.*")))), None)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", brut]

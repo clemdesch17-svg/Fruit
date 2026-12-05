@@ -1,0 +1,28 @@
+---
+name: fd-publish
+description: Préparer la publication TikTok d'un épisode fruit drama — légende « NOM — PARTIE Y » + teaser à suspense + question, 3-5 hashtags, mention contenu IA, couverture, horaire, playlist, réponses aux commentaires. Produit publish.md prêt à copier. À utiliser quand une vidéo a passé fd-qa.
+---
+
+# fd-publish — publication
+
+## Légende
+```
+<SÉRIE> — PARTIE Y
+<teaser 5-10 mots, suspense ouvert> (« Fig encaisse… ou pas. »)
+<question qui pousse au commentaire> (« Qui gagne : Figo ou Durian ? »)
+#<serie> #fruitdrama #histoireia #ia #animation
+```
+- **3 à 5 hashtags** : 1-2 larges (#ia #animation), 2 de niche (#fruitdrama #histoireia), 1 au nom de la série. Pas de mur de hashtags.
+- **Toujours activer « Contient des médias générés par IA »**.
+
+## Couverture
+La frame la plus expressive (visage + action) avec le titre de série en gros (prompt Grok Image ou frame extraite + titre).
+
+## Rythme
+- 1 épisode par jour (ou un jour sur deux), **même heure**. Tester 12h-13h et 18h-21h, garder le créneau qui performe.
+- Ne jamais supprimer une vidéo qui marche mal.
+- Une **playlist TikTok** par série ; épingler la Partie 1 sur le profil.
+- Répondre aux 10 premiers commentaires dans l'heure ; les meilleurs deviennent des idées d'épisodes. Épingler un commentaire-question.
+
+## Sortie : `episodes/S01E0N/publish.md`
+Légende prête · hashtags · rappel mention IA · frame de couverture proposée (timecode) · horaire conseillé · commentaire à épingler.

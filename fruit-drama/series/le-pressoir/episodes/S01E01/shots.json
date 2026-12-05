@@ -1,0 +1,26 @@
+{
+  "serie": "le-pressoir",
+  "episode": "S01E01",
+  "partie": 1,
+  "total": 4,
+  "accroche": "LE PLUS FAIBLE|FINIT PRESSÉ",
+  "accroche_duree": 2.6,
+  "plans": [
+    {"id": 1,  "role": "hook",   "clip": "rendus/partie-1/plan01.mp4", "debut": 4.0,  "fin": 6.6,  "persos": ["durian", "brute"], "repliques": []},
+    {"id": 2,  "role": "hook",   "clip": "rendus/partie-1/plan01.mp4", "debut": 7.3,  "fin": 8.95, "persos": ["durian"], "repliques": [{"perso": "durian", "texte": "Suivant."}]},
+    {"id": 3,  "role": "heros",  "clip": "rendus/partie-1/plan05.mp4", "debut": 1.25, "fin": 4.3,  "persos": ["figo"], "repliques": [{"perso": "piment", "texte": "Figo… niveau CINQ… sur cent ?!"}]},
+    {"id": 4,  "role": "heros",  "clip": "rendus/partie-1/plan05.mp4", "debut": 4.35, "fin": 5.45, "persos": ["figo"], "repliques": [{"perso": "figo", "texte": "…Salut."}]},
+    {"id": 5,  "role": "conflit","clip": "rendus/partie-1/plan06.mp4", "debut": 0.0,  "fin": 2.6,  "persos": ["figo", "durian"], "repliques": [{"perso": "durian", "texte": "Un cinq ? Dans MON arène ?"}]},
+    {"id": 6,  "role": "conflit","clip": "rendus/partie-1/plan06.mp4", "debut": 2.85, "fin": 4.0,  "persos": ["figo", "durian"], "repliques": [{"perso": "figo", "texte": "Je veux pas d'histoires."}]},
+    {"id": 7,  "role": "conflit","clip": "rendus/partie-1/plan06.mp4", "debut": 4.65, "fin": 7.3,  "persos": ["figo", "durian"], "repliques": [{"perso": "durian", "texte": "Les faibles… on les PRESSE en premier."}]},
+    {"id": 8,  "role": "conflit","clip": "rendus/partie-1/plan07.mp4", "debut": 1.0,  "fin": 3.2,  "persos": ["figo", "durian"], "repliques": []},
+    {"id": 9,  "role": "epreuve","clip": "rendus/partie-1/plan08.mp4", "debut": 0.0,  "fin": 2.15, "persos": ["piment"], "repliques": [{"perso": "piment", "texte": "Épreuve un : la PLUIE de cageots !"}]},
+    {"id": 10, "role": "epreuve","clip": "rendus/partie-1/plan11.mp4", "debut": 0.5,  "fin": 3.0,  "persos": ["figo"], "repliques": []},
+    {"id": 11, "role": "epreuve","clip": "rendus/partie-1/plan12.mp4", "debut": 0.0,  "fin": 1.95, "persos": ["figo", "pitaya"], "repliques": []},
+    {"id": 12, "role": "epreuve","clip": "rendus/partie-1/plan13.mp4", "debut": 0.0,  "fin": 1.4,  "persos": ["pitaya", "figo"], "repliques": [{"perso": "pitaya", "texte": "Qui m'a sauvée ?"}]},
+    {"id": 13, "role": "epreuve","clip": "rendus/partie-1/plan13.mp4", "debut": 2.4,  "fin": 4.45, "persos": ["pitaya", "figo"], "repliques": [{"perso": "figo", "texte": "Personne. Les cageots, ça glisse."}]},
+    {"id": 14, "role": "climax", "clip": "rendus/partie-1/plan14.mp4", "debut": 0.0,  "fin": 3.4,  "persos": ["figo"], "repliques": [{"perso": "piment", "texte": "Figo, niveau cinq… QUALIFIÉ ?! Personne a rien vu !"}]},
+    {"id": 15, "role": "climax", "clip": "rendus/partie-1/plan14.mp4", "debut": 3.6,  "fin": 7.4,  "persos": ["figo"], "repliques": [{"perso": "figo", "texte": "Tiens encore un peu… jusqu'à la FINALE."}]},
+    {"id": 16, "role": "cliff",  "clip": "rendus/partie-1/plan12.mp4", "debut": 2.0,  "fin": 3.12, "persos": ["figo"], "repliques": []}
+  ]
+}

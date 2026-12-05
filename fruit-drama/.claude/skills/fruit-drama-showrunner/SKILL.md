@@ -34,8 +34,8 @@ Bible + 4 parties, chacune avec miniature (6 mots max), légende + question, 5 h
 « Partie N », « Saison 2 », « Idées xN », « Version courte ».
 
 ## Skills associés (à appliquer)
-- `fruit-drama-cinematographie` : ligne CAMERA variée, ENCHAÎNE/COUPE, rythme.
-- `fruit-drama-jeu-et-voix` : caractères, signatures vocales, dialogues remplis, émotion juste, réactions.
+- `fd-shots` : ligne CAMERA variée, ENCHAÎNE/COUPE, rythme.
+- `fd-voice` : caractères, signatures vocales, dialogues remplis, émotion juste, réactions.
 - `fruit-drama-decors-ambiance` : décors fixes, figurants qui réagissent, lumière, sons d'ambiance.
 - `fruit-drama-plans-par-genre` : recettes de plans selon le genre (romance, comédie, drame, thriller, action/bagarre, fantastique, horreur, télé-réalité) + plans de coupe.
 - `fruit-drama-effets-sonores` : ligne Sound: détaillée (ambiance + bruitages + accent), placée dans le temps.

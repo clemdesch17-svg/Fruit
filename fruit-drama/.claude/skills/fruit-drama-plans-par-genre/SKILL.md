@@ -5,7 +5,7 @@ description: Recettes de plans selon le genre de l'histoire (romance, comédie, 
 
 # Plans par genre
 
-Avant d'écrire les prompts d'une partie, identifier le genre dominant de CHAQUE scène (une partie peut mélanger romance + action) et appliquer la recette correspondante. Compléments : `fruit-drama-cinematographie` (règles générales), `fruit-drama-jeu-et-voix`, `fruit-drama-decors-ambiance`.
+Avant d'écrire les prompts d'une partie, identifier le genre dominant de CHAQUE scène (une partie peut mélanger romance + action) et appliquer la recette correspondante. Compléments : `fd-shots` (règles générales), `fd-voice`, `fruit-drama-decors-ambiance`.
 
 Rythme de base d'une partie (~1:01) : 8-10 clips dialogués + 4-6 plans de coupe muets (1,5-2 s chacun au montage, `garder: 2`). Plus le genre est intense, plus il y a de plans de coupe et plus ils sont courts.
 

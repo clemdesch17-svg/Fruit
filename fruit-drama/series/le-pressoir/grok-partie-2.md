@@ -1,6 +1,6 @@
 # Le Pressoir — Partie 2/4 : prompts pour Grok Imagine (10 plans, 60-70 s)
 
-**Méthode :** chaque prompt suit la « partition minutée » du combat de boxe de la P1 (caméra, action, réplique et son écrits par tranche de secondes) — voir les skills `fruit-drama-cinematographie` et `fruit-drama-jeu-et-voix`. Voix verrouillées : voir `bible.md`.
+**Méthode :** chaque prompt suit la « partition minutée » du combat de boxe de la P1 (caméra, action, réplique et son écrits par tranche de secondes) — voir les skills `fd-shots` et `fd-voice`. Voix verrouillées : voir `bible.md`.
 
 **Images de référence :** G_pitaya_figo_grenad_coco-vestiaire, P_figo_durian-vestiaire, P_star_durian-vestiaire, S_piment, G_pitaya_grenad_coco-labyrinthe, P_grenad_star-labyrinthe, **G_pitaya_grenad_coco-porte (nouvelle, n°28)**, **S_figo-porte (nouvelle, n°29)**, G_pitaya_figo_grenad_coco-labyrinthe, P_figo_brute-labyrinthe (voir `images-reference.md`).
 

@@ -5,6 +5,12 @@ description: Écrire l'arc d'une série fruit drama puis le script d'un épisode
 
 # fd-story — le scénario
 
+## 3 façons de démarrer une série (choisir avec l'utilisateur)
+1. **Pas d'idée** → proposer **10 pitchs** très différents (genre, décor, duel), chacun avec son hook en une ligne ; l'utilisateur choisit un numéro.
+2. **Une idée** (1-2 phrases + persos voulus, images possibles) → tout le reste de A à Z (bible, arc, script, plans).
+3. **Refaire un format qui a marché** → l'utilisateur donne une vidéo/un script viral : on garde **la mécanique** (structure, rythme, type de rebondissement, durée des parties) et on change **tout le reste** — persos, décor, répliques réécrites, look. Jamais de copie des personnages, visuels ou dialogues d'un autre créateur.
+Thèmes qui cartonnent chez les comptes fruits (2026) : drames du quotidien et de famille (belle-mère, mariage, humiliation publique, vengeance), titres choc en une ligne.
+
 ## Avant l'épisode 1
 Écrire l'**arc complet** (4 à 8 épisodes) : une ligne par épisode (enjeu, climax, cliffhanger). Une série = un duel central (outsider contre dominant).
 

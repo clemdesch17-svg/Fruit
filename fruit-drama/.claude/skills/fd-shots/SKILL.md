@@ -34,6 +34,7 @@ Modèle : plan 9 de la P1 du Pressoir (combat de boxe Star/Pitaya, `series/le-pr
 
 ## Cohérence
 - Image clé de chaque plan d'abord (Grok Image + références de la bible), puis image-to-video dans Grok Imagine. Mêmes références pour un même perso.
+- **Image à plusieurs persos (Grok Image)** : joindre une référence par perso et les **numéroter** dans le prompt : `image1 = FIGO (sticker "∞"), image2 = KING DURIAN, image3 = PITAYA…` + `This scene belongs to the same story as the previous references and scenes.` Préciser l'**état** du perso si besoin (`image1 = COCO (sticker gris)`).
 - Bloc canonique du perso collé mot pour mot ; numéros sur le front rappelés : `Forehead stickers stay clearly readable: …`.
 
 ## Volume et variantes (épisode ~1 min)

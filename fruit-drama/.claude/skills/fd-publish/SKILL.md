@@ -20,7 +20,7 @@ NUMÉRO X — PARTIE Y   (NUMÉRO X = nom de la série ; ex. « LE PRESSOIR — 
 - ❌ « Partie 2 du Pressoir abonnez-vous likez commentez #fyp #pourtoi #viral #tiktok #ia #fruit #drama #funny… » (pas de suspense, mur de hashtags).
 
 ## Couverture
-La frame la plus expressive (visage + action) avec le titre de série en gros (prompt Grok Image ou frame extraite + titre).
+La frame la plus expressive (visage + action) avec un **titre choc en 3-6 mots** en très gros (jaune/rouge, contour noir, Anton) + badge **« PARTIE N »** : la grille du profil doit se lire comme une série (ex. « IL ARRACHE SON ÉTIQUETTE », « PARTIE 4 »).
 
 ## Rythme
 - 1 épisode par jour (ou un jour sur deux), **même heure**. Tester 12h-13h et 18h-21h, garder le créneau qui performe.

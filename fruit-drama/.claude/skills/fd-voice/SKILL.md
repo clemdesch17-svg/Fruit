@@ -18,7 +18,8 @@ Le Pressoir (verrouillées) — Figo : `young man in his early twenties, low hus
 ## Dans le prompt Grok
 - Chaque réplique **accrochée à un geste / un moment** : `at the very start`, `on her fire hook`, `at the end, looking away` ; écrire la réaction de celui qui écoute.
 - Après les répliques : `All in French. Real human voice acting like a French-dubbed animated movie: natural breathing, little hesitations, real emotion, changing pitch and rhythm, never flat, never robotic, not text-to-speech. Only these lines of dialogue, no other words.`
-- Volume : 6 s = 12-18 mots ; 10 s = 20-28 mots ; combat = 2-3 cris courts.
+- Volume : **6 s = 8-12 mots** (au-delà : blanc au début puis réplique coupée, vu en P2) ; 10 s = 15-20 mots ; combat = 2-3 cris courts, placés avant 8 s.
+- **Qui parle** : nommer le locuteur par sa **position + un signe visible** (`Figo, on the left, the one in the black hoodie`), surtout quand 2 persos se ressemblent ou sont nombreux — Grok attribue la voix à ce qu'il voit.
 - Voix hors champ : `off-screen through the arena loudspeakers, echoing`. Chiffres en toutes lettres. Éviter les mots que Grok prononce mal (« cageots » → « cajaux »).
 - Personne ne parle à la caméra.
 

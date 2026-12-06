@@ -7,6 +7,338 @@
  "accroche_duree": 2.0,
  "plans": [
   {
+   "id": 1,
+   "role": "hook",
+   "clip": "P01.mp4",
+   "debut": 0.0,
+   "fin": 2.0,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Tes amis vont te regarder tomber."
+    }
+   ],
+   "raison": "choc dès la frame 1 : poing du Durian sur la garde de pierre + menace"
+  },
+  {
+   "id": 2,
+   "role": "contexte",
+   "clip": "P01.mp4",
+   "debut": 4.2,
+   "fin": 6.04,
+   "repliques": [
+    {
+     "perso": "coco",
+     "texte": "Je tiens… pour eux."
+    }
+   ],
+   "raison": "gros plan Coco, garde qui se fissure : le courage",
+   "punch": 1.05
+  },
+  {
+   "id": 3,
+   "role": "escalade",
+   "clip": "P02.mp4",
+   "debut": 0.8,
+   "fin": 2.3,
+   "repliques": [],
+   "raison": "échange de coups, impact lumineux"
+  },
+  {
+   "id": 4,
+   "role": "escalade",
+   "clip": "P02.mp4",
+   "debut": 3.5,
+   "fin": 5.0,
+   "repliques": [],
+   "raison": "avant-bras de Coco qui se fissurent en pierre"
+  },
+  {
+   "id": 5,
+   "role": "escalade",
+   "clip": "P02.mp4",
+   "debut": 6.0,
+   "fin": 7.6,
+   "repliques": [],
+   "raison": "onde verte du Durian"
+  },
+  {
+   "id": 6,
+   "role": "escalade",
+   "clip": "P02.mp4",
+   "debut": 8.0,
+   "fin": 8.7,
+   "repliques": [],
+   "raison": "Coco sonné (avant les pancartes à 9 s)"
+  },
+  {
+   "id": 7,
+   "role": "escalade",
+   "clip": "P03.mp4",
+   "debut": 1.0,
+   "fin": 2.6,
+   "repliques": [],
+   "raison": "Coco cligne et sourit"
+  },
+  {
+   "id": 8,
+   "role": "escalade",
+   "clip": "P03.mp4",
+   "debut": 3.6,
+   "fin": 5.7,
+   "repliques": [],
+   "raison": "autocollant éteint + pouce levé (coupé avant le bug à 5,75 s)"
+  },
+  {
+   "id": 9,
+   "role": "escalade",
+   "clip": "P04.mp4",
+   "debut": 0.0,
+   "fin": 2.1,
+   "repliques": [
+    {
+     "perso": "figo",
+     "texte": "Il va payer."
+    }
+   ],
+   "raison": "yeux violets de Figo, colère",
+   "transition": "flash"
+  },
+  {
+   "id": 10,
+   "role": "escalade",
+   "clip": "P04.mp4",
+   "debut": 2.1,
+   "fin": 4.6,
+   "repliques": [
+    {
+     "perso": "pitaya",
+     "texte": "Pas ici. Tout le monde regarde."
+    }
+   ],
+   "raison": "Pitaya le retient"
+  },
+  {
+   "id": 11,
+   "role": "escalade",
+   "clip": "P05.mp4",
+   "debut": 0.0,
+   "fin": 2.6,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Huez plus fort ! J'adore ça."
+    }
+   ],
+   "raison": "Durian sous les huées"
+  },
+  {
+   "id": 12,
+   "role": "escalade",
+   "clip": "P05.mp4",
+   "debut": 3.05,
+   "fin": 6.04,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Le prochain… c'est votre petit cinq."
+    }
+   ],
+   "raison": "il pointe vers nous : menace sur Figo"
+  },
+  {
+   "id": 13,
+   "role": "relance",
+   "clip": "P06.mp4",
+   "debut": 0.0,
+   "fin": 3.45,
+   "repliques": [
+    {
+     "perso": "piment",
+     "texte": "Le Roi Durian… prend le micro !"
+    }
+   ],
+   "raison": "Piment choqué : le scandale commence"
+  },
+  {
+   "id": 14,
+   "role": "relance",
+   "clip": "P07.mp4",
+   "debut": 0.0,
+   "fin": 2.4,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Regardez votre petit cinq !"
+    }
+   ],
+   "raison": "Durian au micro devant l'écran géant"
+  },
+  {
+   "id": 15,
+   "role": "relance",
+   "clip": "P07.mp4",
+   "debut": 2.4,
+   "fin": 3.7,
+   "repliques": [],
+   "raison": "écran géant : la silhouette violette et la porte"
+  },
+  {
+   "id": 16,
+   "role": "relance",
+   "clip": "P07.mp4",
+   "debut": 3.7,
+   "fin": 5.3,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Il TRICHE !"
+    }
+   ],
+   "raison": "accusation publique",
+   "punch": 1.08
+  },
+  {
+   "id": 17,
+   "role": "relance",
+   "clip": "P08.mp4",
+   "debut": 2.3,
+   "fin": 4.3,
+   "repliques": [],
+   "raison": "Figo seul sous les huées (pieds hors cadre, pas de logo) — zoom 1,4 pour sortir les néons « BAY/JUICE »",
+   "punch": 1.4,
+   "flou": [
+    [
+     930,
+     980,
+     148,
+     340
+    ]
+   ]
+  },
+  {
+   "id": 18,
+   "role": "climax",
+   "clip": "P09.mp4",
+   "debut": 0.0,
+   "fin": 2.4,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Montre-leur, tricheur !"
+    }
+   ],
+   "raison": "le Durian attaque"
+  },
+  {
+   "id": 19,
+   "role": "climax",
+   "clip": "P09.mp4",
+   "debut": 3.1,
+   "fin": 4.5,
+   "repliques": [],
+   "raison": "crochet vert au ralenti"
+  },
+  {
+   "id": 20,
+   "role": "climax",
+   "clip": "P09.mp4",
+   "debut": 4.5,
+   "fin": 6.0,
+   "repliques": [
+    {
+     "perso": "figo",
+     "texte": "J'ai rien fait."
+    }
+   ],
+   "raison": "Figo esquive, calme"
+  },
+  {
+   "id": 21,
+   "role": "climax",
+   "clip": "P09.mp4",
+   "debut": 6.2,
+   "fin": 7.8,
+   "repliques": [],
+   "raison": "le nuage vert explose"
+  },
+  {
+   "id": 22,
+   "role": "climax",
+   "clip": "P09.mp4",
+   "debut": 8.3,
+   "fin": 10.04,
+   "repliques": [],
+   "raison": "dans le nuage : poing levé, yeux violets"
+  },
+  {
+   "id": 23,
+   "role": "climax",
+   "clip": "P10.mp4",
+   "debut": 2.3,
+   "fin": 4.6,
+   "repliques": [],
+   "raison": "il attrape le poing, onde violette",
+   "transition": "flash"
+  },
+  {
+   "id": 24,
+   "role": "cliffhanger",
+   "clip": "P11.mp4",
+   "debut": 0.0,
+   "fin": 1.95,
+   "repliques": [
+    {
+     "perso": "durian",
+     "texte": "Ta main… a pas bougé."
+    }
+   ],
+   "raison": "le roi a peur pour la première fois — zoom 1,25 : pieds (logo) hors cadre",
+   "punch": 1.25
+  },
+  {
+   "id": 25,
+   "role": "cliffhanger",
+   "clip": "P11.mp4",
+   "debut": 2.0,
+   "fin": 4.2,
+   "repliques": [
+    {
+     "perso": "figo",
+     "texte": "Touche à mes amis…"
+    }
+   ],
+   "raison": "menace froide — zoom 1,3 pour sortir la pancarte « JUICE »",
+   "punch": 1.3
+  },
+  {
+   "id": 26,
+   "role": "cliffhanger",
+   "clip": "P11.mp4",
+   "debut": 4.2,
+   "fin": 6.04,
+   "repliques": [
+    {
+     "perso": "figo",
+     "texte": "…et tu verras."
+    }
+   ],
+   "raison": "yeux et tatouages qui s'allument — zoom 1,3 pour sortir la pancarte « JUICE »",
+   "punch": 1.3
+  },
+  {
+   "id": 27,
+   "role": "cliffhanger",
+   "clip": "P12.mp4",
+   "debut": 4.5,
+   "fin": 6.04,
+   "repliques": [],
+   "raison": "yeux violets en gros plan → coupe sèche — zoom 1,25 (pancarte au bord)",
+   "punch": 1.25
+  }
+ ],
+ "clips_grok": [
+  {
    "id": "P01",
    "role": "HOOK (2 variantes : P01 + P01b)",
    "clip": "P01.mp4",
@@ -221,5 +553,6 @@
    "prompt_video": "Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.\nCAMERA: starts at the very first frame on an extreme close-up of Figo's face in green smoke, then a very slow push-in on his eyes.\nSetting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke, no readable text or letters anywhere in the background. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.\nCharacters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, worn white sneakers. On his forehead, a slightly crooked white supermarket fruit sticker that reads \"5\". They keep their fruit heads the whole time, never human, no morphing.\nForehead stickers stay clearly readable: Figo \"5\".\nAt the very first frame, Figo's calm dark eyes ignite bright violet, violet light spilling on the smoke around his face, his sticker \"5\" flickering with violet light. Nobody looks at the camera.\nNo dialogue.\nThe secret is out. The action is still going on at the end, no ending pose, ends mid-action.\nSound: total silence, then a deep violet hum swelling and a heavy bass boom. Sound effects only, no spoken words.\nNo subtitles, no music.",
    "image": "S_figo (n°3)"
   }
- ]
+ ],
+ "justification_duree": ""
 }

@@ -11,3 +11,5 @@
 - [ ] Recevoir les skills / le TikTok de référence (le lien n'a pas pu être lu) et ajuster le style
 - [ ] Mettre « Le Mariage de Pomme » en vidéo (nouveaux persos : Pomme, Poire, Raisin, Mamie Coco)
 - [ ] Option : clé API d'un générateur vidéo IA (Kling, Veo, Runway…) pour un rendu hyper-réaliste
+
+- [x] P3 (S01E03) monté : 52,3 s, 27 plans, QA PASSE, planches regardées, logos/néons sortis par zoom (2026-12-06)

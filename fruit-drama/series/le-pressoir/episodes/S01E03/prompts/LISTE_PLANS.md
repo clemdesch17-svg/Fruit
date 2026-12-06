@@ -176,14 +176,14 @@ No subtitles, no music.
 ```
 
 ## P12 — CLIFFHANGER — insert final (2 variantes : P12 + P12b)
-**Image de départ :** S_figo (n°3) · **Grok Imagine : 6 s** · **Fichier :** `P12.mp4` (+ `P12b.mp4`) · Au montage : 1-2 s, dernière image
+**Image de départ :** `assets/depart_P12_yeux.png` (P11 à 5,3 s — S_figo a des néons « BAY ») · **Grok Imagine : 6 s** · **Fichier :** `P12.mp4` (+ `P12b.mp4`) · Au montage : 1-2 s, dernière image
 ```
 Pixar-style 3D animation with anime action energy, vertical 9:16, cinematic lighting, glossy realistic fruit skin, highly detailed textures, expressive big eyes. Characters have athletic human bodies and fruit heads, streetwear outfits, tattoos and wild stylized haircuts made of leaves, stems or fruit skin. Each contestant has a round supermarket fruit sticker on the forehead showing their power level number. Cinematic color grading, volumetric light, anamorphic lens look, subtle film grain, shallow depth of field, high detail textures.
-CAMERA: starts at the very first frame on an extreme close-up of Figo's face in green smoke, then a very slow push-in on his eyes.
+CAMERA: starts at the very first frame on the framing of the image, then a fast push-in to an extreme close-up of Figo's glowing eyes.
 Setting: a giant arena inside an old juice factory at night, a huge metal juice press in the center, stands packed with cheering fruit and vegetable spectators holding glowing signs, giant screens, spotlights and smoke, no readable text or letters anywhere in the background. Fixed palette: hot orange and electric purple spotlights, deep black shadows, thick drifting smoke. The crowd moves, waves glowing signs and lights the whole time.
-Characters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, plain worn white sneakers with no logo. On his forehead, a slightly crooked white supermarket fruit sticker that reads "5". They keep their fruit heads the whole time, never human, no morphing.
-Forehead stickers stay clearly readable: Figo "5".
-At the very first frame, Figo's calm dark eyes ignite bright violet, violet light spilling on the smoke around his face, his sticker "5" flickering with violet light. Nobody looks at the camera.
+Characters from the image, exactly as they look in the image, no change of size or color, the same character the whole time. In the center: Figo is a young fig man with an athletic human body and a deep purple fig head with a soft matte skin and a tiny curled stem on top like a cowlick, calm dark eyes, a small scar on his cheek, a faded black hoodie with the sleeves pushed up, purple vine tattoos running down both forearms, black cargo pants, plain worn white sneakers with no logo. On his forehead, a slightly crooked white supermarket fruit sticker that reads "5". He keeps his fruit head the whole time, never human, no morphing.
+Forehead sticker stays clearly readable: Figo "5".
+At the very first frame, Figo's violet eyes blaze even brighter, violet light spilling on the smoke around his face, the glowing vine tattoos pulsing, his sticker "5" flickering with violet light. King Durian stays blurred on the right edge. Nobody looks at the camera.
 No dialogue.
 The secret is out. The action is still going on at the end, no ending pose, ends mid-action.
 Sound: total silence, then a deep violet hum swelling and a heavy bass boom. Sound effects only, no spoken words.

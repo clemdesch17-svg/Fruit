@@ -17,6 +17,14 @@ Modèle : plan 9 de la P1 du Pressoir (combat de boxe Star/Pitaya, `series/le-pr
 4. Répliques accrochées aux gestes ; son placé par tranche ; le décor participe.
 5. `starts at the very first frame, they never pose` … `ends mid-action, no ending pose`.
 
+## Méthode V3 « une image dédiée par clip » (depuis P4 — c'est ce qui rend les vidéos propres)
+Constat P1-P4 : les erreurs venaient surtout de clips lancés depuis une image générique (perso en pied, autre pose) → Grok recompose, invente des cadrages, du texte, des logos, perd des répliques.
+1. **Pour chaque clip, d'abord une image de départ dédiée** (Grok Image, références jointes et **numérotées** `image1 = …`) qui est **exactement la 1re frame** : cadrage, poses, expressions, lumière, place de chacun. Cadrer **au-dessus des genoux** (pas de baskets → pas de logo) sauf besoin. Fond : foule en bokeh, écrans à formes abstraites, **aucune lettre**.
+2. L'utilisateur m'envoie l'image → je la vérifie (persos, stickers, texte, logos) **avant** l'animation.
+3. Prompt vidéo **simple** : `The first frame is exactly the start image`, **un seul mouvement de caméra**, **une action** claire, **1 à 2 répliques max (8-12 mots en 6 s)**, son. Plus de découpage caméra 0-2/2-4/4-6 dans un clip de 6 s (Grok fait des coupes et des morphings).
+4. Combat 10 s : 3 temps max, une seule caméra (épaule qui tourne OU ralenti), pas de vue du dessus + gros plan dans le même clip.
+5. Plus de clips plutôt que des clips chargés : 15-20 clips pour 60-90 s.
+
 ## Cadrages et mouvement
 - Par plan : cadrage (gros plan, plan moyen, large, contre-plongée, plongée, de dos) + mouvement (push-in, travelling, caméra portée, whip pan, orbite) + **une action unique** + durée cible (1-2,5 s).
 - Jamais 2 plans de suite avec le même cadrage. **≥ 40 % de plans en mouvement**. Gros plan visage sur chaque réplique importante.

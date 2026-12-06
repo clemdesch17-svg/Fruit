@@ -14,3 +14,4 @@
 
 - [x] P3 (S01E03) monté : 52,3 s, 27 plans, QA PASSE, planches regardées, logos/néons sortis par zoom (2026-12-06)
 - [ ] P4 (S01E04) « ∞ » : script + LISTE_PLANS écrits (12 clips) → tournage clip par clip, puis montage/QA/publish
+- [x] Méthode V3 (image dédiée par clip) dans fd-shots, durée 60-90 s dans edit.py/qa.py/skills ; P4 P07-P12 réécrits + nouveau plan P10b

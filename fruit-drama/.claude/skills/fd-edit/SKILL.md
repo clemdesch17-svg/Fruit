@@ -6,7 +6,7 @@ description: Montage d'un épisode fruit drama d'environ 1 minute à partir des 
 # fd-edit — monter à partir de MES rushes
 
 ## Règles
-- Durée **~1 min (50-75 s)** : elle suit l'histoire. **Aucune seconde morte.** Si l'histoire tient en moins, on ne rallonge pas : on liste les plans à générer en plus (avec prompts) dans `prompts/LISTE_PLANS.md`.
+- Durée **1:00-1:30 (60-90 s)** : elle suit l'histoire. **Aucune seconde morte.** Si l'histoire tient en moins, on ne rallonge pas : on liste les plans à générer en plus (avec prompts) dans `prompts/LISTE_PLANS.md`.
 - **Frame 1 = mouvement/choc**, accroche texte (`accroche`) si l'enjeu n'est pas évident.
 - Plans de **1 à 2,5 s** ; 3-4 s seulement pour un gros plan émotion ou une réplique longue ; > 4 s refusé par edit.py.
 - **Couper dans le mouvement** (cut on action), jamais après la fin du geste. Toujours couper les frames figées / le morphing du début et de la fin des clips IA.

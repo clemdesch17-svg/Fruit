@@ -148,7 +148,7 @@ def main():
         ("Pas de silence > 1 s", not longs, ", ".join(f"{a}s ({l}s)" for a, l in longs) or "aucun"),
         ("Pas de saturation", mx < -0.1, f"crête {mx:.1f} dB, moyenne {moy:.1f} dB"),
     ]
-    alerte_duree = not 40 <= d <= 75
+    alerte_duree = not 55 <= d <= 95
     ok = all(t[1] for t in tests)
 
     pl = os.path.join(dep, "planches")
@@ -161,7 +161,7 @@ def main():
 
     with open(os.path.join(dep, "qa_report.md"), "w", encoding="utf-8") as o:
         o.write(f"# QA — {os.path.basename(dep)}\n\n**Verdict : {'✅ PASSE' if ok else '❌ ÉCHEC'}**\n\n")
-        o.write(f"**Durée : {d:.2f} s** (cible ~1 min)" + (f" — ⚠️ ALERTE hors 40-75 s. Justification : {justif or 'À FOURNIR'}" if alerte_duree else " ✅") + "\n\n")
+        o.write(f"**Durée : {d:.2f} s** (cible 1:00-1:30)" + (f" — ⚠️ ALERTE hors 55-95 s. Justification : {justif or 'À FOURNIR'}" if alerte_duree else " ✅") + "\n\n")
         o.write("| Test bloquant | Résultat | Mesure |\n|---|---|---|\n")
         for nom, r, m in tests:
             o.write(f"| {nom} | {'✅' if r else '❌'} | {m} |\n")
@@ -179,7 +179,7 @@ def main():
                 "- [ ] Sous-titres lisibles et dans la zone sûre\n- [ ] L'épisode se comprend sans les précédents\n"
                 "- [ ] Aucun texte « abonne-toi / like » qui prend l'écran à la fin\n"
                 "- [ ] Le cliffhanger donne vraiment envie de voir la suite\n")
-    print(f"{'ALERTE' if alerte_duree else 'OK '} Durée {d:.2f} s (cible 50-75 s)")
+    print(f"{'ALERTE' if alerte_duree else 'OK '} Durée {d:.2f} s (cible 60-90 s)")
     for nom, r, m in tests:
         print(f"{'OK ' if r else 'KO '} {nom} — {m}")
     print(f"→ {os.path.join(dep, 'qa_report.md')}  ({'PASSE' if ok else 'ÉCHEC'})")

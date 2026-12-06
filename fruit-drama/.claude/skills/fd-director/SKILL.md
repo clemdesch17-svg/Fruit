@@ -6,7 +6,7 @@ description: Point d'entrée unique pour produire un épisode de série TikTok f
 # fd-director — l'orchestrateur
 
 ## Règles NON NÉGOCIABLES (issues du diagnostic « Le Pressoir » vs IA.VERSE)
-1. Épisode d'**environ 1 minute (50-75 s)** : la durée suit l'histoire, ce qui est interdit ce sont les **secondes mortes**. **Relance obligatoire vers 25-35 s** (révélation, coup, retournement).
+1. Épisode de **1:00 à 1:30 (60-90 s)** : la durée suit l'histoire, ce qui est interdit ce sont les **secondes mortes**. **Relance obligatoire vers 25-35 s** (révélation, coup, retournement).
 2. **Frame 1 = mouvement ou choc**, jamais un plan d'installation.
 3. **1 héros + 1 antagoniste** par épisode ; au plus 2 secondaires qui parlent.
 4. Enjeu compréhensible en **moins de 2 s** (image + texte d'accroche si besoin).

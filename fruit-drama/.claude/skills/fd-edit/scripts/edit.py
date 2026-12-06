@@ -14,7 +14,7 @@ RACINE = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..
 sys.path.insert(0, os.path.join(RACINE, "pipeline"))
 import montage, serie  # noqa: E402
 
-DUREE_MIN, DUREE_MAX = 40.0, 75.0   # alerte (pas un refus) : la durée suit l'histoire
+DUREE_MIN, DUREE_MAX = 55.0, 95.0   # alerte (pas un refus) : la durée suit l'histoire
 
 
 def main():
@@ -44,7 +44,7 @@ def main():
         clips.append(clip)
     prevu = sum(float(p["fin"]) - float(p["debut"]) for p in plans)
     if not DUREE_MIN <= prevu <= DUREE_MAX:
-        print(f"ALERTE durée prévue {prevu:.1f} s hors 40-75 s — justifier dans shots.json (`justification_duree`), "
+        print(f"ALERTE durée prévue {prevu:.1f} s hors 55-95 s — justifier dans shots.json (`justification_duree`), "
               "ne jamais rallonger avec du remplissage")
     partie = {"partie": int(shots.get("partie", 1)), "total": int(shots.get("total", 4)),
               "accroche": shots.get("accroche"), "accroche_duree": shots.get("accroche_duree", 2.8),

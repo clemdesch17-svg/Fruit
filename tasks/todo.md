@@ -13,3 +13,4 @@
 - [ ] Option : clé API d'un générateur vidéo IA (Kling, Veo, Runway…) pour un rendu hyper-réaliste
 
 - [x] P3 (S01E03) monté : 52,3 s, 27 plans, QA PASSE, planches regardées, logos/néons sortis par zoom (2026-12-06)
+- [ ] P4 (S01E04) « ∞ » : script + LISTE_PLANS écrits (12 clips) → tournage clip par clip, puis montage/QA/publish

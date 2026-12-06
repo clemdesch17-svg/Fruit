@@ -158,3 +158,8 @@ Keep King Durian exactly as he is in this image: same face, same spiky durian he
 ```
 Keep Figo exactly as he is in this image: same purple fig head, same face, same crooked sticker "5" on his forehead, same black hoodie, same purple vine tattoos, same black cargo pants, same body proportions. Same scene, same arena, same lighting and smoke. Change only this: his sneakers become plain white sneakers with no logo, no swoosh, no brand mark at all; every glowing sign in the crowd shows only simple shapes (hearts, stars, arrows) with no letters and no words anywhere. Figo stands calm and serious, hands in his hoodie pocket, not smiling. Vertical 9:16, Pixar-style 3D animation. No text anywhere except the forehead sticker, no watermark.
 ```
+
+## 32. G_amis-ecran-boss (P4 plan P12 — à faire avec ton image n°26)
+```
+Use the characters from this image EXACTLY as they look: same faces, same fruit heads, same outfits, same tattoos, same stickers on the forehead (Figo "∞" glowing violet, Pitaya "72", Grenad and Coco dull grey), same body proportions. Vertical 9:16 cinematic still, Pixar-style 3D animation, low-angle shot from behind and below them. Setting: the same giant arena inside an old juice factory at night, now almost dark, the crowd silent in the shadows. The four friends stand large in the frame in the lower half (Pitaya far left, Figo center-left, Grenad center-right, Coco far right), all looking up. Above them, a GIANT SCREEN glows cold violet-grey and shows a hooded silhouette in deep shadow, no face visible, only a glowing sticker with the infinity symbol "∞" on his forehead. Nobody looks at the camera. Plain sneakers with no logo. No text or letters anywhere except the forehead stickers, no watermark.
+```

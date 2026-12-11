@@ -39,3 +39,4 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 - [ ] Prompts P2-P4
 
 - [x] 2026-12-11 — P1 « Le +1 » montée : final.mp4 75 s, QA OK (2 écarts assumés), publish.md prêt. Prochaine étape : prompts P2 « Le fondateur ».
+- [ ] 2026-12-11 — P2 « Le fondateur » : 17 clips écrits (episodes/S01E02/prompts/LISTE_PLANS.md, générateur gen_p2_coco.py). En cours : C01 → l'utilisateur génère image puis vidéo, je vérifie chaque clip.

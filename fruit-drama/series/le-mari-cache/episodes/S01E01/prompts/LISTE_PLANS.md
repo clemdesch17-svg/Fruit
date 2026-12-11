@@ -178,7 +178,7 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a slow push-in toward the phone on the table. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Fraisia points at him, turns and walks out the door; the door slams; the phone on the table vibrates and glows softly.
+Action: Fraisia points at him, turns and walks out the door; the door closes behind her; the phone on the table lights up softly.
 Only FRAISIA speaks (the strawberry woman at the door). Coco keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, cold, contemptuous order, pronounces every word distinctly, the sentence lasts about 5 seconds.
 At the very first frame, FRAISIA says once, in French: "Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !"

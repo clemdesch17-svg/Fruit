@@ -7,7 +7,7 @@ Le coco qu'elle a jeté — PARTIE 1 🥥
 Elle l'a laissé à la maison pour un ananas… Vous signez sans lire, vous ? 👀
 #fruitstory #fruitdrama #histoireia #sadstory #brainrot
 
-**Couverture (miniature) :** gros texte orange à contour noir « SON +1 C'EST PAS LUI », bandeau blanc « PARTIE 1 ». Image conseillée : Coco en larmes devant le téléphone (≈ 52 s).
+**Couverture (miniature) :** `rendus/covers/cover_partie1.png` (prête, 1080×1920) — refaire les suivantes avec `rendus/covers/faire_cover.py <image> <N> "<accroche>" <sortie>`
 
 **Commentaire à épingler dans la minute :** « Qui a remarqué le papier qu'il signe ? 👀 »
 

@@ -168,7 +168,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco looks down at Fraisia, calm, a subtle half-smile, adjusts his cuff.
 Only COCO speaks (the coconut man in the cream-white suit). 
 COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, confident, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his short beard.
-At the very first frame, COCO says once, in French: "Bonsoir, chou. Tu m'attendais pas, hein ? J'avais des poils à ramasser."
+At the very first frame, COCO says once, in French: "Bonsoir, chou. Désolé pour le retard... j'avais des poils à ramasser."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

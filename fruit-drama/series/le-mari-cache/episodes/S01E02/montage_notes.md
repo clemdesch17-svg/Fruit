@@ -8,3 +8,4 @@
 | C03b | 0-5,4 s | réplique parfaite 0-5,2, finit en gros plan de Pino arrogant |
 | C04 | 0-6 s | réplique parfaite 0-5,7, canne levée vers l'entrée |
 | C05 | 0-6 s | « Oh là là… t'as vu ce beau gosse ? Lui, ce soir, il rentre avec moi. » (0-5,5) ; ⚠ Coco au fond a une tête trop humaine (pas de texture coco) — accepté car au second plan |
+| C05b | 0-5,8 s | v2 : Pino parle (bonne voix), réplique parfaite 0-5,4, finit en gros plan biceps ; Coco absent. v1 rejetée (mauvaise image de départ) |

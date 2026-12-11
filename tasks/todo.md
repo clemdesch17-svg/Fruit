@@ -19,3 +19,13 @@
 ## [2026-12-11] LE PRESSOIR — EN PAUSE (décision de l'utilisateur : on change de série)
 - P1, P2, P3 publiés/livrés. P4 arrêté : rushes P01-P06 gardés dans episodes/S01E04/rushes (non monté), prompts P07-P12 dans prompts/LISTE_PLANS.md.
 - Prochaine étape : nouvelle série (mode de départ à choisir : 10 pitchs / une idée / format viral).
+
+## [2026-12-11] NOUVELLE SÉRIE — LE MARI CACHÉ (series/le-mari-cache)
+Base : doc « Le coco négligé » de l'utilisateur, MÉCANIQUE seulement (titre/secret/rebondissements/répliques originaux).
+- [x] Bible (persos EN verrouillés, voix, décors, objets sans lettres, arc 4 parties)
+- [x] P1 script (~66 s, 27 plans, 15 clips) → episodes/S01E01/script.md
+- [x] P1 prompts V3 : 5 références R1-R5 + C01-C15 (image + vidéo 6 s) → episodes/S01E01/prompts/LISTE_PLANS.md
+- [ ] Utilisateur : générer R1-R5 → je valide
+- [ ] Clips C01-C15 (image validée puis vidéo) → rushes/
+- [ ] Montage, QA, publish.md P1
+- [ ] Scripts P2-P4

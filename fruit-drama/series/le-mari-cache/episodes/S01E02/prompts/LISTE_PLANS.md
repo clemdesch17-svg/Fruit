@@ -15,7 +15,7 @@ Start exactly on the start image. Camera: a slow push-in on Pino. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Pino raises his glass and leans toward Fraisia with a cocky smirk; Fraisia smiles proudly.
 Only PINO speaks (on the left, the pineapple man in the electric blue suit). Fraisia keeps her mouth closed.
-PINO's voice: nasal, drawling, smug and cocky, clear diction, cocky, smug, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PINO's voice: nasal, drawling, smug and cocky, clear diction, cocky, smug, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Ce soir, je deviens directeur, ma belle. Et toi, t'es au bras du futur boss."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -34,7 +34,7 @@ Start exactly on the start image. Camera: a slow push-in on her face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia rolls her eyes and smirks with contempt, then sips her juice.
 Only FRAISIA speaks (the strawberry woman in the gold gown). Pino keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, mean, contemptuous, pronounces every word distinctly, the sentence lasts about 5 seconds.
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, mean, contemptuous, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Et pendant ce temps, mon gros tas ramasse ses poils en pleurant. Il me fait pitié."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -53,7 +53,7 @@ Start exactly on the start image. Camera: a slow push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Mr Pruneau speaks into the microphone, slow wise nods, looks over his glasses at the crowd.
 Only PRUNEAU speaks (the old prune man on stage). 
-PRUNEAU's voice: very old, thin, trembling, polite, respectful, moved, slow, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PRUNEAU's voice: very old, thin, trembling, polite, respectful, moved, slow, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Il y a douze ans, un inconnu a créé Pulpéa dans un garage. Ce soir, il est là."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -72,7 +72,7 @@ Start exactly on the start image. Camera: a slow push-in on Fraisia. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia fixes her ponytail with a greedy smile; Pino smirks, mouth closed.
 Only FRAISIA speaks (on the left, the strawberry woman in the gold gown). Pino keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, greedy, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds.
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, greedy, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Le patron ? Je parie que c'est un vieux papy fripé. Je le séduis en deux minutes."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -91,7 +91,7 @@ Start exactly on the start image. Camera: a slow push-in on Pino's face. No cuts
 Same characters, no morphing, nobody looks at the camera.
 Action: Pino adjusts his collar and smirks, sure of himself.
 Only PINO speaks (the pineapple man in the electric blue suit). Fraisia keeps her mouth closed.
-PINO's voice: nasal, drawling, smug and cocky, clear diction, cocky, drawling, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PINO's voice: nasal, drawling, smug and cocky, clear diction, cocky, drawling, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Et moi, je lui vends mon jus, je prends sa place, et je t'achète une villa."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -110,7 +110,7 @@ Start exactly on the start image. Camera: a slow low-angle push-in. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Mr Pruneau raises his cane toward the entrance, proud and solemn, as the spotlight sweeps across the room.
 Only PRUNEAU speaks (the old prune man on stage). 
-PRUNEAU's voice: very old, thin, trembling, polite, solemn, proud, louder at the end, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PRUNEAU's voice: very old, thin, trembling, polite, solemn, proud, louder at the end, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Mesdames et messieurs, levez-vous. Voici l'homme qui a tout créé. Voici le patron !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -129,7 +129,7 @@ Start exactly on the start image. Camera: a slow rack focus from Fraisia's face 
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia bites her lip, fascinated, fans herself with her hand; behind her, Coco walks slowly and calmly in the spotlight, adjusting his cuff, mouth closed.
 Only FRAISIA speaks (in the foreground, the strawberry woman in the gold gown). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, seductive, amazed, pronounces every word distinctly, the sentence lasts about 5 seconds.
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, seductive, amazed, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Oh là là... t'as vu ce beau gosse ? Lui, ce soir, il rentre avec moi."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -148,7 +148,7 @@ Start exactly on the start image. Camera: a slow push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Pino puffs up his chest and flexes his arm, jealous and vexed.
 Only PINO speaks (the pineapple man in the electric blue suit). 
-PINO's voice: nasal, drawling, smug and cocky, clear diction, jealous, vexed, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PINO's voice: nasal, drawling, smug and cocky, clear diction, jealous, vexed, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Calme-toi, ma belle, c'est juste un costume. Moi aussi, je suis taillé comme ça."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -167,7 +167,7 @@ Start exactly on the start image. Camera: a very slow push-in on his face. No cu
 Same characters, no morphing, nobody looks at the camera.
 Action: Coco looks down at Fraisia, calm, a subtle half-smile, adjusts his cuff.
 Only COCO speaks (the coconut man in the cream-white suit). 
-COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, confident, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his short beard.
+COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, confident, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His lips move clearly through his short beard.
 At the very first frame, COCO says once, in French: "Bonsoir, chou. Désolé pour le retard... j'avais des poils à ramasser."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -176,17 +176,17 @@ Sound: voice only. No music, no sound effects, no background noise. No subtitles
 ## C07 — Fraisia comprend
 **IMAGE (Grok Image, 9:16) :**
 ```
-Create one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (five characters in a row). Use only: FRAISIA, the 3rd from the left on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit, except where the description below changes the outfit. This scene belongs to the same story as the previous scenes. Pixar-style 3D animation, ultra detailed, cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with arms and legs, crisp sharp focus, high resolution, highly detailed textures, vertical 9:16. FRAISIA: premium stylized 3D animated movie character, Pixar / DreamWorks quality with street swagger, big fruit head with a face carved into it on a stylized athletic humanoid body, the fruit's skin color and texture cover the whole body, arms and hands, glossy bright red strawberry head with golden seeds, big hazel eyes with long lashes, glossy red lips, a long high sleek ponytail made of bright GREEN strawberry leaves pinned with small pearls (green hair, never red hair), gold hoop earrings, slim glamorous body with red strawberry skin; tonight, instead of her blazer, she wears a shimmering gold satin long gown, elegant and covered up to the neck, and holds a small gold clutch. SHOT: close-up of Fraisia frozen in shock, eyes wide open, mouth open, her glass of orange juice slipping from her fingers. Setting: huge glass rooftop venue at night, a giant glowing orange juice-drop shaped sculpture with no letters, a bar with towering orange juice fountains, a few blurred elegant fruit guests in the background, warm golden lights, city lights bokeh. Nobody looks at the camera. No text, no letters, no numbers, no logos, no signs, no banners, no watermark anywhere in the image.
+Create one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (five characters in a row). Use only: FRAISIA, the 3rd from the left on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit, except where the description below changes the outfit. This scene belongs to the same story as the previous scenes. Pixar-style 3D animation, ultra detailed, cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with arms and legs, crisp sharp focus, high resolution, highly detailed textures, vertical 9:16. FRAISIA: premium stylized 3D animated movie character, Pixar / DreamWorks quality with street swagger, big fruit head with a face carved into it on a stylized athletic humanoid body, the fruit's skin color and texture cover the whole body, arms and hands, glossy bright red strawberry head with golden seeds, big hazel eyes with long lashes, glossy red lips, a long high sleek ponytail made of bright GREEN strawberry leaves pinned with small pearls (green hair, never red hair), gold hoop earrings, slim glamorous body with red strawberry skin; tonight, instead of her blazer, she wears a shimmering gold satin long gown, elegant and covered up to the neck, and holds a small gold clutch. SHOT: medium close-up of Fraisia (head and shoulders), shocked, eyes wide open, lips closed, holding a glass of orange juice near her chest. Setting: huge glass rooftop venue at night, a giant glowing orange juice-drop shaped sculpture with no letters, a bar with towering orange juice fountains, a few blurred elegant fruit guests in the background, warm golden lights, city lights bokeh. Nobody looks at the camera. No text, no letters, no numbers, no logos, no signs, no banners, no watermark anywhere in the image.
 ```
 
 **VIDÉO (Grok Imagine, 6 s) :**
 ```
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
-Start exactly on the start image. Camera: a fast push-in on her face. No cuts.
+Start exactly on the start image. Camera: a slow push-in, always keeping her whole face and mouth in frame. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Fraisia freezes, eyes wide; her glass slips from her hand and falls out of frame.
+Action: Fraisia talks to someone just off-screen on her left, in shock, her lips moving on every word; her glass slips from her hand and falls out of frame.
 Only FRAISIA speaks (the strawberry woman in the gold gown). 
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, shocked, voice breaking, pronounces every word distinctly, the sentence lasts about 5 seconds.
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, shocked, voice breaking, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Chou ?! Cette voix... C'est... c'est mon mari ?! Non, c'est pas possible !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -205,7 +205,7 @@ Start exactly on the start image. Camera: a quick push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Pino coughs, stunned, wipes his mouth, then stares in disbelief.
 Only PINO speaks (the pineapple man in the electric blue suit). 
-PINO's voice: nasal, drawling, smug and cocky, clear diction, stunned, panicked, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PINO's voice: nasal, drawling, smug and cocky, clear diction, stunned, panicked, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Ton mari ?! Le gros tas du canapé ?! Attends... tu te fous de moi ?!"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -224,7 +224,7 @@ Start exactly on the start image. Camera: a slow push-in on Coco. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Coco straightens Pino's collar for him with a subtle half-smile; Pino sweats, frozen.
 Only COCO speaks (on the left, the coconut man in the cream-white suit). Pino keeps his mouth closed.
-COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, ice cold, subtle half-smile, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his short beard.
+COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, ice cold, subtle half-smile, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His lips move clearly through his short beard.
 At the very first frame, COCO says once, in French: "Toi, tu dois être le cavalier. Profite bien du buffet... c'est ton dernier repas gratuit."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -243,7 +243,7 @@ Start exactly on the start image. Camera: a very slow push-in on his face. No cu
 Same characters, no morphing, nobody looks at the camera.
 Action: Coco holds the microphone stand and looks at Fraisia in the crowd, calm, never smiles.
 Only COCO speaks (the coconut man in the cream-white suit). 
-COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, every word weighs, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his short beard.
+COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, every word weighs, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His lips move clearly through his short beard.
 At the very first frame, COCO says once, in French: "Ce matin, ma femme m'a appelé gros tas. Ce soir... je suis son patron."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -262,7 +262,7 @@ Start exactly on the start image. Camera: a slow push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Mr Pruneau adjusts his glasses and speaks with a cold polite smile.
 Only PRUNEAU speaks (the old prune man). 
-PRUNEAU's voice: very old, thin, trembling, polite, polite, cold, slow, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PRUNEAU's voice: very old, thin, trembling, polite, polite, cold, slow, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Et Monsieur Pino... votre promotion est annulée. Rendez votre badge à la sortie."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -281,7 +281,7 @@ Start exactly on the start image. Camera: a slow push-in on her face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia reaches up toward the stage, crying, trembling lips, desperate fake sweet smile.
 Only FRAISIA speaks (the strawberry woman in the gold gown). 
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, desperate, crying, fake sweet, pronounces every word distinctly, the sentence lasts about 5 seconds.
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, desperate, crying, fake sweet, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Mon amour, pardon ! Je t'ai toujours aimé, toi et tes poils ! Rentre avec moi !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -300,7 +300,7 @@ Start exactly on the start image. Camera: a very slow push-in on his face. No cu
 Same characters, no morphing, nobody looks at the camera.
 Action: Coco looks down at her, cold and calm, he never smiles.
 Only COCO speaks (the coconut man in the cream-white suit). 
-COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, every word weighs, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his short beard.
+COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, every word weighs, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His lips move clearly through his short beard.
 At the very first frame, COCO says once, in French: "Toi, tu bouges pas d'ici. Et ramasse tes paillettes avant que je rentre."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -319,7 +319,7 @@ Start exactly on the start image. Camera: a very slow push-in on both faces. No 
 Same characters, no morphing, nobody looks at the camera.
 Action: Pino leans to her ear and speaks low; Fraisia stops crying and slowly smiles, evil.
 Only PINO speaks (on the left, the pineapple man). Fraisia keeps her mouth closed.
-PINO's voice: nasal, drawling, smug and cocky, clear diction, low, sly, close to her ear, pronounces every word distinctly, the sentence lasts about 5 seconds.
+PINO's voice: nasal, drawling, smug and cocky, clear diction, low, sly, close to her ear, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Sèche tes larmes, ma belle. Il a signé ce matin. Son argent... il est à nous."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.

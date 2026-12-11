@@ -10,4 +10,4 @@
 | C05 | 0-6 s | « Oh là là… t'as vu ce beau gosse ? Lui, ce soir, il rentre avec moi. » (0-5,5) ; ⚠ Coco au fond a une tête trop humaine (pas de texture coco) — accepté car au second plan |
 | C05b | 0-5,8 s | v2 : Pino parle (bonne voix), réplique parfaite 0-5,4, finit en gros plan biceps ; Coco absent. v1 rejetée (mauvaise image de départ) |
 | C06 | 0-5,6 s | « Bonsoir, chou, désolé pour le re(d)ar(d), j'avais des poils à ramasser. » (0-5,3) — « retard » un peu mâché, accepté par l'utilisateur ; sous-titre écrit RETARD. Tête coco parfaite |
-| C07 | 0-5,4 s | « Cette voix… c'est… c'est mon mari ? Non, c'est pas possible ! » (0-5,0) ; « Chou ?! » sauté, OK (le C06 finit sur « chou »). Verre qui tombe, couettes vertes OK |
+| C07 (v1, de secours) | 0-5,4 s | ⚠ bouche figée en « O », on dirait une pensée — à refaire ; « Cette voix… c'est… c'est mon mari ? Non, c'est pas possible ! » (0-5,0) ; « Chou ?! » sauté, OK (le C06 finit sur « chou »). Verre qui tombe, couettes vertes OK |

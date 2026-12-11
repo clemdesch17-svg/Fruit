@@ -51,8 +51,8 @@ clips=[
  "a very slow push-in on his face","Coco looks down at Fraisia, calm, a subtle half-smile, adjusts his cuff.",
  ("COCO","the coconut man in the cream-white suit","Bonsoir, chou. Désolé pour le retard... j'avais des poils à ramasser.","calm, confident, a small smile in the voice")),
 ("C07","Fraisia comprend",["FRAISIA_GALA"],GALA,
- "close-up of Fraisia frozen in shock, eyes wide open, mouth open, her glass of orange juice slipping from her fingers.",
- "a fast push-in on her face","Fraisia freezes, eyes wide; her glass slips from her hand and falls out of frame.",
+ "medium close-up of Fraisia (head and shoulders), shocked, eyes wide open, lips closed, holding a glass of orange juice near her chest.",
+ "a slow push-in, always keeping her whole face and mouth in frame","Fraisia talks to someone just off-screen on her left, in shock, her lips moving on every word; her glass slips from her hand and falls out of frame.",
  ("FRAISIA","the strawberry woman in the gold gown","Chou ?! Cette voix... C'est... c'est mon mari ?! Non, c'est pas possible !","shocked, voice breaking")),
 ("C07b","Pino s'étouffe",["PINO"],GALA,
  "close-up of Pino choking on his orange juice, eyes bulging, juice dripping on his electric blue suit.",
@@ -94,7 +94,8 @@ for cid,label,refs,dec,shot,cam,action,dia in clips:
     k,pos,l,dl=dia
     others=[r for r in refs if not r.startswith(k)]
     shut=" ".join(f"{NOM[r][0]} keeps {NOM[r][1]} mouth closed." for r in others)
-    mouth=" His lips move clearly through his short beard." if k=="COCO" else ""
+    poss="her" if k=="FRAISIA" else "his"
+    mouth=f" {k} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time."+(" His lips move clearly through his short beard." if k=="COCO" else "")
     w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {k} speaks ({pos}). {shut}\n{k}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\nAt the very first frame, {k} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only. No music, no sound effects, no background noise. No subtitles, no text.\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))
 print(len(clips),"clips")

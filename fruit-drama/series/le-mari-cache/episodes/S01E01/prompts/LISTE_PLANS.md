@@ -197,10 +197,10 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a very slow push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Coco reads the screen; his smile slowly disappears, his eyes fill with tears.
+Action: Coco reads the screen; from the very first frame his face falls, shocked and sad, he never smiles; his eyes fill with tears.
 Only COCO speaks (the big hairy coconut). 
-COCO's voice: deep, warm, clear, well articulated, low and hurt, heartbroken, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Son plus un... c'est Pino ? Elle va au gala... avec cet ananas ?"
+COCO's voice: deep, warm, clear, well articulated, shocked and hurt, heartbroken, never smiles, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his beard.
+At the very first frame, COCO says once, in French: "Elle va au gala avec Pino ? Et moi, elle m'a dit qu'elle y allait toute seule..."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

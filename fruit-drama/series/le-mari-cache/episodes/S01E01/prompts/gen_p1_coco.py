@@ -8,7 +8,7 @@ POS={"COCO_BEFORE":"COCO BEFORE, the 1st from the left","FRAISIA":"FRAISIA, the 
 ACT={"COCO_BEFORE":"slouched posture, avoids eye contact, scratches his beard shyly, soft gentle movements",
 "COCO_DECIDE":"stands perfectly straight, slow controlled movements, steady intense gaze, subtle half-smile, never rushes",
 "FRAISIA":"sassy diva body language, rolls her eyes, hand on hip, sharp quick head movements"}
-V={"COCO":"big man around thirty-five, very deep low bass voice, slow and husky, warm, a bit sleepy, long pauses between words",
+V={"COCO":"big man around thirty-five, deep warm bass voice, calm, clear and well articulated, every syllable pronounced distinctly, normal speaking speed",
 "FRAISIA":"young woman around thirty, high-pitched shrill nasal voice, very fast and sharp, contemptuous spoiled diva, clicks her tongue",
 "PINO":"young man around twenty-eight, nasal drawling lazy voice, smug, stretches his vowels, snickers through his nose",
 "PRUNEAU":"very old man around seventy-five, thin trembling raspy voice, very slow, almost whispering, very polite"}
@@ -33,7 +33,7 @@ clips=[
 ("C02b","Coco réagit",["COCO_BEFORE"],SALON,
  "close-up of Coco on the orange sofa in three-quarter view, sitting up suddenly, a strange intense look in his blue eyes, chip crumbs in his beard.",
  "a very slow push-in on his eyes","Coco stops chewing and sits up, intrigued, a strange little smile.",
- [("COCO","the big hairy coconut","Ah ouais ? Le fondateur ?","slow, low, mysterious")],
+ [("COCO","the big hairy coconut","Ah ouais ? Le fondateur ?","calm, intrigued; fondateur is pronounced fon-da-teur")],
  "a crunch, then silence",["COCO_BEFORE"]),
 ("C03","Coco demande",["COCO_BEFORE","FRAISIA"],SALON,
  "medium two-shot from the waist up. On the left, Coco standing up from the sofa, hopeful, hands together, facing Fraisia. On the right, Fraisia in three-quarter view, arms crossed, one eyebrow raised.",
@@ -109,9 +109,9 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
         dial=(f"DIALOGUE: only ONE character speaks in this clip: {k} ({pos}). {shut} "
               f"Voice of {k}: {V[k]}; this voice is very different from every other character of the series. "
               f"Starting at the very first frame, no silence before, {k} says exactly these words, once, clearly articulated, {dl}: \"{l}\" "
-              f"Then {k} stops talking completely: silent, mouth closed, only breathing and facial expression until the end of the clip. Nothing before, nothing after, no other words, no improvised words, never repeats the line. Perfect French pronunciation, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic, lips perfectly synced.")
+              f"Then {k} stops talking completely: silent, mouth closed, only breathing and facial expression until the end of the clip. Nothing before, nothing after, no other words, no improvised words, never repeats the line. Perfect French pronunciation, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic, lips perfectly synced." + (" His mouth is clearly visible through his beard, his lips open and close clearly on every syllable." if k=="COCO" else ""))
     else:
         dial="No dialogue, no words, only breathing and the sound below."
     acting=" ".join(ACT[a]+"." for a in acts)
-    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, they keep their fruit heads, no morphing. Nobody looks at the camera.\nACTION: {action}\n{dial}\nSOUND: {sound}. Voices stay clear. No subtitles, no music, no readable text anywhere.\nACTING: {acting}\n```\n")
+    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, they keep their fruit heads, no morphing. Nobody looks at the camera.\nACTION: {action}\n{dial}\nSOUND: only the spoken voice. No sound effects, no ambience, no background noise, no music: total silence around the voice. No subtitles, no readable text anywhere.\nACTING: {acting}\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))

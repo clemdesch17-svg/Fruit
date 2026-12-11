@@ -109,7 +109,7 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
         dial=(f"DIALOGUE: only ONE character speaks in this clip: {k} ({pos}). {shut} "
               f"Voice of {k}: {V[k]}; this voice is very different from every other character of the series. "
               f"Starting at the very first frame, no silence before, {k} says exactly these words, once, clearly articulated, {dl}: \"{l}\" "
-              "Nothing before, nothing after, no other words, no repetition. Perfect French pronunciation, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic, lips perfectly synced.")
+              f"Then {k} stops talking completely: silent, mouth closed, only breathing and facial expression until the end of the clip. Nothing before, nothing after, no other words, no improvised words, never repeats the line. Perfect French pronunciation, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic, lips perfectly synced.")
     else:
         dial="No dialogue, no words, only breathing and the sound below."
     acting=" ".join(ACT[a]+"." for a in acts)

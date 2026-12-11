@@ -18,21 +18,15 @@ D={"cuisine":"cozy but messy suburban kitchen, warm evening light, sink overflow
 INVIT="a golden invitation card with only an embossed golden drop shape, no letters"
 CARNET="an old worn brown leather recipe notebook with a golden drop shape embossed on the cover, no letters"
 NAMES={"COCO":"COCO","COCO_APRES":"COCO","FRAISIA":"FRAISIA","PINO":"PINO","PRUNEAU":"MR PRUNEAU"}
-REFNUM={"COCO":"R1","COCO_APRES":"R2","FRAISIA":"R3","PINO":"R4","PRUNEAU":"R5"}
+POS={"COCO":"1st from the left","COCO_APRES":"2nd from the left","FRAISIA":"3rd from the left","PINO":"4th from the left","PRUNEAU":"5th from the left"}
 
 out=[]
 w=out.append
 w("# LE MARI CACHÉ — Partie 1 — prompts Grok (méthode V3)\n")
-w("**Ordre :** 1) les 5 images de référence (R1-R5), une fois pour toute la série. 2) Pour chaque clip : IMAGE de départ (Grok Image, références jointes **dans l'ordre**) → tu me l'envoies, je valide → VIDÉO (Grok Imagine, **6 s**, l'image validée en image de départ). Fichiers : `C01.mp4`, `C01b.mp4` (variante)…\n")
-w("## A. Images de référence (Grok Image, 9:16, 2-4 essais, garde la plus fidèle)\n")
-refs=[("R1 — Coco AVANT","COCO","standing in the kitchen at the sink, holding a yellow-green sponge, shy kind smile, three-quarter view",D["cuisine"]),
-("R2 — Coco APRÈS","COCO_APRES","standing tall, adjusting his cuff, calm confident half-smile, three-quarter view","a dark elegant studio background with soft golden rim light"),
-("R3 — Fraisia","FRAISIA","standing with arms crossed, chin up, smug sarcastic smile, three-quarter view",D["salon"]),
-("R4 — Pino","PINO","leaning casually, holding a champagne glass, smug grin, three-quarter view","a dark elegant studio background with soft golden rim light"),
-("R5 — M. Pruneau","PRUNEAU","standing behind his desk, hands on a cane, kind wise smile, three-quarter view",D["bureau"])]
-for t,k,pose,dec in refs:
-    w(f"### {t}\n```\nCreate one single vertical 9:16 image, no comment. {STYLE}. Character: {C[k]}. Shown full body, large in the frame, sharp and in focus, {pose}. Setting: {dec}. Plain background details, no text, no letters, no logos, no watermark anywhere.\n```\n")
-
+w("**Ordre :** 1) la planche casting (une seule image, une fois pour toute la série). 2) Pour chaque clip : IMAGE de départ (Grok Image, références jointes **dans l'ordre**) → tu me l'envoies, je valide → VIDÉO (Grok Imagine, **6 s**, l'image validée en image de départ). Fichiers : `C01.mp4`, `C01b.mp4` (variante)…\n")
+w("## A. Planche casting unique (Grok Image, format 16:9 horizontal : 5 persos plus grands et plus nets) — UNE seule image pour toute la série\n")
+w("Génère 2-4 essais, garde celle où les 5 sont nets, séparés, sans texte. C'est la **seule** référence à joindre ensuite (image1) ; chaque prompt dit quel personnage prendre par sa **place dans la rangée**.\n")
+w(f"```\nCreate one single horizontal 16:9 image, no comment. A character lineup sheet: five different characters standing side by side in one straight row, full body from head to feet, all facing three-quarter toward the viewer, same scale, clearly separated with space between them, nobody overlapping, plain light grey studio background, even soft lighting. {STYLE.replace(', vertical 9:16','')}. From left to right: 1) COCO BEFORE: {C['COCO']}, shy kind smile. 2) COCO AFTER (the same coconut, same face, same shell color): {C['COCO_APRES'].replace('The same round coconut character transformed: ','')}, calm confident half-smile. 3) FRAISIA: {C['FRAISIA']}, arms crossed, smug smile. 4) PINO: {C['PINO']}, smug grin. 5) MR PRUNEAU: {C['PRUNEAU']}, kind wise smile. Each character appears only once. No text, no names, no labels, no numbers, no letters, no logos, no watermark anywhere.\n```\n")
 clips=[
 # id, refs, shot/composition, setting, camera, action, dialogue list[(char,position desc,line,delivery)], sound, note
 ("C01","Plans 1-2 · hook",["FRAISIA","COCO"],
@@ -128,10 +122,10 @@ clips=[
 ]
 w("\n## B. Clips de la Partie 1 (image de départ → vidéo 6 s)\n")
 for cid,label,refs_,comp,dec,cam,action,dia,sound in clips:
-    refline=", ".join(f"image{i+1} = {NAMES[k]}{' (after transformation)' if k=='COCO_APRES' else ''} — ta référence {REFNUM[k]}" for i,k in enumerate(refs_))
+    refline="image1 = the CASTING SHEET (five characters in a row). Use only: "+", ".join(f"{NAMES[k]}{' after transformation' if k=='COCO_APRES' else (' before transformation' if k=='COCO' else '')} (the {POS[k]} on the sheet)" for k in refs_)+". Do not show the other characters of the sheet"
     chars=" ".join(f"{NAMES[k]}: {C[k]}." for k in refs_)
     objs=""
-    w(f"## {cid} — {label}\n**Joins :** {refline}\n\n**IMAGE (Grok Image) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference images: {refline.replace(' — ta référence ',' = reference ')}. Keep every character exactly as in their reference: same face, same fruit body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. Characters: {chars} SHOT: {comp} Setting: {D[dec]}. Nobody looks at the camera. No text, no letters, no logos, no watermark anywhere in the image.\n```\n")
+    w(f"## {cid} — {label}\n**Joins :** la planche casting (image1)\n\n**IMAGE (Grok Image) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference images: {refline}. Keep every character exactly as on the sheet: same face, same fruit body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. Characters: {chars} SHOT: {comp} Setting: {D[dec]}. Nobody looks at the camera. No text, no letters, no logos, no watermark anywhere in the image.\n```\n")
     lines=" Then ".join(f"{NAMES[k]} ({pos}), {V[k]}, {dl}: \"{l}\"" for k,pos,l,dl in dia)
     w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, nobody leaves the shot, nobody changes places, they keep their fruit bodies, no morphing. Nobody looks at the camera.\nACTION: {action}\nDIALOGUE, the talking starts at the very first frame, no silence before: {lines} All in French, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic. Only these lines, no other words.\nSOUND: {sound}. Voices stay clear. No subtitles, no music, no readable text anywhere.\n```\n")
 open("/home/user/Fruit/fruit-drama/series/le-mari-cache/episodes/S01E01/prompts/LISTE_PLANS.md","w").write("\n".join(out))

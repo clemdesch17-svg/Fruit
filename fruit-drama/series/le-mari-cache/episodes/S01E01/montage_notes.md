@@ -7,4 +7,5 @@
 | C02b | ligne entière (~0-4,5 s) | |
 | C03 | 0-3,9 s | cheveux rouges de Fraisia acceptés par l'utilisateur |
 | C03b | 0-4,45 s | **couper les rires après « Jamais de la vie »** (demande utilisateur) |
+| C03c | 0-4,8 s | « Pas grave, chou… comme d'habitude » (0-3,2) puis garder 1,5 s de la larme qui coule |
 | Tous | — | voix seule : baisser le bruit entre les répliques |

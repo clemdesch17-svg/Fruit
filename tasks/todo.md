@@ -29,3 +29,11 @@ Base : doc « Le coco négligé » de l'utilisateur, MÉCANIQUE seulement (titre
 - [ ] Clips C01-C15 (image validée puis vidéo) → rushes/
 - [ ] Montage, QA, publish.md P1
 - [ ] Scripts P2-P4
+
+## [2026-12-11] SÉRIE OFFICIELLE = « LE COCO QU'ELLE A JETÉ » (doc utilisateur, remplace « Le mari caché »)
+Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_le-coco-quelle-a-jete.txt)
+- [x] Planche casting validée (references/planche_casting.png)
+- [x] P1 « Le +1 » : 10 clips + 1 réaction option (C03b) → episodes/S01E01/prompts/LISTE_PLANS.md (générateur gen_p1_coco.py)
+- [ ] Images C01-C10 validées puis vidéos 6 s → rushes/
+- [ ] Montage P1 (incrustations : notification Pino, nom Pruneau, sous-titres, carte PARTIE 1), QA, publication
+- [ ] Prompts P2-P4

@@ -2,3 +2,4 @@
 | Clip | Garder | Remarques |
 |---|---|---|
 | C01 | 0-5,6 s | « Ce soir, je deviens directeur, ma belle. Et toi, t'es au bras du futur boss. » (0-5,3) ; invités du fond un peu humains mais flous, OK |
+| C01b | 0-5,8 s | « Et pendant ce temps, mon gros tas ramasse ses poils en pleurant… Il me fait pitié. » (0-5,5) ; décor salle de bal (lustres) au lieu du rooftop, accepté |

@@ -33,7 +33,7 @@ clips=[
 ("C02b","Coco réagit",["COCO_BEFORE"],SALON,
  "close-up of Coco on the orange sofa in three-quarter view, sitting up suddenly, a strange intense look in his blue eyes, chip crumbs in his beard.",
  "a very slow push-in on his eyes","Coco stops chewing and sits up, intrigued, a strange little smile.",
- [("COCO","the big hairy coconut","Ah ouais ? Le fondateur ?","calm, intrigued; fondateur is pronounced fon-da-teur")],
+ [("COCO","the big hairy coconut","Ah ouais ? Le boss ?","calm, intrigued")],
  "a crunch, then silence",["COCO_BEFORE"]),
 ("C03","Coco demande",["COCO_BEFORE","FRAISIA"],SALON,
  "medium two-shot from the waist up. On the left, Coco standing up from the sofa, hopeful, hands together, facing Fraisia. On the right, Fraisia in three-quarter view, arms crossed, one eyebrow raised.",
@@ -101,17 +101,19 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
         w(f"## {cid}{' — '+label if label else ''}\n**IMAGE :** {shot}\n")
     else:
       w(f"## {cid}{' — '+label if label else ''}\n**IMAGE (Grok Image, 9:16) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (five characters in a row). Use only: {use} on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. {chars} SHOT: {shot} Setting: {dec}. Nobody looks at the camera. {NOTXT}\n```\n")
+    PR={"COCO_BEFORE":("Coco","his"),"FRAISIA":("Fraisia","her"),"PRUNEAU":("Mr Pruneau","his")}
+    VS={"COCO":"deep, warm, clear, well articulated","FRAISIA":"high-pitched, nasal, fast, mean","PINO":"nasal, lazy, smug","PRUNEAU":"very old, thin, trembling, polite"}
     if dia:
         k,pos,l,dl=dia[0]
+        dl=dl.split(';')[0]
         others=[r for r in refs if not r.startswith(k)]
-        PR={"COCO_BEFORE":("Coco","his"),"FRAISIA":("Fraisia","her"),"PRUNEAU":("Mr Pruneau","his")}
-        shut=" ".join(f"{PR[r][0]} does not speak, {PR[r][1]} mouth stays closed the whole time." for r in others)
-        dial=(f"DIALOGUE: only ONE character speaks in this clip: {k} ({pos}). {shut} "
-              f"Voice of {k}: {V[k]}; this voice is very different from every other character of the series. "
-              f"Starting at the very first frame, no silence before, {k} says exactly these words, once, clearly articulated, {dl}: \"{l}\" "
-              f"Then {k} stops talking completely: silent, mouth closed, only breathing and facial expression until the end of the clip. Nothing before, nothing after, no other words, no improvised words, never repeats the line. Perfect French pronunciation, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic, lips perfectly synced." + (" His mouth is clearly visible through his beard, his lips open and close clearly on every syllable." if k=="COCO" else ""))
+        shut=" ".join(f"{PR[r][0]} keeps {PR[r][1]} mouth closed." for r in others)
+        mouth=" His lips move clearly through his beard." if k=="COCO" else ""
+        dial=(f"Only {k} speaks ({pos}). {shut}\n"
+              f"{k}'s voice: {VS[k]}, {dl}.{mouth}\n"
+              f"At the very first frame, {k} says once, in French: \"{l}\"\n"
+              f"Then silence, mouth closed, until the end. No other words.")
     else:
-        dial="No dialogue, no words, only breathing and the sound below."
-    acting=" ".join(ACT[a]+"." for a in acts)
-    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, they keep their fruit heads, no morphing. Nobody looks at the camera.\nACTION: {action}\n{dial}\nSOUND: only the spoken voice. No sound effects, no ambience, no background noise, no music: total silence around the voice. No subtitles, no readable text anywhere.\nACTING: {acting}\n```\n")
+        dial="Nobody speaks."
+    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\n{dial}\nSound: voice only. No music, no sound effects, no background noise. No subtitles, no text.\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))

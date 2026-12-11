@@ -2,7 +2,7 @@
 Source complète : `references/doc_utilisateur_le-coco-quelle-a-jete.txt` (bible, 4 épisodes, direction d'acteur, publication).
 Résumé : marque **Pulpéa** ; P1 Coco signe un papier « pour l'assurance » (en fait une procuration), Pino est le +1 de Fraisia ; P2 Coco révélé fondateur, « Il a signé ce matin » ; P3 le vocal, virement à midi, 11 h 58 ; P4 virement refusé, 12 €, Pruneau était le cerveau → « Phase deux. On lui prend PULPÉA. »
 Planche casting validée : `references/planche_casting.png`. **Tout texte à l'écran (notification, banque, nom d'appelant, horloge, logo PULPÉA) est incrusté au montage** : dans Grok, écrans et logo sans lettres.
-**SON : cette série n'a AUCUN bruitage ni ambiance ni musique dans Grok — uniquement la voix (règle de l'utilisateur, 2026-12-11).** Voix Coco : grave, claire, bien articulée (pas « endormie »).
+**SON : cette série n'a AUCUN bruitage ni ambiance ni musique dans Grok — uniquement la voix (règle de l'utilisateur, 2026-12-11).** Voix Coco : grave, claire, bien articulée (pas « endormie »). Prompts vidéo COURTS (format simple) ; mots français que Grok comprend mal remplacés : « fondateur » → « boss » (sauf C02 déjà tourné).
 La version ci-dessous (« Le mari caché », Nectar) est **abandonnée**, gardée pour mémoire.
 
 ---

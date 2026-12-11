@@ -67,7 +67,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco stops chewing and sits up, intrigued, a strange little smile.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, calm, intrigued. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Ah ouais ? Le boss ?"
+At the very first frame, COCO says once, in French: "Ah ouais ? Le boss ? Et tu crois qu'il est comment, ce boss-là ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -86,7 +86,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco steps toward her hopefully; Fraisia looks him up and down, mouth closed, disgusted.
 Only COCO speaks (on the left, the big hairy coconut). Fraisia keeps her mouth closed.
 COCO's voice: deep, warm, clear, well articulated, hopeful, shy. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Je peux venir avec toi ?"
+At the very first frame, COCO says once, in French: "Je peux venir avec toi ce soir ? Je mets ma belle chemise, promis."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -105,12 +105,12 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia bursts out laughing, then her face turns cold and disgusted.
 Only FRAISIA speaks (the strawberry woman in the front). Coco keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, fast, mean, cruel laugh, then ice cold.
-At the very first frame, FRAISIA says once, in French: "Toi ? Avec ta tête de serpillière ? Jamais."
+At the very first frame, FRAISIA says once, in French: "Toi ? Avec ta tête de serpillière et ton gros bide ? Jamais de la vie !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
 
-## C03c — réaction muette de Coco
+## C03c — réaction de Coco
 **IMAGE (Grok Image, 9:16) :**
 ```
 Create one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (five characters in a row). Use only: COCO BEFORE, the 1st from the left on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit. This scene belongs to the same story as the previous scenes. Pixar-style 3D animation, ultra detailed, cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with arms and legs, crisp sharp focus, high resolution, highly detailed textures, vertical 9:16. COCO BEFORE: premium stylized 3D animated movie character, Pixar / DreamWorks quality with street swagger, big fruit head with a face carved into it on a stylized athletic humanoid body, the fruit's skin color and texture cover the whole body, arms and hands, round brown hairy coconut head, wild messy coconut fibers like a lion mane, thick scruffy beard, tired kind blue eyes, sad half-smile, big burly powerful body gone soft, thick arms, broad chest, hairy dad belly, brown coconut-fiber texture skin, stained white tank top, old baggy grey sweatpants, barefoot, slouched shoulders. SHOT: close-up of Coco's face in three-quarter view, his hopeful smile dying, eyes dropping, one hand scratching his scruffy beard. Setting: small cluttered living room, worn orange sofa covered in coconut fibers and crumbs, coffee table with plain chip bags with no writing, fridge with old photos and magnets visible through an open kitchen, warm late afternoon light. Nobody looks at the camera. No text, no letters, no numbers, no logos, no watermark anywhere in the image; any phone screen is facing away from the camera or shows only a soft glow.
@@ -122,7 +122,10 @@ Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a very slow push-in on his eyes. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Coco's smile fades, he lowers his eyes, hurt.
-Nobody speaks.
+Only COCO speaks (the big hairy coconut). 
+COCO's voice: deep, warm, clear, well articulated, whispering, hurt. His lips move clearly through his beard.
+At the very first frame, COCO says once, in French: "Ok... pas grave, chou. Je t'attendrai ici, comme d'habitude."
+Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
 
@@ -140,7 +143,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia taps the paper impatiently with her finger; Coco picks up the pen, mouth closed.
 Only FRAISIA speaks (on the left, the strawberry woman). Coco keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, fast, mean, impatient, fast, fake casual.
-At the very first frame, FRAISIA says once, in French: "Signe là. C'est pour l'assurance. Magne-toi."
+At the very first frame, FRAISIA says once, in French: "Signe là, vite. C'est pour l'assurance de la voiture. Magne-toi, je suis en retard !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -159,7 +162,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco signs quickly without reading, with a gentle smile.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, trusting, gentle, slow. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Tout ce que tu veux, chou."
+At the very first frame, COCO says once, in French: "Tout ce que tu veux, chou. De toute façon, je lis jamais ces trucs."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -178,7 +181,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia points at him, turns and walks out the door; the door slams; the phone on the table vibrates and glows softly.
 Only FRAISIA speaks (the strawberry woman at the door). Coco keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, fast, mean, cold, contemptuous order.
-At the very first frame, FRAISIA says once, in French: "Toi, tu bouges pas. Et ramasse tes poils, crado."
+At the very first frame, FRAISIA says once, in French: "Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -197,7 +200,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco reads the screen; his smile slowly disappears, his eyes fill with tears.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, whispering, heartbroken. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Son plus un... c'est Pino ?"
+At the very first frame, COCO says once, in French: "Son plus un... c'est Pino ? Elle va au gala... avec cet ananas ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -216,7 +219,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco gently touches the photo, a tear rolls down his hairy cheek.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, soft, sad, slow. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "J'ai tout caché... pour qu'elle m'aime pour moi."
+At the very first frame, COCO says once, in French: "Douze ans que je cache tout... juste pour qu'elle m'aime pour moi."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -235,7 +238,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco listens without speaking, his mouth stays closed; a very old man's voice comes out of the phone speaker, slightly tinny.
 Only PRUNEAU speaks (a voice coming out of the phone speaker, Coco does not speak). Coco keeps his mouth closed.
 PRUNEAU's voice: very old, thin, trembling, polite, respectful, slow.
-At the very first frame, PRUNEAU says once, in French: "Monsieur, ce soir, on garde votre nom secret ?"
+At the very first frame, PRUNEAU says once, in French: "Monsieur, c'est le grand soir. On garde votre nom secret, comme toujours ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -254,7 +257,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco shakes the fibers off his shoulders and straightens up, his face becomes hard and determined.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, calm, firm, every word weighs. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Non. Ce soir... je monte sur scène."
+At the very first frame, COCO says once, in French: "Non, Pruneau. Fini de me cacher. Ce soir, c'est moi qui monte sur scène."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -273,7 +276,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: the trimmer buzzes, tufts of coconut fibers fall into the sink; his silhouette in the foggy mirror becomes sharper.
 Only COCO speaks (the coconut). 
 COCO's voice: deep, warm, clear, well articulated, low, cold, a small smile in the voice. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Elle voulait un coco propre ? Elle va être servie."
+At the very first frame, COCO says once, in French: "Elle voulait un coco propre ? Très bien. Ce soir... elle va être servie."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

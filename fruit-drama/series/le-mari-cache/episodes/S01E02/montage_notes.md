@@ -5,3 +5,4 @@
 | C01b | 0-5,8 s | « Et pendant ce temps, mon gros tas ramasse ses poils en pleurant… Il me fait pitié. » (0-5,5) ; décor salle de bal (lustres) au lieu du rooftop, accepté |
 | C02 | 0-5,6 s | réplique parfaite 0-5,4, « Pulpéa » bien prononcé ; scène + goutte orange sans lettres |
 | C03 | 0-5,5 s | « Le patron ? Je parie que c'est un vieux papy fripé. Je le séduis en deux minutes. » (0-5,3) |
+| C03b | 0-5,4 s | réplique parfaite 0-5,2, finit en gros plan de Pino arrogant |

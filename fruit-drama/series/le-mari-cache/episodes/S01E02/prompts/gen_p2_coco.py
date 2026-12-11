@@ -56,7 +56,7 @@ clips=[
  ("FRAISIA","the strawberry woman in the gold gown","Chou ?! Cette voix... C'est... c'est mon mari ?! Non, c'est pas possible !","shocked, voice breaking")),
 ("C07b","Pino s'étouffe",["PINO"],GALA,
  "close-up of Pino choking on his orange juice, eyes bulging, juice dripping on his electric blue suit.",
- "a quick push-in on his face","Pino coughs, stunned, wipes his mouth, then stares in disbelief.",
+ "a static close-up, slight handheld, his whole face and mouth always in frame","Pino, soaked in juice, stares in disbelief at someone just off-screen on his left and shakes his head; his hands never touch or cover his mouth, no coughing, no spitting.",
  ("PINO","the pineapple man in the electric blue suit","Ton mari ?! Le gros tas du canapé ?! Attends... tu te fous de moi ?!","stunned, panicked, nasal")),
 ("C08","Coco face à Pino",["COCO_AFTER","PINO"],GALA,
  "medium shot: Coco on the left facing Pino on the right, Coco much taller and calm, Pino sweating, frozen, juice stains on his suit.",

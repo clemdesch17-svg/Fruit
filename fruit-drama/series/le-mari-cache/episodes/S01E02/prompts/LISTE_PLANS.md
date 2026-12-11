@@ -201,9 +201,9 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 **VIDÉO (Grok Imagine, 6 s) :**
 ```
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
-Start exactly on the start image. Camera: a quick push-in on his face. No cuts.
+Start exactly on the start image. Camera: a static close-up, slight handheld, his whole face and mouth always in frame. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Pino coughs, stunned, wipes his mouth, then stares in disbelief.
+Action: Pino, soaked in juice, stares in disbelief at someone just off-screen on his left and shakes his head; his hands never touch or cover his mouth, no coughing, no spitting.
 Only PINO speaks (the pineapple man in the electric blue suit). 
 PINO's voice: nasal, drawling, smug and cocky, clear diction, stunned, panicked, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Ton mari ?! Le gros tas du canapé ?! Attends... tu te fous de moi ?!"

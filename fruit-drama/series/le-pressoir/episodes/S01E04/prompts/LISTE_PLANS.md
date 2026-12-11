@@ -260,3 +260,21 @@ Chilling, the season 2 hook. The action is still going on at the end, no ending 
 Sound: the whole arena falling silent at once; a deep electronic hum from the giant screen; a slow heartbeat; a heavy bass boom at the very end. Sound effects and crowd under the voices, voices stay clear.
 No subtitles, no music.
 ```
+
+---
+# FORMAT « TOUT-EN-UN » (demandé le 2026-12-11) — 1 seul prompt : d'abord l'image de départ, puis la mise en scène vidéo
+Grok Imagine : joins les références dans l'ordre (image1, image2…), colle le prompt, durée indiquée.
+
+## P07 — TOUT-EN-UN (6 s) · image1 = S_figo-infini (n°4), image2 = S_durian (n°2)
+```
+Use the attached reference images: image1 = FIGO, image2 = KING DURIAN. Keep both characters exactly as in their reference: same face, same fruit head, same outfit, same tattoos, same proportions.
+
+STEP 1 — FIRST FRAME (build this image first, then animate it):
+Vertical 9:16, Pixar-style 3D animation with anime action energy, glossy realistic fruit skin, cinematic lighting, volumetric light, shallow depth of field. Low-angle medium two-shot, framed from the knees up (no shoes visible), both large in frame, about two meters apart, facing each other. LEFT: Figo, purple fig man, black hoodie, purple vine tattoos, white round forehead sticker showing the infinity symbol "∞" glowing violet, violet glowing eyes, perfectly calm, hands relaxed, soft violet aura like smoke. RIGHT: King Durian, huge spiky durian man, fur-lined black vest, bare tattooed chest, golden chains, gold forehead sticker "99", mouth wide open roaring, right fist pulled back glowing bright green, green aura starting to explode around him. Setting: giant arena inside an old juice factory at night, huge metal juice press behind them, packed stands as blurred bokeh of fruit and vegetable spectators, screens with only abstract colors. Hot orange and electric purple spotlights, thick smoke. No text, letters or logos anywhere except the two forehead stickers.
+
+STEP 2 — VIDEO (6 s), starting exactly on that first frame:
+CAMERA: one slow push-in toward King Durian, no cuts.
+0-4 s: King Durian's green aura grows bigger and bigger, smoke blown away, his glowing fist trembling with power. 4-6 s: Figo stays perfectly still, only his violet aura moving. Same two characters the whole time, both visible, nobody changes places, fruit heads stay, no morphing. Stickers stay readable: Figo "∞", King Durian "99". Nobody looks at the camera. Playful anime action, fruit powers only, never graphic. Ends mid-action.
+DIALOGUE, starting at the very first frame: King Durian (on the right, the one with the "99" sticker), booming deep gravelly bass voice, screaming with all his strength: "PRESSOIR… ROYAL !" Then only the roar of the aura. In French, real French-dub voice acting, never robotic. Only this line.
+SOUND: huge crowd roaring, stadium drums, rising green energy roar, floor shaking. No subtitles, no music.
+```

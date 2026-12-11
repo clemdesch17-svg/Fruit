@@ -67,7 +67,7 @@ clips=[
 ("C06","la notification",["COCO_BEFORE"],SALON,
  "close-up of Coco on the sofa holding Fraisia's phone, the screen facing him and away from the camera, its glow lighting his face, his smile dying.",
  "a very slow push-in on his face","Coco reads the screen; from the very first frame his face falls, shocked and sad, he never smiles; his eyes fill with tears.",
- [("COCO","the big hairy coconut","Elle va au gala avec Pino ? Et moi, elle m'a dit qu'elle y allait toute seule...","shocked and hurt, heartbroken, never smiles")],
+ [("COCO","the big hairy coconut","Elle va au gala avec Pino ? Et moi, je reste ici comme un idiot...","shocked and hurt, heartbroken, never smiles")],
  "a single piano note",["COCO_BEFORE"]),
 ("C07","la photo",["COCO_BEFORE"],"the small kitchen next to the living room, warm late afternoon light, the fridge covered with old photos and magnets",
  "medium close-up: Coco standing in front of the fridge, touching an old photo with one finger: the photo shows a young Coco and a young Fraisia smiling in front of a small garage full of plain juice crates with no writing.",

@@ -200,7 +200,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco reads the screen; from the very first frame his face falls, shocked and sad, he never smiles; his eyes fill with tears.
 Only COCO speaks (the big hairy coconut). 
 COCO's voice: deep, warm, clear, well articulated, shocked and hurt, heartbroken, never smiles, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his beard.
-At the very first frame, COCO says once, in French: "Elle va au gala avec Pino ? Et moi, elle m'a dit qu'elle y allait toute seule..."
+At the very first frame, COCO says once, in French: "Elle va au gala avec Pino ? Et moi, je reste ici comme un idiot..."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

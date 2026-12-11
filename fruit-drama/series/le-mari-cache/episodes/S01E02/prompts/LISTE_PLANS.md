@@ -206,7 +206,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pino coughs, stunned, wipes his mouth, then stares in disbelief.
 Only PINO speaks (the pineapple man in the electric blue suit). 
 PINO's voice: nasal, drawling, smug and cocky, clear diction, stunned, panicked, nasal, pronounces every word distinctly, the sentence lasts about 5 seconds.
-At the very first frame, PINO says once, in French: "Ton mari ?! Le gros tas du canapé ?! Wesh, tu te fous de moi ?!"
+At the very first frame, PINO says once, in French: "Ton mari ?! Le gros tas du canapé ?! Attends... tu te fous de moi ?!"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

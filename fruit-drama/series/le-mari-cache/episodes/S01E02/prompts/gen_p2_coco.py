@@ -57,7 +57,7 @@ clips=[
 ("C07b","Pino s'étouffe",["PINO"],GALA,
  "close-up of Pino choking on his orange juice, eyes bulging, juice dripping on his electric blue suit.",
  "a quick push-in on his face","Pino coughs, stunned, wipes his mouth, then stares in disbelief.",
- ("PINO","the pineapple man in the electric blue suit","Ton mari ?! Le gros tas du canapé ?! Wesh, tu te fous de moi ?!","stunned, panicked, nasal")),
+ ("PINO","the pineapple man in the electric blue suit","Ton mari ?! Le gros tas du canapé ?! Attends... tu te fous de moi ?!","stunned, panicked, nasal")),
 ("C08","Coco face à Pino",["COCO_AFTER","PINO"],GALA,
  "medium shot: Coco on the left facing Pino on the right, Coco much taller and calm, Pino sweating, frozen, juice stains on his suit.",
  "a slow push-in on Coco","Coco straightens Pino's collar for him with a subtle half-smile; Pino sweats, frozen.",

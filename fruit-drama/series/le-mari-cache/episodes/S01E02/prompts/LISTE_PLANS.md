@@ -16,7 +16,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pino raises his glass and leans toward Fraisia with a cocky smirk; Fraisia smiles proudly.
 Only PINO speaks (on the left, the pineapple man in the electric blue suit). Fraisia keeps her mouth closed.
 PINO's voice: nasal, drawling, smug and cocky, clear diction, cocky, smug, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds.
-At the very first frame, PINO says once, in French: "Ton mari ? Laisse-le pourrir sur son canapé. Ce soir, c'est moi qui brille, ma belle."
+At the very first frame, PINO says once, in French: "Ce soir, je deviens directeur, ma belle. Et toi, t'es au bras du futur boss."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -35,7 +35,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia rolls her eyes and smirks with contempt, then sips her juice.
 Only FRAISIA speaks (the strawberry woman in the gold gown). Pino keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, mean, contemptuous, pronounces every word distinctly, the sentence lasts about 5 seconds.
-At the very first frame, FRAISIA says once, in French: "Ce gros tas ? Il doit encore ramasser ses poils en pleurant. Il me fait pitié."
+At the very first frame, FRAISIA says once, in French: "Et pendant ce temps, mon gros tas ramasse ses poils en pleurant. Il me fait pitié."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

@@ -52,7 +52,7 @@ clips=[
 ("C04","le piège",["FRAISIA","COCO_BEFORE"],SALON,
  "medium shot, slightly high angle over the coffee table: on the left, Fraisia leaning down, slapping a single sheet of paper and a pen down in front of Coco, impatient; on the right, Coco on the sofa looking at the paper. The paper shows only faint grey blurred lines, no readable text.",
  "a slow push-in toward the paper and the pen","Fraisia taps the paper impatiently with her finger; Coco picks up the pen, mouth closed.",
- [("FRAISIA","on the left, the strawberry woman","Signe là, vite. C'est pour l'assurance de la voiture. Magne-toi, je suis en retard !","impatient, fast, fake casual")],
+ [("FRAISIA","on the left, the strawberry woman","Signe ici. C'est juste pour l'assurance de la voiture. Allez, vite, je suis pressée !","impatient, fake casual, pronounces every word distinctly, the sentence lasts about 5 seconds")],
  "a finger tapping on paper",["FRAISIA","COCO_BEFORE"]),
 ("C04b","Coco signe",["COCO_BEFORE"],SALON,
  "close-up of Coco's big hairy hand holding a pen over a sheet of paper on the coffee table, his face in soft focus above, trusting smile. The paper shows only faint grey blurred lines, no readable text.",
@@ -102,7 +102,7 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
     else:
       w(f"## {cid}{' — '+label if label else ''}\n**IMAGE (Grok Image, 9:16) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (five characters in a row). Use only: {use} on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. {chars} SHOT: {shot} Setting: {dec}. Nobody looks at the camera. {NOTXT}\n```\n")
     PR={"COCO_BEFORE":("Coco","his"),"FRAISIA":("Fraisia","her"),"PRUNEAU":("Mr Pruneau","his")}
-    VS={"COCO":"deep, warm, clear, well articulated","FRAISIA":"high-pitched, nasal, fast, mean","PINO":"nasal, lazy, smug","PRUNEAU":"very old, thin, trembling, polite"}
+    VS={"COCO":"deep, warm, clear, well articulated","FRAISIA":"high-pitched, nasal, mean, clear diction, normal speed","PINO":"nasal, lazy, smug","PRUNEAU":"very old, thin, trembling, polite"}
     if dia:
         k,pos,l,dl=dia[0]
         dl=dl.split(';')[0]

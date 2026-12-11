@@ -12,7 +12,7 @@ Start exactly on the start image. Camera: a fast push-in toward Fraisia's face. 
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia, on the left, furious, shakes her pointing finger at Coco and at the fibers all over the sofa, her other hand on her hip. Coco, on the right, stays slumped on the sofa, mouth closed, eyebrows up, embarrassed.
 Only FRAISIA speaks (on the left, the strawberry woman pointing her finger). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, fast, mean, screaming, disgusted.
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, screaming, disgusted.
 At the very first frame, FRAISIA says once, in French: "Lève-toi, gros tas ! Tu perds tes poils partout !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -47,7 +47,7 @@ Start exactly on the start image. Camera: a slow push-in on Fraisia. No cuts.
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia puts on her earring and admires herself in the mirror, chin up.
 Only FRAISIA speaks (the strawberry woman at the mirror). 
-FRAISIA's voice: high-pitched, nasal, fast, mean, arrogant, excited.
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, arrogant, excited.
 At the very first frame, FRAISIA says once, in French: "Ce soir, gala Pulpéa. Le fondateur se montre enfin."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -104,7 +104,7 @@ Start exactly on the start image. Camera: a fast push-in on Fraisia's face. No c
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia bursts out laughing, then her face turns cold and disgusted.
 Only FRAISIA speaks (the strawberry woman in the front). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, fast, mean, cruel laugh, then ice cold.
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, cruel laugh, then ice cold.
 At the very first frame, FRAISIA says once, in French: "Toi ? Avec ta tête de serpillière et ton gros bide ? Jamais de la vie !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
@@ -142,8 +142,8 @@ Start exactly on the start image. Camera: a slow push-in toward the paper and th
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia taps the paper impatiently with her finger; Coco picks up the pen, mouth closed.
 Only FRAISIA speaks (on the left, the strawberry woman). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, fast, mean, impatient, fast, fake casual.
-At the very first frame, FRAISIA says once, in French: "Signe là, vite. C'est pour l'assurance de la voiture. Magne-toi, je suis en retard !"
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, impatient, fake casual, pronounces every word distinctly, the sentence lasts about 5 seconds.
+At the very first frame, FRAISIA says once, in French: "Signe ici. C'est juste pour l'assurance de la voiture. Allez, vite, je suis pressée !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -180,7 +180,7 @@ Start exactly on the start image. Camera: a slow push-in toward the phone on the
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia points at him, turns and walks out the door; the door slams; the phone on the table vibrates and glows softly.
 Only FRAISIA speaks (the strawberry woman at the door). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, fast, mean, cold, contemptuous order.
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, cold, contemptuous order.
 At the very first frame, FRAISIA says once, in French: "Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.

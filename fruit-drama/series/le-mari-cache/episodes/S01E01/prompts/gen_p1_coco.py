@@ -12,7 +12,7 @@ V={"COCO":"big man around thirty-five, deep warm bass voice, calm, clear and wel
 "FRAISIA":"young woman around thirty, high-pitched shrill nasal voice, very fast and sharp, contemptuous spoiled diva, clicks her tongue",
 "PINO":"young man around twenty-eight, nasal drawling lazy voice, smug, stretches his vowels, snickers through his nose",
 "PRUNEAU":"very old man around seventy-five, thin trembling raspy voice, very slow, almost whispering, very polite"}
-SALON="small cluttered living room, worn orange sofa covered in coconut fibers and crumbs, coffee table with plain chip bags with no writing, fridge with old photos and magnets visible through an open kitchen, warm late afternoon light"
+SALON="small cluttered living room, worn orange sofa covered in coconut fibers and crumbs, coffee table covered in crumbs, fridge with old photos and magnets visible through an open kitchen, warm late afternoon light"
 SDB="small bathroom, foggy mirror above the sink, warm light, white tiles"
 NOTXT="No text, no letters, no numbers, no logos, no watermark anywhere in the image; any phone screen is facing away from the camera or shows only a soft glow."
 IMG_C01="(image déjà validée : assets/depart_C01.jpg)"
@@ -80,7 +80,7 @@ clips=[
  [("PRUNEAU","the old prune man","Monsieur, c'est le grand soir. On garde votre nom secret, comme toujours ?","respectful, slow")],
  "",["PRUNEAU"]),
 ("C09","la décision",["COCO_BEFORE"],SALON,
- "low-angle medium shot: Coco standing up straight in the middle of the living room, the phone at his ear, coconut fibers flying off his shoulders, determined eyes.",
+ "low-angle medium shot: Coco standing up straight in the middle of the living room, the phone at his ear, coconut fibers flying off his shoulders, determined eyes, his face and mouth clearly visible.",
  "a slow low-angle push-in","Coco shakes the fibers off his shoulders and straightens up, his face becomes hard and determined.",
  [("COCO","the big hairy coconut","Non, Pruneau. Fini de me cacher. Ce soir, c'est moi qui monte sur scène.","calm, firm, every word weighs")],
  "a rising beat",["COCO_DECIDE"]),

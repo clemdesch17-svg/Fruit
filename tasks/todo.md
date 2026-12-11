@@ -37,3 +37,5 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 - [ ] Images C01-C10 validées puis vidéos 6 s → rushes/
 - [ ] Montage P1 (incrustations : notification Pino, nom Pruneau, sous-titres, carte PARTIE 1), QA, publication
 - [ ] Prompts P2-P4
+
+- [x] 2026-12-11 — P1 « Le +1 » montée : final.mp4 75 s, QA OK (2 écarts assumés), publish.md prêt. Prochaine étape : prompts P2 « Le fondateur ».

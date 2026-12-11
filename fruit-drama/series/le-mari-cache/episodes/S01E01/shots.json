@@ -1,0 +1,244 @@
+{
+ "partie": 1,
+ "total": 4,
+ "accroche": "ELLE A HONTE|DE SON MARI",
+ "accroche_duree": 2.8,
+ "justification_duree": "plans de dialogue de 4-6 s : une réplique complète par clip (règle série : 12-15 mots par clip)",
+ "plans": [
+  {
+   "id": "01",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "debut": 0,
+   "fin": 1.5,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Lève-toi, gros TAS !"
+    }
+   ],
+   "raison": "Choc immédiat : Fraisia hurle sur Coco"
+  },
+  {
+   "id": "02",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "debut": 4.1,
+   "fin": 5.65,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Tu perds tes poils partout !"
+    }
+   ],
+   "raison": "saute « mon lulon » inventé"
+  },
+  {
+   "id": "03",
+   "role": "contexte",
+   "clip": "C01b.mp4",
+   "debut": 0,
+   "fin": 3.6,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Relax, chou... c'est la saison de la MUE."
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "04",
+   "role": "contexte",
+   "clip": "C02_net.mp4",
+   "debut": 0,
+   "fin": 5.0,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Ce soir, gala Pulpéa. Le fondateur se montre ENFIN."
+    }
+   ],
+   "raison": "enjeu : le gala"
+  },
+  {
+   "id": "05",
+   "role": "contexte",
+   "clip": "C02b.mp4",
+   "debut": 0,
+   "fin": 4.5,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Ah ouais ? Le BOSS ? Et tu crois qu'il est comment, ce boss-là ?"
+    }
+   ],
+   "raison": "ironie dramatique"
+  },
+  {
+   "id": "06",
+   "role": "escalade",
+   "clip": "C03.mp4",
+   "debut": 0,
+   "fin": 3.9,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Je peux venir avec toi ce soir ? Je mets ma belle CHEMISE, promis."
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "07",
+   "role": "escalade",
+   "clip": "C03b.mp4",
+   "debut": 0,
+   "fin": 4.5,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Toi ? Avec ta tête de SERPILLIÈRE et ton gros bide ? Jamais de la vie !"
+    }
+   ],
+   "raison": "humiliation, rires coupés",
+   "punch": 1.06
+  },
+  {
+   "id": "08",
+   "role": "escalade",
+   "clip": "C03c.mp4",
+   "debut": 0,
+   "fin": 4.8,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Pas grave, chou. Je t'attendrai ici, comme d'HABITUDE."
+    }
+   ],
+   "raison": "larme"
+  },
+  {
+   "id": "09",
+   "role": "relance",
+   "clip": "C04.mp4",
+   "debut": 0,
+   "fin": 5.3,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Signe ici. C'est juste pour l'ASSURANCE de la voiture. Allez, vite, je suis pressée !"
+    }
+   ],
+   "raison": "le piège"
+  },
+  {
+   "id": "10",
+   "role": "relance",
+   "clip": "C04b.mp4",
+   "debut": 0,
+   "fin": 5.7,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Tout ce que tu veux, chou. De toute façon, je lis JAMAIS ces trucs."
+    }
+   ],
+   "raison": "il signe sans lire"
+  },
+  {
+   "id": "11",
+   "role": "escalade",
+   "clip": "C05.mp4",
+   "debut": 0,
+   "fin": 5.0,
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, CRADO !"
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "12",
+   "role": "révélation",
+   "clip": "C05_notif.mp4",
+   "debut": 6.2,
+   "fin": 7.95,
+   "repliques": [],
+   "raison": "téléphone oublié + notification"
+  },
+  {
+   "id": "13",
+   "role": "révélation",
+   "clip": "C06.mp4",
+   "debut": 0,
+   "fin": 6.0,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Elle va au gala avec PINO ? Et moi, je reste ici comme un idiot..."
+    }
+   ],
+   "raison": "cœur brisé"
+  },
+  {
+   "id": "14",
+   "role": "émotion",
+   "clip": "C07.mp4",
+   "debut": 0,
+   "fin": 5.6,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Douze ans que je cache tout... juste pour qu'elle m'aime pour MOI."
+    }
+   ],
+   "raison": "le secret"
+  },
+  {
+   "id": "15",
+   "role": "bascule",
+   "clip": "C08_net.mp4",
+   "debut": 0,
+   "fin": 5.4,
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Monsieur, c'est le grand soir. On garde votre nom SECRET, comme toujours ?"
+    }
+   ],
+   "raison": "Pruneau dit « Monsieur »"
+  },
+  {
+   "id": "16",
+   "role": "climax",
+   "clip": "C09.mp4",
+   "debut": 0,
+   "fin": 5.6,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Non. Fini de me cacher. Ce soir, tout le monde va savoir qui je SUIS."
+    }
+   ],
+   "raison": "décision",
+   "punch": 1.06
+  },
+  {
+   "id": "17",
+   "role": "cliffhanger",
+   "clip": "C10.mp4",
+   "debut": 0,
+   "fin": 5.6,
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Elle voulait un coco propre ? Très bien. Ce soir... elle va être SERVIE."
+    }
+   ],
+   "raison": "silhouette, coupe avant le visage raté"
+  }
+ ]
+}

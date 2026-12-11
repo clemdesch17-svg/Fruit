@@ -60,3 +60,33 @@ La version ci-dessous (« Le mari caché », Nectar) est **abandonnée**, gardé
 
 ## Garde-fous
 Pas de nudité suggérée (Coco « torse nu » = coque de noix), pas de violence, aucune marque réelle ni texte lisible (écrans de téléphone jamais visibles), méchants méchants par leurs actes.
+
+## Bloc pipeline (montage) — LE COCO QU'ELLE A JETÉ
+```yaml
+# fruitpipe:bible
+titre: Le coco qu'elle a jeté
+style: Pixar-style 3D animation, ultra detailed, cinematic lighting, vertical 9:16
+personnages:
+  COCO:
+    nom: Coco
+    couleur: "#C68B59"
+    visuel: voir planche_casting.png (1er et 2e)
+    voix: deep, warm, clear, well articulated
+  FRAISIA:
+    nom: Fraisia
+    couleur: "#FF3B4E"
+    visuel: voir planche_casting.png (3e)
+    voix: high-pitched, nasal, mean, clear diction
+  PINO:
+    nom: Pino
+    couleur: "#FFC93C"
+    visuel: voir planche_casting.png (4e)
+    voix: nasal, lazy, smug
+  PRUNEAU:
+    nom: Pruneau
+    couleur: "#8E5BA8"
+    visuel: voir planche_casting.png (5e)
+    voix: very old, thin, trembling, polite
+decors:
+  salon: small cluttered living room, worn orange sofa
+```

@@ -11,6 +11,7 @@
 | C04 | 0-6 s (entier) | v2 : réplique nette 0-4,9 s, finit sur le gros plan de la signature |
 | C04b | 0-5,8 s (clip de 8 s) | « Tout ce que tu veux, chou… je lis jamais ces trucs » (0-5,4), « trucs » un peu mâché → sous-titre ; finit sur son sourire en signant |
 | C05 | 0-8 s (entier) | réplique parfaite 0-4,9 ; elle sort, porte fermée, finit sur gros plan du téléphone (écran noir) → incruster la notif Pino sur l'écran à 7-8 s |
+| C06 | 0-7 s | v2 : « Elle va au gala avec Pino ? Et moi, je reste ici comme un idiot… » (0-5,2) puis larmes ; notif Pino déjà vue en fin de C05 |
 | Tous | — | voix seule : baisser le bruit entre les répliques |
 
 C04b : image de départ = image de C04 à 3,25 s (assets/depart_C04b.jpg) — pas de nouvelle image Grok.

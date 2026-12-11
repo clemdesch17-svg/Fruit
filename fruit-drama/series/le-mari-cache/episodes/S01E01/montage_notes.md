@@ -10,6 +10,7 @@
 | C03c | 0-4,8 s | « Pas grave, chou… comme d'habitude » (0-3,2) puis garder 1,5 s de la larme qui coule |
 | C04 | 0-6 s (entier) | v2 : réplique nette 0-4,9 s, finit sur le gros plan de la signature |
 | C04b | 0-5,8 s (clip de 8 s) | « Tout ce que tu veux, chou… je lis jamais ces trucs » (0-5,4), « trucs » un peu mâché → sous-titre ; finit sur son sourire en signant |
+| C05 | 0-8 s (entier) | réplique parfaite 0-4,9 ; elle sort, porte fermée, finit sur gros plan du téléphone (écran noir) → incruster la notif Pino sur l'écran à 7-8 s |
 | Tous | — | voix seule : baisser le bruit entre les répliques |
 
 C04b : image de départ = image de C04 à 3,25 s (assets/depart_C04b.jpg) — pas de nouvelle image Grok.

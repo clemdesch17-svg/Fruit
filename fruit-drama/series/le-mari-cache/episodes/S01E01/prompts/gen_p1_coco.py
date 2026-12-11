@@ -52,7 +52,7 @@ clips=[
 ("C04","le piège",["FRAISIA","COCO_BEFORE"],SALON,
  "medium shot, slightly high angle over the coffee table: on the left, Fraisia leaning down, slapping a single sheet of paper and a pen down in front of Coco, impatient; on the right, Coco on the sofa looking at the paper. The paper shows only faint grey blurred lines, no readable text.",
  "a slow push-in toward the paper and the pen","Fraisia taps the paper impatiently with her finger; Coco picks up the pen, mouth closed.",
- [("FRAISIA","on the left, the strawberry woman","Signe ici. C'est juste pour l'assurance de la voiture. Allez, vite, je suis pressée !","impatient, fake casual, pronounces every word distinctly, the sentence lasts about 5 seconds")],
+ [("FRAISIA","on the left, the strawberry woman","Signe ici. C'est juste pour l'assurance de la voiture. Allez, vite, je suis pressée !","impatient, fake casual")],
  "a finger tapping on paper",["FRAISIA","COCO_BEFORE"]),
 ("C04b","Coco signe",["COCO_BEFORE"],SALON,
  "close-up of Coco's big hairy hand holding a pen over a sheet of paper on the coffee table, his face in soft focus above, trusting smile. The paper shows only faint grey blurred lines, no readable text.",
@@ -62,12 +62,12 @@ clips=[
 ("C05","Fraisia part",["FRAISIA","COCO_BEFORE"],SALON+", the front door half open",
  "wide shot from behind the sofa: in the background, Fraisia at the front door with her handbag, pointing back at Coco; in the foreground, her phone lying flat on the coffee table, screen down; the back of Coco's hairy head on the right.",
  "a slow push-in toward the phone on the table","Fraisia points at him, turns and walks out the door; the door closes behind her; the phone on the table lights up softly.",
- [("FRAISIA","the strawberry woman at the door","Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !","cold, contemptuous order, pronounces every word distinctly, the sentence lasts about 5 seconds")],
+ [("FRAISIA","the strawberry woman at the door","Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !","cold, contemptuous order")],
  "high heels, a door slamming, a phone vibrating",["FRAISIA"]),
 ("C06","la notification",["COCO_BEFORE"],SALON,
  "close-up of Coco on the sofa holding Fraisia's phone, the screen facing him and away from the camera, its glow lighting his face, his smile dying.",
  "a very slow push-in on his face","Coco reads the screen; his smile slowly disappears, his eyes fill with tears.",
- [("COCO","the big hairy coconut","Son plus un... c'est Pino ? Elle va au gala... avec cet ananas ?","whispering, heartbroken")],
+ [("COCO","the big hairy coconut","Son plus un... c'est Pino ? Elle va au gala... avec cet ananas ?","low and hurt, heartbroken")],
  "a single piano note",["COCO_BEFORE"]),
 ("C07","la photo",["COCO_BEFORE"],"the small kitchen next to the living room, warm late afternoon light, the fridge covered with old photos and magnets",
  "medium close-up: Coco standing in front of the fridge, touching an old photo with one finger: the photo shows a young Coco and a young Fraisia smiling in front of a small garage full of plain juice crates with no writing.",
@@ -110,7 +110,7 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
         shut=" ".join(f"{PR[r][0]} keeps {PR[r][1]} mouth closed." for r in others)
         mouth=" His lips move clearly through his beard." if k=="COCO" else ""
         dial=(f"Only {k} speaks ({pos}). {shut}\n"
-              f"{k}'s voice: {VS[k]}, {dl}.{mouth}\n"
+              f"{k}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\n"
               f"At the very first frame, {k} says once, in French: \"{l}\"\n"
               f"Then silence, mouth closed, until the end. No other words.")
     else:

@@ -21,12 +21,12 @@
 | **Pino** | ananas | collègue frimeur, complice | vantard, lâche, opportuniste | a un deal avec Zeste, le concurrent | 28 ans, nasillard, traîne les mots · « Frérot » |
 | **M. Pruneau** | pruneau | directeur général, seul à connaître le secret | sage, chaleureux, impitoyable | sait d'où vient vraiment le carnet (S2) | 70 ans, chevrotante · « Mon petit » |
 
-### Visuels (EN)
-- **COCO AVANT :** A round anthropomorphic coconut character with arms and legs, rough brown hairy shell with wild messy coconut fibers forming shaggy hair and a tangled beard full of crumbs, kind tired blue eyes, slightly chubby, shirtless with sauce stains on the shell, torn grey sweat shorts with paint and food stains, barefoot, a small faded golden drop-shaped mark on his shoulder.
-- **COCO APRÈS :** The same round coconut character transformed: coconut fibers trimmed into a short neat beard and slicked-back hair, confident calm blue eyes, sharp tailored black suit, black shirt, black tie, a small gold drop-shaped pin on the lapel, upright posture, polished plain black shoes with no logo.
-- **FRAISIA :** A glossy bright red strawberry woman character with arms and legs, tiny golden seeds on her skin, big blue eyes with long lashes, red lipstick, green strawberry leaves styled into an elegant braided bun, burgundy fitted blazer with matching pencil skirt, white blouse, ruby pendant, gold bracelets, burgundy leather handbag, plain red high heels. (Gala : long red sequin gown.)
-- **PINO :** A shiny golden pineapple man character with arms and legs, diamond-pattern textured skin, spiky green leaf crown gelled straight up, smug half-closed brown eyes, thin goatee, black satin shirt open at the collar, thick gold chain, black blazer, gold watch, sunglasses pushed on top of his leaves, plain black loafers.
-- **M. PRUNEAU :** An old wrinkled dark purple prune man character with arms and legs, deep wrinkles, round gold-rimmed glasses, big white moustache, kind wise eyes, grey pinstripe three-piece suit, burgundy tie, white pocket square, slightly hunched.
+### Visuels (EN) — alignés sur la planche validée `references/planche_casting.png` (ordre : Coco avant, Coco après, Fraisia, Pino, Pruneau)
+- **COCO AVANT :** A big chubby coconut man with a round hairy brown coconut head covered in wild messy coconut fibers, a shaggy fiber beard, kind tired blue eyes, hairy brown fiber-covered arms and feet, a dirty stained white tank top, baggy grey sweatpants, barefoot.
+- **COCO APRÈS :** The same coconut man transformed: same face and blue eyes, fibers groomed into a neat short beard and a slick brushed-back quiff, confident look, muscular, a tailored cream-white suit with an open white shirt, a thin gold chain, a gold watch, tattoos on his forearm, plain white shoes.
+- **FRAISIA :** A glamorous strawberry woman with a glossy red strawberry head with tiny golden seeds, green leaves on top and a long green high ponytail, big brown eyes with long lashes, red lips, gold hoop earrings, strawberry-red arms, a cropped cream-white blazer over a red satin shirt, high-waisted cream-white wide trousers with a gold belt buckle, a gold bracelet, red high heels.
+- **PINO :** A pineapple man with a golden pineapple head and a tall spiky green leaf crown, smug half-closed eyes, a thin curled moustache, a royal blue suit over a black shirt, a thin silver chain, sunglasses hooked on his shirt, plain white sneakers.
+- **M. PRUNEAU :** An old prune man with a wrinkled dark purple prune head, round gold-rimmed glasses, white eyebrows and a short white beard, kind wise smile, a navy double-breasted suit with gold buttons, a burgundy bow tie, a white pocket square, a wooden cane with a silver handle, polished black shoes.
 
 ### Voix (EN, mot pour mot dans chaque prompt vidéo)
 - **Coco :** man in his mid-thirties, deep calm soft voice, slow, a little tired, gentle.
@@ -48,7 +48,7 @@
 - **gala (P2) :** luxurious golden ballroom, crystal chandeliers, tall golden doors, round tables with white flowers, elegant fruit guests, golden drop-shaped juice bottles, bokeh lights.
 
 ## Style global (tête de chaque prompt)
-> Pixar-style 3D animation, ultra detailed, warm cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with arms and legs, vertical 9:16
+> Pixar-style 3D animation, ultra detailed, warm cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with human bodies and fruit heads, vertical 9:16
 
 ## Garde-fous
 Pas de nudité suggérée (Coco « torse nu » = coque de noix), pas de violence, aucune marque réelle ni texte lisible (écrans de téléphone jamais visibles), méchants méchants par leurs actes.

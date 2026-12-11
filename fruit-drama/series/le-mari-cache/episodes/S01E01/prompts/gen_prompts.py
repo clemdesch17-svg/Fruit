@@ -1,10 +1,10 @@
-STYLE="Pixar-style 3D animation, ultra detailed, warm cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with arms and legs, vertical 9:16"
+STYLE="Pixar-style 3D animation, ultra detailed, warm cinematic lighting, shallow depth of field, glossy realistic fruit skin with tiny water droplets, big expressive eyes, anthropomorphic fruit characters with human bodies and fruit heads, vertical 9:16"
 C={
-"COCO":"A round anthropomorphic coconut character with arms and legs, rough brown hairy shell with wild messy coconut fibers forming shaggy hair and a tangled beard full of crumbs, kind tired blue eyes, slightly chubby, shirtless with sauce stains on the shell, torn grey sweat shorts with paint and food stains, barefoot, a small faded golden drop-shaped mark on his shoulder",
-"COCO_APRES":"The same round coconut character transformed: coconut fibers trimmed into a short neat beard and slicked-back hair, confident calm blue eyes, sharp tailored black suit, black shirt, black tie, a small gold drop-shaped pin on the lapel, upright posture, polished plain black shoes with no logo",
-"FRAISIA":"A glossy bright red strawberry woman character with arms and legs, tiny golden seeds on her skin, big blue eyes with long lashes, red lipstick, green strawberry leaves styled into an elegant braided bun, burgundy fitted blazer with matching pencil skirt, white blouse, ruby pendant, gold bracelets, burgundy leather handbag, plain red high heels",
-"PINO":"A shiny golden pineapple man character with arms and legs, diamond-pattern textured skin, spiky green leaf crown gelled straight up, smug half-closed brown eyes, thin goatee, black satin shirt open at the collar, thick gold chain, black blazer, gold watch, sunglasses pushed on top of his leaves, plain black loafers",
-"PRUNEAU":"An old wrinkled dark purple prune man character with arms and legs, deep wrinkles, round gold-rimmed glasses, big white moustache, kind wise eyes, grey pinstripe three-piece suit, burgundy tie, white pocket square, slightly hunched",
+"COCO":"A big chubby coconut man with a round hairy brown coconut head covered in wild messy coconut fibers, a shaggy fiber beard, kind tired blue eyes, hairy brown fiber-covered arms and feet, a dirty stained white tank top, baggy grey sweatpants, barefoot",
+"COCO_APRES":"The same coconut man transformed: same face and blue eyes, fibers groomed into a neat short beard and a slick brushed-back quiff, confident look, muscular, a tailored cream-white suit with an open white shirt, a thin gold chain, a gold watch, tattoos on his forearm, plain white shoes",
+"FRAISIA":"A glamorous strawberry woman with a glossy red strawberry head with tiny golden seeds, green leaves on top and a long green high ponytail, big brown eyes with long lashes, red lips, gold hoop earrings, strawberry-red arms, a cropped cream-white blazer over a red satin shirt, high-waisted cream-white wide trousers with a gold belt buckle, a gold bracelet, red high heels",
+"PINO":"A pineapple man with a golden pineapple head and a tall spiky green leaf crown, smug half-closed eyes, a thin curled moustache, a royal blue suit over a black shirt, a thin silver chain, sunglasses hooked on his shirt, plain white sneakers",
+"PRUNEAU":"An old prune man with a wrinkled dark purple prune head, round gold-rimmed glasses, white eyebrows and a short white beard, kind wise smile, a navy double-breasted suit with gold buttons, a burgundy bow tie, a white pocket square, a wooden cane with a silver handle, polished black shoes",
 }
 V={"COCO":"man in his mid-thirties, deep calm soft voice, slow, a little tired, gentle",
 "FRAISIA":"woman around thirty, high quick sharp voice, sarcastic, a little mocking laugh",
@@ -24,13 +24,13 @@ out=[]
 w=out.append
 w("# LE MARI CACHÉ — Partie 1 — prompts Grok (méthode V3)\n")
 w("**Ordre :** 1) la planche casting (une seule image, une fois pour toute la série). 2) Pour chaque clip : IMAGE de départ (Grok Image, références jointes **dans l'ordre**) → tu me l'envoies, je valide → VIDÉO (Grok Imagine, **6 s**, l'image validée en image de départ). Fichiers : `C01.mp4`, `C01b.mp4` (variante)…\n")
-w("## A. Planche casting unique (Grok Image, format 16:9 horizontal : 5 persos plus grands et plus nets) — UNE seule image pour toute la série\n")
+w("## A. Planche casting (✅ VALIDÉE le 2026-12-11 → references/planche_casting.png ; les descriptions ci-dessous suivent la planche) unique (Grok Image, format 16:9 horizontal : 5 persos plus grands et plus nets) — UNE seule image pour toute la série\n")
 w("Génère 2-4 essais, garde celle où les 5 sont nets, séparés, sans texte. C'est la **seule** référence à joindre ensuite (image1) ; chaque prompt dit quel personnage prendre par sa **place dans la rangée**.\n")
 w(f"```\nCreate one single horizontal 16:9 image, no comment. A character lineup sheet: five different characters standing side by side in one straight row, full body from head to feet, all facing three-quarter toward the viewer, same scale, clearly separated with space between them, nobody overlapping, plain light grey studio background, even soft lighting. {STYLE.replace(', vertical 9:16','')}. From left to right: 1) COCO BEFORE: {C['COCO']}, shy kind smile. 2) COCO AFTER (the same coconut, same face, same shell color): {C['COCO_APRES'].replace('The same round coconut character transformed: ','')}, calm confident half-smile. 3) FRAISIA: {C['FRAISIA']}, arms crossed, smug smile. 4) PINO: {C['PINO']}, smug grin. 5) MR PRUNEAU: {C['PRUNEAU']}, kind wise smile. Each character appears only once. No text, no names, no labels, no numbers, no letters, no logos, no watermark anywhere.\n```\n")
 clips=[
 # id, refs, shot/composition, setting, camera, action, dialogue list[(char,position desc,line,delivery)], sound, note
 ("C01","Plans 1-2 · hook",["FRAISIA","COCO"],
- "medium two-shot at eye level, framed from the waist up. On the left, Fraisia in three-quarter view, chin up, holding a small perfume bottle with no label pointed at Coco, disgusted face. On the right, Coco at the sink, soap foam on his shell, holding a yellow-green sponge, surprised shy smile.","cuisine",
+ "medium two-shot at eye level, framed from the waist up. On the left, Fraisia in three-quarter view, chin up, holding a small perfume bottle with no label pointed at Coco, disgusted face. On the right, Coco at the sink, soap foam on his hairy arms, holding a yellow-green sponge, surprised shy smile.","cuisine",
  "a slow push-in toward the two characters",
  "Fraisia sprays perfume on Coco twice, a small mist cloud; Coco blinks and smiles awkwardly.",
  [("FRAISIA","on the left, the strawberry woman","Bouge pas. Tu sens le frigo.","disgusted, sarcastic"),("COCO","on the right, the hairy coconut","Pas grave. Bonsoir quand même.","softly, a shy smile")],
@@ -80,7 +80,7 @@ clips=[
 ("C09","Plans 16-17 · relance (2 variantes)",["COCO"],
  "medium close-up of Coco standing behind the half-open kitchen door in the shadow, holding a white plate, eyes wide, frozen, listening; warm light from the living room on his face.","cuisine",
  "a slow push-in to a close-up of his face",
- "the plate slips from his hands and shatters on the floor; a single tear rolls down his shell.",
+ "the plate slips from his hands and shatters on the floor; a single tear rolls down his hairy cheek.",
  [("COCO","the hairy coconut","Dix ans que je me cache... pour elle.","whispering, heartbroken, after the plate breaks")],
  "a plate shattering, then silence and a sad low note"),
 ("C10","Plans 18-19",["COCO"],
@@ -96,7 +96,7 @@ clips=[
  [("COCO","the hairy coconut","Mamie... t'avais raison. Elle veut le fondateur ?","emotional, then cold and determined")],
  "a creaking trunk lid, a slow rising beat"),
 ("C12","Plan 22",["COCO"],
- "medium close-up: Coco standing, holding up a black garment bag already half unzipped, showing a sharp black suit with a small gold drop-shaped pin on the lapel.","garage",
+ "medium close-up: Coco standing, holding up a black garment bag already half unzipped, showing a sharp cream-white suit with a small gold drop-shaped pin on the lapel.","garage",
  "a slow push-in toward the gold pin",
  "Coco pulls the zipper down a little more and a confident half-smile appears.",
  [("COCO","the hairy coconut","Elle va l'avoir.","calm, confident")],
@@ -125,7 +125,7 @@ for cid,label,refs_,comp,dec,cam,action,dia,sound in clips:
     refline="image1 = the CASTING SHEET (five characters in a row). Use only: "+", ".join(f"{NAMES[k]}{' after transformation' if k=='COCO_APRES' else (' before transformation' if k=='COCO' else '')} (the {POS[k]} on the sheet)" for k in refs_)+". Do not show the other characters of the sheet"
     chars=" ".join(f"{NAMES[k]}: {C[k]}." for k in refs_)
     objs=""
-    w(f"## {cid} — {label}\n**Joins :** la planche casting (image1)\n\n**IMAGE (Grok Image) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference images: {refline}. Keep every character exactly as on the sheet: same face, same fruit body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. Characters: {chars} SHOT: {comp} Setting: {D[dec]}. Nobody looks at the camera. No text, no letters, no logos, no watermark anywhere in the image.\n```\n")
+    w(f"## {cid} — {label}\n**Joins :** la planche casting (image1)\n\n**IMAGE (Grok Image) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference images: {refline}. Keep every character exactly as on the sheet: same face, same fruit head, same body, same colors, same outfit. This scene belongs to the same story as the previous scenes. {STYLE}. Characters: {chars} SHOT: {comp} Setting: {D[dec]}. Nobody looks at the camera. No text, no letters, no logos, no watermark anywhere in the image.\n```\n")
     lines=" Then ".join(f"{NAMES[k]} ({pos}), {V[k]}, {dl}: \"{l}\"" for k,pos,l,dl in dia)
-    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, nobody leaves the shot, nobody changes places, they keep their fruit bodies, no morphing. Nobody looks at the camera.\nACTION: {action}\nDIALOGUE, the talking starts at the very first frame, no silence before: {lines} All in French, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic. Only these lines, no other words.\nSOUND: {sound}. Voices stay clear. No subtitles, no music, no readable text anywhere.\n```\n")
+    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\n{STYLE}.\nThe first frame is exactly the start image: same framing, same characters, same places, same lighting.\nCAMERA: {cam}. Only this one camera movement, no cuts.\nThe same characters the whole time, exactly as in the image, nobody leaves the shot, nobody changes places, they keep their fruit heads, no morphing. Nobody looks at the camera.\nACTION: {action}\nDIALOGUE, the talking starts at the very first frame, no silence before: {lines} All in French, real human voice acting like a French-dubbed animated movie, natural breathing, real emotion, never robotic. Only these lines, no other words.\nSOUND: {sound}. Voices stay clear. No subtitles, no music, no readable text anywhere.\n```\n")
 open("/home/user/Fruit/fruit-drama/series/le-mari-cache/episodes/S01E01/prompts/LISTE_PLANS.md","w").write("\n".join(out))

@@ -11,7 +11,7 @@
 | Relance entre 25 et 35 s | ✅ | plan 09 à 29.37 s |
 | Plan moyen ≤ 3 s | ❌ | 4.43 s sur 17 plans |
 | Aucun plan > 4 s | ❌ | max 6.00 s |
-| Ouverture en mouvement (0-1 s) | ✅ | diff. moyenne 4.13 (seuil 1,5) |
+| Ouverture en mouvement (0-1 s) | ✅ | diff. moyenne 4.47 (seuil 1,5) |
 | 2 dernières s ni noires ni grises | ✅ | luma min 99, saturation min 19 |
 | Pas de silence > 1 s | ✅ | aucun |
 | Pas de saturation | ✅ | crête -1.2 dB, moyenne -19.6 dB |
@@ -40,7 +40,3 @@ Durées : 1.5, 1.6, 3.6, 5.0, 4.5, 3.9, 4.5, 4.8, 5.3, 5.7, 5.0, 1.7, 6.0, 5.6, 
 - [ ] L'épisode se comprend sans les précédents
 - [ ] Aucun texte « abonne-toi / like » qui prend l'écran à la fin
 - [ ] Le cliffhanger donne vraiment envie de voir la suite
-
-## Écarts acceptés (décision série)
-- « Plan moyen ≤ 3 s » et « Aucun plan > 4 s » : KO assumés. Règle de la série validée par l'utilisateur : une réplique complète de 12-15 mots par clip de 6 s (sinon « on va s'endormir »). Chaque plan long porte une réplique du début à la fin, sans temps mort (contrôle temps morts : OK).
-- Planches regardées : notification Pino lisible au-dessus du téléphone (45,4-47,1 s), carte « M. PRUNEAU » sur la caisse floutée, paquet de chips C02 flouté, « PARTIE 2 ? » sur le dernier plan.

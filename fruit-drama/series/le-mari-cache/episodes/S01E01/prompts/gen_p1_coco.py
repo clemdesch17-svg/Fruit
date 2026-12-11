@@ -36,7 +36,7 @@ clips=[
  [("COCO","the big hairy coconut","Ah ouais ? Le boss ? Et tu crois qu'il est comment, ce boss-là ?","calm, intrigued")],
  "a crunch, then silence",["COCO_BEFORE"]),
 ("C03","Coco demande",["COCO_BEFORE","FRAISIA"],SALON,
- "medium two-shot from the waist up. On the left, Coco standing up from the sofa, hopeful, hands together, facing Fraisia. On the right, Fraisia in three-quarter view, arms crossed, one eyebrow raised.",
+ "medium two-shot from the waist up, both characters fully inside the frame with space around them, both in three-quarter view. On the left, Coco standing next to the sofa, hopeful, hands together, facing Fraisia. On the right, Fraisia, arms crossed, one eyebrow raised, disgusted.",
  "a slow sideways tracking shot","Coco steps toward her hopefully; Fraisia looks him up and down, mouth closed, disgusted.",
  [("COCO","on the left, the big hairy coconut","Je peux venir avec toi ce soir ? Je mets ma belle chemise, promis.","hopeful, shy")],
  "quiet room",["COCO_BEFORE","FRAISIA"]),

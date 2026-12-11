@@ -180,7 +180,7 @@ Start exactly on the start image. Camera: a slow push-in toward the phone on the
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia points at him, turns and walks out the door; the door slams; the phone on the table vibrates and glows softly.
 Only FRAISIA speaks (the strawberry woman at the door). Coco keeps his mouth closed.
-FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, cold, contemptuous order.
+FRAISIA's voice: high-pitched, nasal, mean, clear diction, normal speed, cold, contemptuous order, pronounces every word distinctly, the sentence lasts about 5 seconds.
 At the very first frame, FRAISIA says once, in French: "Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.

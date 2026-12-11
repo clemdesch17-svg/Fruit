@@ -62,7 +62,7 @@ clips=[
 ("C05","Fraisia part",["FRAISIA","COCO_BEFORE"],SALON+", the front door half open",
  "wide shot from behind the sofa: in the background, Fraisia at the front door with her handbag, pointing back at Coco; in the foreground, her phone lying flat on the coffee table, screen down; the back of Coco's hairy head on the right.",
  "a slow push-in toward the phone on the table","Fraisia points at him, turns and walks out the door; the door slams; the phone on the table vibrates and glows softly.",
- [("FRAISIA","the strawberry woman at the door","Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !","cold, contemptuous order")],
+ [("FRAISIA","the strawberry woman at the door","Toi, tu bouges pas d'ici. Et ramasse tes poils avant que je rentre, crado !","cold, contemptuous order, pronounces every word distinctly, the sentence lasts about 5 seconds")],
  "high heels, a door slamming, a phone vibrating",["FRAISIA"]),
 ("C06","la notification",["COCO_BEFORE"],SALON,
  "close-up of Coco on the sofa holding Fraisia's phone, the screen facing him and away from the camera, its glow lighting his face, his smile dying.",

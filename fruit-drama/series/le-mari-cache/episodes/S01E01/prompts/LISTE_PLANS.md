@@ -273,9 +273,9 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a slow push-in toward the mirror. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: the trimmer buzzes, tufts of coconut fibers fall into the sink; his silhouette in the foggy mirror becomes sharper.
+Action: he runs the electric trimmer over his head, tufts of coconut fibers fall into the sink; his blurred reflection in the foggy mirror speaks, his face stays hidden in the fog, only a dark silhouette.
 Only COCO speaks (the coconut). 
-COCO's voice: deep, warm, clear, well articulated, low, cold, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. His lips move clearly through his beard.
+COCO's voice: deep, warm, clear, well articulated, low, cold, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds.
 At the very first frame, COCO says once, in French: "Elle voulait un coco propre ? Très bien. Ce soir... elle va être servie."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.

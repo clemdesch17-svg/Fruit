@@ -86,7 +86,7 @@ clips=[
  "a rising beat",["COCO_DECIDE"]),
 ("C10","CLIFFHANGER (variante x2)",["COCO_BEFORE"],SDB,
  "medium shot from behind: Coco in front of the foggy mirror holding an electric trimmer, only his dark silhouette visible in the foggy mirror, warm backlight, fibers falling into the sink.",
- "a slow push-in toward the mirror","the trimmer buzzes, tufts of coconut fibers fall into the sink; his silhouette in the foggy mirror becomes sharper.",
+ "a slow push-in toward the mirror","he runs the electric trimmer over his head, tufts of coconut fibers fall into the sink; his blurred reflection in the foggy mirror speaks, his face stays hidden in the fog, only a dark silhouette.",
  [("COCO","the coconut","Elle voulait un coco propre ? Très bien. Ce soir... elle va être servie.","low, cold, a small smile in the voice")],
  "an electric trimmer buzzing, then a deep boom",["COCO_DECIDE"]),
 ]
@@ -108,7 +108,7 @@ for cid,label,refs,dec,shot,cam,action,dia,sound,acts in clips:
         dl=dl.split(';')[0]
         others=[r for r in refs if not r.startswith(k)]
         shut=" ".join(f"{PR[r][0]} keeps {PR[r][1]} mouth closed." for r in others)
-        mouth=" His lips move clearly through his beard." if k=="COCO" else ""
+        mouth=" His lips move clearly through his beard." if k=="COCO" and cid!="C10" else ""
         dial=(f"Only {k} speaks ({pos}). {shut}\n"
               f"{k}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\n"
               f"At the very first frame, {k} says once, in French: \"{l}\"\n"

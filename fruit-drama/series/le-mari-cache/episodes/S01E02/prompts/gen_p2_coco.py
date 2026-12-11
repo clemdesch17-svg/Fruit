@@ -49,7 +49,7 @@ clips=[
 ("C06","Coco : « Bonsoir, chou »",["COCO_AFTER"],GALA,
  "medium close-up: Coco standing by a gala table, looking down at someone sitting just out of frame below, calm and confident, subtle half-smile, his face and mouth clearly visible.",
  "a very slow push-in on his face","Coco looks down at Fraisia, calm, a subtle half-smile, adjusts his cuff.",
- ("COCO","the coconut man in the cream-white suit","Bonsoir, chou. Désolé pour le retard... j'avais des poils à ramasser.","calm, confident, a small smile in the voice")),
+ ("COCO","the coconut man in the cream-white suit","Bonsoir, chou. Tu m'attendais pas, hein ? J'avais des poils à ramasser.","calm, confident, a small smile in the voice")),
 ("C07","Fraisia comprend",["FRAISIA_GALA"],GALA,
  "close-up of Fraisia frozen in shock, eyes wide open, mouth open, her glass of orange juice slipping from her fingers.",
  "a fast push-in on her face","Fraisia freezes, eyes wide; her glass slips from her hand and falls out of frame.",

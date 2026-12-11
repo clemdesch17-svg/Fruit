@@ -15,3 +15,7 @@
 - [x] P3 (S01E03) monté : 52,3 s, 27 plans, QA PASSE, planches regardées, logos/néons sortis par zoom (2026-12-06)
 - [ ] P4 (S01E04) « ∞ » : script + LISTE_PLANS écrits (12 clips) → tournage clip par clip, puis montage/QA/publish
 - [x] Méthode V3 (image dédiée par clip) dans fd-shots, durée 60-90 s dans edit.py/qa.py/skills ; P4 P07-P12 réécrits + nouveau plan P10b
+
+## [2026-12-11] LE PRESSOIR — EN PAUSE (décision de l'utilisateur : on change de série)
+- P1, P2, P3 publiés/livrés. P4 arrêté : rushes P01-P06 gardés dans episodes/S01E04/rushes (non monté), prompts P07-P12 dans prompts/LISTE_PLANS.md.
+- Prochaine étape : nouvelle série (mode de départ à choisir : 10 pitchs / une idée / format viral).

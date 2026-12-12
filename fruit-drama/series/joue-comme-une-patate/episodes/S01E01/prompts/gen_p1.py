@@ -22,7 +22,7 @@ NOTXT="No text, no letters, no numbers, no logos, no signs, no banners, no water
 # (id, titre, persos à l'image, décor, cadrage image, caméra, action, (qui parle, réplique, jeu) ou None = plan muet)
 clips=[
 ("C01","HOOK — Golden se moque",["GOLDEN","PATO_BEFORE"],TERRAIN,
- "medium shot: Golden standing with one foot on the ball, laughing at Pato who lies face down in the mud behind him, Golden's lips slightly parted, Pato's face in the mud.",
+ "medium shot: Golden standing with one foot on the ball, laughing at Pato who lies in the mud behind him, Golden's lips slightly parted; Pato looks sad and humiliated, eyes full of tears, eyebrows raised in pain, never smiling, mouth closed.",
  "a quick push-in on Golden","Golden laughs and points down at Pato with one hand at chest height; Pato stays in the mud.",
  ("GOLDEN","Regardez-moi ce bouffon par terre. T'es vraiment le joueur le plus nul du terrain.","mocking, laughing, loud and clear")),
 ("C02","Golden : t'es fait pour la boue",["GOLDEN","PATO_BEFORE"],TERRAIN,

@@ -16,7 +16,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Golden laughs and points down at Pato with one hand at chest height; Pato stays in the mud.
 Only GOLDEN speaks (the golden apple boy in the white and gold kit). Pato keeps his mouth closed.
 GOLDEN's voice: young 17-year-old boy, bright, clear, mocking, mocking, laughing, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, GOLDEN says once, in French: "T'as vu ça ? Il tombe tout seul. Il joue vraiment comme une patate."
+At the very first frame, GOLDEN says once, in French: "Regardez-moi ce bouffon par terre. T'es vraiment le joueur le plus nul du terrain."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -35,7 +35,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Golden looks down at Pato with contempt, his foot on the ball; Pato keeps his mouth closed.
 Only GOLDEN speaks (the golden apple boy in the white and gold kit). Pato keeps his mouth closed.
 GOLDEN's voice: young 17-year-old boy, bright, clear, mocking, contemptuous, cold, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, GOLDEN says once, in French: "Le ballon, c'est pas pour toi, la patate. Toi, t'es fait pour la boue."
+At the very first frame, GOLDEN says once, in French: "Relève-toi, minable. Ici, c'est du foot, pas un club pour les ratés comme toi."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -54,7 +54,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Golden turns to her with a smug smile; Maman Patate keeps her mouth closed.
 Only MR_GOLDEN speaks (the big red apple man in the cream-white suit). Maman Patate keeps her mouth closed.
 MR_GOLDEN's voice: deep, rich, contemptuous man of 55, disdainful, slow, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MR_GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, MR_GOLDEN says once, in French: "C'est votre fils, la chose qui tombe dans la boue depuis le début du match ?"
+At the very first frame, MR_GOLDEN says once, in French: "C'est votre fils, ce truc qui se roule dans la boue ? Quelle honte, franchement."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -73,7 +73,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Maman Patate looks at him, hurt but proud, hands on her scarf at chest level; Mr Golden keeps his mouth closed.
 Only MAMAN speaks (the potato woman in the grey cleaning uniform). Mr Golden keeps his mouth closed.
 MAMAN's voice: soft, warm, tired woman of 45, hurt, proud, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MAMAN speaks out loud on screen (not a voice-over, not a thought): her mouth opens wide and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time, nothing in front of her mouth.
-At the very first frame, MAMAN says once, in French: "Il s'appelle Pato, monsieur. Et lui, il se relève toujours."
+At the very first frame, MAMAN says once, in French: "Il s'appelle Pato. Et lui, il a pas besoin de son papa pour jouer."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -92,7 +92,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Golden speaks to the whole stand, one open hand towards the pitch; Maman Patate keeps her mouth closed.
 Only MR_GOLDEN speaks (the big red apple man in the cream-white suit). Maman Patate keeps her mouth closed.
 MR_GOLDEN's voice: deep, rich, contemptuous man of 55, loud, cruel, slow, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MR_GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, MR_GOLDEN says once, in French: "Écoutez bien, tout le monde : votre fils ne réussira jamais dans le football. Jamais."
+At the very first frame, MR_GOLDEN says once, in French: "Votre fils est une merde, madame. Il réussira jamais dans le foot. Jamais."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -111,7 +111,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Maman Patate stands firm, scarf pressed to her chest; Mr Golden keeps his mouth closed.
 Only MAMAN speaks (the potato woman in the grey cleaning uniform). Mr Golden keeps his mouth closed.
 MAMAN's voice: soft, warm, tired woman of 45, trembling, firm, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MAMAN speaks out loud on screen (not a voice-over, not a thought): her mouth opens wide and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time, nothing in front of her mouth.
-At the very first frame, MAMAN says once, in French: "Mon fils a plus de cœur que vous n'en aurez de toute votre vie."
+At the very first frame, MAMAN says once, in French: "Vous êtes un homme méchant et tout petit. Mon fils a plus de cœur que vous."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -130,7 +130,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Golden looks away from her, bored and cold; Maman Patate keeps her mouth closed.
 Only MR_GOLDEN speaks (the big red apple man in the cream-white suit). Maman Patate keeps her mouth closed.
 MR_GOLDEN's voice: deep, rich, contemptuous man of 55, bored, cold, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MR_GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, MR_GOLDEN says once, in French: "Et vous, demain matin, sept heures, chez moi. Mes sols vont pas se laver seuls."
+At the very first frame, MR_GOLDEN says once, in French: "Ferme-la, la bonniche. Demain, sept heures, chez moi. Et tu nettoies mes chiottes."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -149,7 +149,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pato sits still, the ball on his knees, eyes full of tears.
 Only PATO speaks (the skinny potato boy). 
 PATO's voice: young 17-year-old boy, clear, determined, broken, sad, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. PATO speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, PATO says once, in French: "Non retenu... Six ans que je m'entraîne, et ils m'ont même pas regardé."
+At the very first frame, PATO says once, in French: "Non retenu... Six ans à me tuer à l'entraînement, et ils m'ont jeté comme une merde."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -168,7 +168,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Golden smirks down at Pato, hands on his hips; Pato keeps his mouth closed.
 Only GOLDEN speaks (the golden apple boy in the white and gold kit). Pato keeps his mouth closed.
 GOLDEN's voice: young 17-year-old boy, bright, clear, mocking, mocking, cruel, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, GOLDEN says once, in French: "Même ton propre club veut plus de toi. Rentre chez toi, la patate."
+At the very first frame, GOLDEN says once, in French: "Même ton club veut plus de toi, sale raté. Dégage de mon vestiaire."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -187,7 +187,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Golden leans down near Pato's head, cruel smile, his hands behind his back; Pato keeps his mouth closed.
 Only GOLDEN speaks (the golden apple boy in the white and gold kit). Pato keeps his mouth closed.
 GOLDEN's voice: young 17-year-old boy, bright, clear, mocking, cruel, mocking, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, GOLDEN says once, in French: "Ta mère a tous mes sols à laver demain matin. Elle va être fatiguée, la pauvre."
+At the very first frame, GOLDEN says once, in French: "Et dis à ta mère de bien frotter mes chiottes demain. C'est son métier, non ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -221,7 +221,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pato stands still in the rain, out of breath, the ball at his feet.
 Only PATO speaks (the skinny potato boy). 
 PATO's voice: young 17-year-old boy, clear, determined, angry, out of breath, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. PATO speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, PATO says once, in French: "Jamais ? Ils ont dit jamais ? On va voir qui va rigoler à la fin."
+At the very first frame, PATO says once, in French: "Jamais ? Ils ont dit jamais ? Je vais tous leur faire fermer leur gueule."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -240,7 +240,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coach Celeri stands still, arms crossed, in the rain; Pato keeps his mouth closed.
 Only CELERI speaks (the old celery man in the navy tracksuit). Pato keeps his mouth closed.
 CELERI's voice: raspy, slow, old man of 65, dry, raspy, slow, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. CELERI speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, CELERI says once, in French: "T'as aucun talent, petit. Je te regarde depuis une heure. Aucun."
+At the very first frame, CELERI says once, in French: "T'as aucun talent, gamin. Je te regarde depuis une heure. T'es nul à chier."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -259,7 +259,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pato stands straight in the rain, determined; Coach Celeri keeps his mouth closed.
 Only PATO speaks (the skinny potato boy). Coach Celeri keeps his mouth closed.
 PATO's voice: young 17-year-old boy, clear, determined, determined, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. PATO speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, PATO says once, in French: "Je sais. Mais je m'arrêterai jamais. Même si je dois tomber mille fois."
+At the very first frame, PATO says once, in French: "Je sais que je suis nul. Mais je lâcherai jamais. Même si je crève sur ce parking."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -278,7 +278,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coach Celeri looks at Pato, a tiny hint of respect; Pato keeps his mouth closed.
 Only CELERI speaks (the old celery man in the navy tracksuit). Pato keeps his mouth closed.
 CELERI's voice: raspy, slow, old man of 65, intense, slow, raspy, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. CELERI speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, CELERI says once, in French: "Pas de talent... mais de la rage. Et la rage, ça s'entraîne, petit."
+At the very first frame, CELERI says once, in French: "Nul à chier... mais t'as la rage. Et la rage, ça se travaille, gamin."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -297,7 +297,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coach Celeri holds out the stopwatch at chest height, far from his mouth; Pato keeps his mouth closed.
 Only CELERI speaks (the old celery man in the navy tracksuit). Pato keeps his mouth closed.
 CELERI's voice: raspy, slow, old man of 65, dry, firm, raspy, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. CELERI speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, CELERI says once, in French: "Demain, cinq heures du matin, au vieux stade. En retard, tu me revois plus."
+At the very first frame, CELERI says once, in French: "Demain, cinq heures du matin, au vieux stade. Une minute de retard, et tu dégages."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

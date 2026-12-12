@@ -17,3 +17,4 @@
 - C09 : OK. Texte complet et juste (« signature » net), bouche de Pruneau visible, téléphone loin du visage. Coco a la veste sans manches (accepté, il est flou derrière). Fond -38 dB. Garder 0-5.5.
 - C10 : OK. Texte juste (un petit « Mais » à peine audible au début → partir à 0.2). Zoom rapide sur Pino, bouche bien animée. Fond -45.8 dB. Garder 0.2-5.8.
 - C10b : OK. Texte complet et juste, Fraisia furieuse, bouche bien animée, doigt loin de la bouche. Fond -48 dB. Parole dès 0.86 → garder 0.55-5.7.
+- C11 : bouche/visage OK, mais « quand même » est sorti « quand t'aimes » → couper après « comme ça » : garder 0-4.6. Sous-titre : « Mon amour... c'est moi, ta femme ! Tu vas pas me laisser comme ça ? ». Fond -35.7 dB → débruiteur.

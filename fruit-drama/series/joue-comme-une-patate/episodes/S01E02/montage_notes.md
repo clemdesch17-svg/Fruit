@@ -6,3 +6,4 @@
 | C03 | 0-6.1 | OK, texte exact (re-vérifié avec prompt). Céleri plus triste/las que dur, Pato effondré (on dirait qu'il dort). Acceptable. |
 | C04 | 0.5-5.55 | Texte OK sauf « clown » → « clou » (sous-titre CLOWN). Rires des coéquipiers partout (-15 dB) : COUPER les rires (demande utilisateur) = garder seulement 0.5-5.55 ; rires sous la voix impossibles à retirer. Virgule Nike sur crampons dorés (1re seconde, bas du cadre) → recadrage/punch si visible. |
 | C05 | 0-5.6 | OK, texte exact, colère nette, pose le téléphone face cachée. Fond -35 dB. |
+| C06 | 0-6.0 | OK (« en a mis » un peu mâché, lisible avec sous-titre). Golden déçu derrière, très bon. Trophée en forme de Coupe du monde (accepté). Fond -24.9 dB → débruiteur. |

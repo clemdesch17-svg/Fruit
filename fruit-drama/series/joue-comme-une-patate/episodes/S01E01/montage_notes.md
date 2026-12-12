@@ -12,3 +12,4 @@
 - C08 : ⚠ petite virgule sur le crampon droit de Pato (1re seconde, plan large) → punch/zoom au montage si visible.
   → Garder 0-5.5.
 - C10 : OK. « Et dis à ta mère de bien frotter mes chiottes demain. C'est son métier, non ? » (« frotter » un peu « frouter », OK). Golden cruel penché sur Pato. Lancé du plan large du C09. Fond -34.8 dB. Garder 0-6.0.
+| C11 | 4.5-7.5 | muet OK : larmes → rage, push-in sur le visage (fin = meilleur moment). Golden plutôt « inquiet » que moqueur, peu visible à la fin. Écussons Barça au fond (accepté). Pas de voix (whisper : rien). |

@@ -3,7 +3,7 @@
 # Règles : 1 seul perso parle par clip, réplique de 10-15 mots, voix Grok seule (pas de bruitages/musique), aucun logo, aucun texte lisible.
 STYLE="modern Pixar 3D movie look, ultra detailed, warm golden-hour sunlight with glowing rim light, rich saturated warm colors, deep shadows and depth, detailed lived-in background, glossy realistic skin textures, big expressive eyes, crisp sharp focus, high resolution, not anime, not flat, not washed-out, vertical 9:16"
 PERSO="premium stylized 3D animated movie character, Pixar / DreamWorks quality, the same face, hair, skin and outfit as on the sheet"
-NOLOGO="All clothes and shoes are plain: no logos, no brand marks, no swoosh, no crests, no badges, no numbers, no letters."
+NOLOGO="This is a fictional club: all clothes, boots and walls are plain, with no real club crest, no emblem, no badge, no logos, no brand marks, no swoosh, no numbers, no letters anywhere."
 C={"PATO_BEFORE":"skinny 17-year-old potato boy with golden-brown potato skin and freckles, messy dark brown hair, a small green sprout on top of his head, big brown eyes, faded red and blue striped football jersey, black shorts, mismatched red and blue socks, worn muddy football boots",
 "PATO_AFTER":"athletic 17-year-old potato boy with golden-brown potato skin and freckles, short brown undercut hair, a small green sprout on top of his head, confident eyes, red and blue striped football kit, white wristband, navy socks with red bands, black football boots",
 "GOLDEN":"17-year-old golden apple boy with smooth golden-yellow apple skin, swept blond hair, a small green leaf on top of his head, blue eyes, cocky smile, white and gold football kit, thin gold chain, white socks with gold bands, gold football boots",
@@ -16,7 +16,7 @@ QUI={"PATO":"the skinny potato boy","GOLDEN":"the golden apple boy in the white 
 VS={"PATO":"young 17-year-old boy, clear, determined","GOLDEN":"young 17-year-old boy, bright, clear, mocking","MR_GOLDEN":"deep, rich, contemptuous man of 55","MAMAN":"soft, warm, tired woman of 45","CELERI":"raspy, slow, old man of 65"}
 TERRAIN="a youth football pitch in the city at golden hour, warm low sun and lens flare, bright green grass with muddy patches, a white goal with a plain net, apartment buildings and tall floodlights blurred behind, no advertising boards"
 TRIBUNE="a small stand next to the same city football pitch at golden hour, warm low sun, blurred colorful parents sitting behind, apartment buildings in the background"
-VESTIAIRE="a changing room with warm golden sunlight coming through a high window, wooden benches, red and blue painted walls, colorful plain jerseys on metal hooks, no papers, no posters"
+VESTIAIRE="an old changing room of a fictional neighborhood club, warm golden sunlight coming through a high window, wooden benches, plain red and blue painted walls with nothing on them, empty metal hooks, no jerseys on the walls, no flags, no banners, no frames, no crests, no papers, no posters"
 PARKING="a city parking lot at night in the rain, one warm orange streetlight, glowing wet reflections on the ground, an old concrete wall, apartment windows lit far behind, cinematic contrast"
 NOTXT="No text, no letters, no numbers, no logos, no signs, no banners, no watermark anywhere in the image."
 # (id, titre, persos à l'image, décor, cadrage image, caméra, action, (qui parle, réplique, jeu) ou None = plan muet)
@@ -54,8 +54,8 @@ clips=[
  "a slow push-in on his face","Pato sits still, the ball on his knees, eyes full of tears.",
  ("PATO","Non retenu... Six ans à me tuer à l'entraînement, et ils m'ont jeté comme un déchet.","broken, sad, loud and clear")),
 ("C09","Golden : même ton club",["GOLDEN","PATO_BEFORE"],VESTIAIRE,
- "medium shot: Golden standing behind Pato who sits on the bench, smirking down at him, lips slightly parted; Pato looks at the floor, mouth closed.",
- "a slow push-in on Golden","Golden smirks down at Pato, hands on his hips; Pato keeps his mouth closed.",
+ "medium shot: Golden standing behind Pato who sits on the bench holding his old ball, hands on his hips, cruel nasty sneer, eyebrows lowered, lips slightly parted; Pato looks at the floor, eyes full of tears, mouth closed.",
+ "a slow push-in on Golden","Golden sneers down at Pato with cruel eyes, hands on his hips, never a kind smile; Pato keeps his eyes on the floor, mouth closed.",
  ("GOLDEN","Même ton club veut plus de toi, sale raté. Dégage de mon vestiaire.","mocking, cruel, loud and clear")),
 ("C10","Golden : ta mère a mes sols à laver",["GOLDEN","PATO_BEFORE"],VESTIAIRE,
  "close-up: Golden leaning down next to Pato's head, cruel smile, lips slightly parted; Pato's face frozen, mouth closed.",

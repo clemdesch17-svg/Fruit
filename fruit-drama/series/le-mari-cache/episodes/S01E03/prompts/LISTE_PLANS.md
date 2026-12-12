@@ -262,8 +262,8 @@ Start exactly on the start image. Camera: a slow push-in on her face, her mouth 
 Same characters, no morphing, nobody looks at the camera.
 Action: Fraisia begs, crying, hands joined at her chest.
 Only FRAISIA speaks (the strawberry woman in the ivory blazer). 
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, crying, begging, fake sweet, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
-At the very first frame, FRAISIA says once, in French: "Coco... c'est moi, ta femme ! Tu vas pas me laisser comme ça, quand même ?"
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, crying, begging, fake sweet, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
+At the very first frame, FRAISIA says once, in French: "Mon amour... c'est moi, ta femme ! Tu vas pas me laisser comme ça, quand même ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

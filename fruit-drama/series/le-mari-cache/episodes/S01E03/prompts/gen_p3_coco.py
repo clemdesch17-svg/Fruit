@@ -74,7 +74,7 @@ clips=[
 ("C11","Fraisia supplie",["FRAISIA"],SALON,
  "medium close-up: Fraisia on her knees by the sofa, mascara running, hands joined at chest level (never near her mouth), looking up, lips parted.",
  "a slow push-in on her face, her mouth always in frame","Fraisia begs, crying, hands joined at her chest.",
- ("FRAISIA","the strawberry woman in the ivory blazer","Coco... c'est moi, ta femme ! Tu vas pas me laisser comme ça, quand même ?","crying, begging, fake sweet")),
+ ("FRAISIA","the strawberry woman in the ivory blazer","Mon amour... c'est moi, ta femme ! Tu vas pas me laisser comme ça, quand même ?","crying, begging, fake sweet, loud and clear")),
 ("C12","Coco ramasse ses affaires",["COCO_AFTER"],SALON,
  "medium close-up: Coco standing by the sofa, holding a small brown leather bag, looking down at her, calm, never smiles, lips slightly parted.",
  "a very slow push-in on his face, his mouth always in frame","Coco picks up his leather bag and looks down at her, calm, he never smiles.",

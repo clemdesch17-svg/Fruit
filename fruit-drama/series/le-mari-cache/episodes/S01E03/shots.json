@@ -1,0 +1,294 @@
+{
+ "partie": 3,
+ "total": 3,
+ "accroche": null,
+ "accroche_duree": 2.8,
+ "debruiter": true,
+ "fin_texte": "FIN",
+ "justification_duree": "finale fusionnant P3+P4 : répliques complètes de 12-15 mots (règle série)",
+ "plans": [
+  {
+   "id": "01",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Dans deux minutes, ma belle, tout l'argent de ton mari arrive sur mon COMPTE."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.6,
+   "raison": "Pino triomphe dès la 1re seconde"
+  },
+  {
+   "id": "02",
+   "role": "hook",
+   "clip": "C01b.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Et il a signé sans lire. Une PROCURATION, mon chéri."
+    }
+   ],
+   "debut": 0,
+   "fin": 4.35,
+   "raison": "le piège = enjeu"
+  },
+  {
+   "id": "03",
+   "role": "contexte",
+   "clip": "C02.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Patron, Pino a rendu son téléphone hier soir. Il y a un VOCAL. Écoutez."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "retournement : la preuve"
+  },
+  {
+   "id": "04",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "C'est bon, mon cœur, il a SIGNÉ."
+    }
+   ],
+   "debut": 0,
+   "fin": 2.75,
+   "raison": "le vocal"
+  },
+  {
+   "id": "05",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "On prend tout son ARGENT."
+    }
+   ],
+   "debut": 3.82,
+   "fin": 5.45,
+   "raison": "jump cut (« midi » raté coupé)",
+   "punch": 1.08
+  },
+  {
+   "id": "06",
+   "role": "escalade",
+   "clip": "C04.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Hier soir, ma femme m'a pas pardonné. Elle a fait SEMBLANT... pour me voler."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.2,
+   "raison": "douleur de Coco"
+  },
+  {
+   "id": "07",
+   "role": "escalade",
+   "clip": "C04b.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Il est onze heures cinquante-huit, patron. L'argent part dans deux minutes. On BLOQUE ?"
+    }
+   ],
+   "debut": 0,
+   "fin": 6.0,
+   "raison": "compte à rebours"
+  },
+  {
+   "id": "08",
+   "role": "relance",
+   "clip": "C05.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Non. Laisse partir. Je veux voir leur TÊTE quand ils verront le compte."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.7,
+   "raison": "Coco a un plan"
+  },
+  {
+   "id": "09",
+   "role": "escalade",
+   "clip": "C06.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Ce soir, on dort dans une VILLA avec piscine !"
+    }
+   ],
+   "debut": 2.3,
+   "fin": 5.6,
+   "raison": "elle jubile"
+  },
+  {
+   "id": "10",
+   "role": "climax",
+   "clip": "C07.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Attends... DOUZE EUROS ?! Il y a douze euros sur son compte ! C'est quoi ce délire ?!"
+    }
+   ],
+   "debut": 0.3,
+   "fin": 5.5,
+   "raison": "chute"
+  },
+  {
+   "id": "11",
+   "role": "climax",
+   "clip": "C08.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Rien n'est à mon nom, chou. Ni la boîte, ni la maison. Même pas le CANAPÉ."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.0,
+   "raison": "Coco entre"
+  },
+  {
+   "id": "12",
+   "role": "climax",
+   "clip": "C09.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Tout appartient à la fondation. Et sa signature, c'est la preuve. La POLICE arrive."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "piège refermé"
+  },
+  {
+   "id": "13",
+   "role": "climax",
+   "clip": "C10.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "C'est elle ! C'est son idée à elle ! Moi, j'ai juste CLIQUÉ sur le bouton !"
+    }
+   ],
+   "debut": 0.2,
+   "fin": 5.8,
+   "raison": "Pino balance"
+  },
+  {
+   "id": "14",
+   "role": "climax",
+   "clip": "C10b.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Espèce de LÂCHE ! Tu m'avais promis une villa, et t'as même pas de voiture !"
+    }
+   ],
+   "debut": 0.55,
+   "fin": 5.7,
+   "raison": "ils se déchirent"
+  },
+  {
+   "id": "15",
+   "role": "resolution",
+   "clip": "C11.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Mon amour... c'est moi, ta FEMME ! Tu vas pas me laisser comme ça ?"
+    }
+   ],
+   "debut": 0,
+   "fin": 4.6,
+   "raison": "elle supplie"
+  },
+  {
+   "id": "16",
+   "role": "resolution",
+   "clip": "C12.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Le premier jour, tu m'as dit de ramasser mes POILS. Moi,"
+    }
+   ],
+   "debut": 0,
+   "fin": 3.85,
+   "raison": "réplique culte"
+  },
+  {
+   "id": "17",
+   "role": "resolution",
+   "clip": "C12.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "je ramasse mes AFFAIRES."
+    }
+   ],
+   "debut": 4.3,
+   "fin": 6.2,
+   "raison": "jump cut",
+   "punch": 1.08
+  },
+  {
+   "id": "18",
+   "role": "resolution",
+   "clip": "C13.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Je voulais juste qu'on m'aime pour moi. Pas pour mon ARGENT."
+    }
+   ],
+   "debut": 0,
+   "fin": 4.0,
+   "raison": "vérité"
+  },
+  {
+   "id": "19",
+   "role": "resolution",
+   "clip": "C13.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "ADIEU, chou."
+    }
+   ],
+   "debut": 4.85,
+   "fin": 6.1,
+   "raison": "adieu sec",
+   "punch": 1.08
+  },
+  {
+   "id": "20",
+   "role": "fin",
+   "clip": "C14.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Il est parti... Et il m'a laissé quoi ? Ses poils... et DOUZE EUROS."
+    }
+   ],
+   "debut": 0,
+   "fin": 7.0,
+   "raison": "chute finale"
+  }
+ ]
+}

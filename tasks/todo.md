@@ -42,4 +42,4 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 - [ ] 2026-12-11 — P2 « Le fondateur » : 17 clips écrits (episodes/S01E02/prompts/LISTE_PLANS.md, générateur gen_p2_coco.py). En cours : C01 → l'utilisateur génère image puis vidéo, je vérifie chaque clip.
 
 - [x] P2 « Le fondateur » montée : final.mp4 99 s, 17 plans, QA = mêmes KO acceptés que P1 + alerte durée (justifiée) ; publish.md prêt
-- [ ] P3 FINALE « Les 12 euros » (fusion P3+P4 du doc, série en 3 parties) : prompts dans S01E03/prompts/LISTE_PLANS.md (17 clips) — tournage en cours ; montage avec fin_texte « FIN » (total 3)
+- [x] P3 FINALE « Les 12 euros » montée (2026-12-12) : final.mp4 91,2 s, 20 plans, débruitage (fond -49 dB), « FIN », -15 LUFS ; QA : durée/format/temps morts/relance/ouverture/fin/saturation OK, KO acceptés = plans longs (règle 12-15 mots) + silence 1 s sous « FIN » ; planches regardées ; publish.md prêt

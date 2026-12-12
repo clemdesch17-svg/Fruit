@@ -81,7 +81,7 @@ clips=[
  ("COCO","the coconut man in the cream-white suit","Le premier jour, tu m'as dit de ramasser mes poils. Moi, je ramasse mes affaires.","calm, cold, every word weighs, loud and clear")),
 ("C13","Adieu",["COCO_AFTER"],PORTE,
  "medium shot: Coco in the open doorway, turning back one last time, his leather bag in hand, sad but free, soft smile, his face and mouth well lit by the warm light of the room, lips slightly parted.",
- "a slow push-in on his face, his mouth always in frame","Coco turns back one last time, sad but at peace, soft smile.",
+ "a slow push-in on his face, his mouth always in frame","Coco stands still in the doorway, looking back at her one last time, sad but at peace, soft smile.",
  ("COCO","the coconut man in the cream-white suit","Je voulais juste qu'on m'aime pour moi. Pas pour mon argent. Adieu, chou.","gentle, sad, at peace, loud and clear")),
 ("C14","FIN — Fraisia seule",["FRAISIA"],SALON,
  "medium shot: Fraisia alone on the worn orange sofa covered in coconut fibers, mascara running, holding a handful of coconut fibers low on her lap, far from her mouth, lips parted, the room empty.",

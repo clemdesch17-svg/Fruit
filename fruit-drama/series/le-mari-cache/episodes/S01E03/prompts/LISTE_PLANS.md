@@ -298,7 +298,7 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a slow push-in on his face, his mouth always in frame. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Coco turns back one last time, sad but at peace, soft smile.
+Action: Coco stands still in the doorway, looking back at her one last time, sad but at peace, soft smile.
 Only COCO speaks (the coconut man in the cream-white suit). 
 COCO's voice: deep, warm, calm and confident, clear, well articulated, gentle, sad, at peace, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Je voulais juste qu'on m'aime pour moi. Pas pour mon argent. Adieu, chou."

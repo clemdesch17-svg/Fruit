@@ -11,3 +11,4 @@
 - C09 : GARDÉ (décision utilisateur : logo Barça accepté). Texte juste, mais écussons FC Barcelone sur les maillots accrochés + bannière au mur, virgule Nike sur le crampon de Golden ; Golden sourit gentiment au lieu d'être cruel. À refaire (décor sans maillots ni bannière).
 - C08 : ⚠ petite virgule sur le crampon droit de Pato (1re seconde, plan large) → punch/zoom au montage si visible.
   → Garder 0-5.5.
+- C10 : OK. « Et dis à ta mère de bien frotter mes chiottes demain. C'est son métier, non ? » (« frotter » un peu « frouter », OK). Golden cruel penché sur Pato. Lancé du plan large du C09. Fond -34.8 dB. Garder 0-6.0.

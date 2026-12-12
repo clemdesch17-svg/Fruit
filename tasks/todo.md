@@ -48,5 +48,5 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties). Choix utilisateur : planche gardée mais SANS logos (v2 à régénérer), voix Grok seule (pas d'ElevenLabs, pas de bruitages/musique), 1 perso parle par clip.
 - [x] Planche casting v2 (swooshes restants acceptés par l'utilisateur)
 - [x] P1 « Tu réussiras jamais » : 16 clips tournés et vérifiés (C16 gardé malgré « retard »→« redire », choix utilisateur)
-- [ ] P1 montage + QA + publish
+- [x] P1 montage + QA + publish (final.mp4 86,9 s, publish.md) — à publier par l'utilisateur
 - [ ] P2, P3, P4 (P3/P4 = scènes de match : 1 action par clip, ralentis, gros plans pied/ballon, clips d'action muets)

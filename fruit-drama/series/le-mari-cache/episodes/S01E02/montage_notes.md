@@ -20,3 +20,4 @@
 | C09b | 0-5,8 s | « Et monsieur Pino, votre promotion est annulée. » net (0-3,4) ; « Rendez votre badge à la sortie » : « sortie » mâché (« foirtie ») — gardé, le sous-titre écrit SORTIE ; bouche OK, mains sur la canne |
 | C10 | 0-6 s | réplique parfaite 0-5,6 ; larmes, bouche qui bouge, mains tendues vers la scène, couettes vertes |
 | C10b | 0-5,7 s | réplique parfaite 0-5,4, bouche qui bouge, micro devant le menton, tête coco OK (même cadre que le C09 : alterner avec le C10 au montage) |
+| C11 | 0-7 s | réplique parfaite 0-5,4 ; Pino parle bouche visible, Fraisia sourire diabolique, yeux qui brillent vers 6,5 s → couper net à 7 s |

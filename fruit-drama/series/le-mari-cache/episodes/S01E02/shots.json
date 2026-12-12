@@ -1,0 +1,217 @@
+{
+ "partie": 2,
+ "total": 4,
+ "accroche": null,
+ "accroche_duree": 2.8,
+ "justification_duree": "17 répliques complètes de 12-15 mots (règle série : une réplique entière par clip de 6 s)",
+ "plans": [
+  {
+   "id": "01",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Ce soir, je deviens DIRECTEUR, ma belle. Et toi, t'es au bras du futur boss."
+    }
+   ],
+   "raison": "Pino arrogant dès la 1re seconde"
+  },
+  {
+   "id": "02",
+   "role": "hook",
+   "clip": "C01b.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Et pendant ce temps, mon gros tas ramasse ses poils en pleurant... Il me fait PITIÉ."
+    }
+   ],
+   "raison": "cruauté = enjeu"
+  },
+  {
+   "id": "03",
+   "role": "contexte",
+   "clip": "C02.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Il y a douze ans, un inconnu a créé Pulpéa dans un GARAGE. Ce soir, il est là."
+    }
+   ],
+   "raison": "mystère du patron"
+  },
+  {
+   "id": "04",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Le patron ? Je parie que c'est un vieux papy FRIPÉ. Je le séduis en deux minutes."
+    }
+   ],
+   "raison": "ironie dramatique"
+  },
+  {
+   "id": "05",
+   "role": "escalade",
+   "clip": "C03b.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Et moi, je lui vends mon jus, je prends sa place, et je t'achète une VILLA."
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "06",
+   "role": "escalade",
+   "clip": "C04.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Mesdames et messieurs, levez-vous. Voici l'homme qui a tout créé. Voici le PATRON !"
+    }
+   ],
+   "raison": "annonce"
+  },
+  {
+   "id": "07",
+   "role": "relance",
+   "clip": "C05.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Oh là là... t'as vu ce beau GOSSE ? Lui, ce soir, il rentre avec moi."
+    }
+   ],
+   "raison": "relance ~30 s : entrée de Coco"
+  },
+  {
+   "id": "08",
+   "role": "relance",
+   "clip": "C05b.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Calme-toi, ma belle, c'est juste un COSTUME. Moi aussi, je suis taillé comme ça."
+    }
+   ],
+   "raison": "jalousie"
+  },
+  {
+   "id": "09",
+   "role": "climax",
+   "clip": "C06.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Bonsoir, chou. Désolé pour le RETARD... j'avais des poils à ramasser."
+    }
+   ],
+   "raison": "révélation"
+  },
+  {
+   "id": "10",
+   "role": "climax",
+   "clip": "C07.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Cette voix... c'est... c'est mon MARI ?! Non, c'est pas possible !"
+    }
+   ],
+   "raison": "choc",
+   "fin": 7.35,
+   "debut": 0
+  },
+  {
+   "id": "11",
+   "role": "climax",
+   "clip": "C07b.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Ton mari ?! Le gros tas du CANAPÉ ?! Attends... tu te fous de moi ?!"
+    }
+   ],
+   "raison": "gag jus"
+  },
+  {
+   "id": "12",
+   "role": "climax",
+   "clip": "C08.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Toi, tu dois être le cavalier. Profite bien du buffet... c'est ton dernier repas GRATUIT."
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "13",
+   "role": "climax",
+   "clip": "C09.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Ce matin, ma femme m'a appelé gros tas. Ce soir... je suis son PATRON."
+    }
+   ],
+   "raison": "réplique-titre"
+  },
+  {
+   "id": "14",
+   "role": "climax",
+   "clip": "C09b.mp4",
+   "repliques": [
+    {
+     "perso": "PRUNEAU",
+     "texte": "Et monsieur Pino... votre promotion est ANNULÉE. Rendez votre badge à la sortie."
+    }
+   ],
+   "raison": "chute de Pino"
+  },
+  {
+   "id": "15",
+   "role": "climax",
+   "clip": "C10.mp4",
+   "repliques": [
+    {
+     "perso": "FRAISIA",
+     "texte": "Mon amour, pardon ! Je t'ai toujours AIMÉ, toi et tes poils ! Rentre avec moi !"
+    }
+   ],
+   "raison": "retournement de veste"
+  },
+  {
+   "id": "16",
+   "role": "climax",
+   "clip": "C10b.mp4",
+   "repliques": [
+    {
+     "perso": "COCO",
+     "texte": "Toi, tu bouges pas d'ici. Et ramasse tes PAILLETTES avant que je rentre."
+    }
+   ],
+   "raison": ""
+  },
+  {
+   "id": "17",
+   "role": "cliffhanger",
+   "clip": "C11.mp4",
+   "repliques": [
+    {
+     "perso": "PINO",
+     "texte": "Sèche tes larmes, ma belle. Il a signé ce matin. Son ARGENT... il est à nous."
+    }
+   ],
+   "raison": "cliffhanger : le papier signé en P1",
+   "fin": 7.0,
+   "debut": 0
+  }
+ ]
+}

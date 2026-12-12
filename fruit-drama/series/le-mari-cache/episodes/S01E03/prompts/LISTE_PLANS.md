@@ -70,10 +70,10 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a slow push-in on her face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Fraisia records a voice message into the phone she holds flat at chest level, evil smile; the phone never covers her mouth.
+Action: Fraisia records a voice message, speaking loud and clear toward the phone she holds at chest level, evil smile; the phone never covers her mouth.
 Only FRAISIA speaks (the strawberry woman in the gold gown). 
-FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, low, evil, delighted, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
-At the very first frame, FRAISIA says once, in French: "Il a signé la procuration, mon cœur. Demain midi, on vide tout et on part."
+FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, evil, delighted, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
+At the very first frame, FRAISIA says once, in French: "C'est bon, mon cœur, il a signé. Demain à midi, on prend tout son argent."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

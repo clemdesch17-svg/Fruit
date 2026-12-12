@@ -5,3 +5,4 @@
 | C01 v2 | 0-5,6 s | réplique parfaite 0-5,4 ; Pino se frotte les mains, finit en gros plan sourire mauvais |
 | C01b | 0-4,35 s | « Et il a signé sans lire. Une procuration, mon chéri. » net ; « le pigeon parfait » mâché (« poyant ») → coupé à 4,35 s |
 | C02 | 0-5,5 s | réplique parfaite 0-5,3 ; Pruneau téléphone (dos de l'écran), Coco bras croisés au fond |
+| C03 v1 | REJET | voix « low » → marmonné : « procursion », « vigni », « vit » ; image bonne (depart_C03.jpg) |

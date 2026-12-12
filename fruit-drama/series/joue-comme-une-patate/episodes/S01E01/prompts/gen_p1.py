@@ -1,7 +1,7 @@
 # JOUE COMME UNE PATATE — Partie 1 « Tu réussiras jamais » (d'après le doc de l'utilisateur)
 # Ton : méchant, insultes et grossièretés voulues par l'utilisateur, pas de jeux de mots sur « patate ».
 # Règles : 1 seul perso parle par clip, réplique de 10-15 mots, voix Grok seule (pas de bruitages/musique), aucun logo, aucun texte lisible.
-STYLE="Pixar-style 3D animation, ultra detailed, cinematic lighting, shallow depth of field, realistic skin textures, big expressive eyes, crisp sharp focus, high resolution, highly detailed textures, vertical 9:16"
+STYLE="modern Pixar 3D movie look, ultra detailed, warm golden-hour sunlight with glowing rim light, rich saturated warm colors, deep shadows and depth, detailed lived-in background, glossy realistic skin textures, big expressive eyes, crisp sharp focus, high resolution, not anime, not flat, not washed-out, vertical 9:16"
 PERSO="premium stylized 3D animated movie character, Pixar / DreamWorks quality, the same face, hair, skin and outfit as on the sheet"
 NOLOGO="All clothes and shoes are plain: no logos, no brand marks, no swoosh, no crests, no badges, no numbers, no letters."
 C={"PATO_BEFORE":"skinny 17-year-old potato boy with golden-brown potato skin and freckles, messy dark brown hair, a small green sprout on top of his head, big brown eyes, faded red and blue striped football jersey, black shorts, mismatched red and blue socks, worn muddy football boots",
@@ -14,10 +14,10 @@ POS={"PATO_BEFORE":"PATO BEFORE, the 1st from the left","PATO_AFTER":"PATO AFTER
 NOM={"PATO_BEFORE":("Pato","his"),"PATO_AFTER":("Pato","his"),"GOLDEN":("Golden","his"),"MR_GOLDEN":("Mr Golden","his"),"MAMAN":("Maman Patate","her"),"CELERI":("Coach Celeri","his")}
 QUI={"PATO":"the skinny potato boy","GOLDEN":"the golden apple boy in the white and gold kit","MR_GOLDEN":"the big red apple man in the cream-white suit","MAMAN":"the potato woman in the grey cleaning uniform","CELERI":"the old celery man in the navy tracksuit"}
 VS={"PATO":"young 17-year-old boy, clear, determined","GOLDEN":"young 17-year-old boy, bright, clear, mocking","MR_GOLDEN":"deep, rich, contemptuous man of 55","MAMAN":"soft, warm, tired woman of 45","CELERI":"raspy, slow, old man of 65"}
-TERRAIN="a muddy grass youth football pitch on a grey cloudy afternoon, simple white goal with a plain net, blurred trees, no advertising boards"
-TRIBUNE="a small wooden stand next to the same muddy football pitch, a few blurred parents sitting, grey cloudy sky"
-VESTIAIRE="an old changing room, wooden benches, plain painted walls, metal hooks with plain jerseys, no papers, no posters"
-PARKING="an empty parking lot at night in heavy rain, one single streetlight, an old bare concrete wall, puddles on the ground"
+TERRAIN="a youth football pitch in the city at golden hour, warm low sun and lens flare, bright green grass with muddy patches, a white goal with a plain net, apartment buildings and tall floodlights blurred behind, no advertising boards"
+TRIBUNE="a small stand next to the same city football pitch at golden hour, warm low sun, blurred colorful parents sitting behind, apartment buildings in the background"
+VESTIAIRE="a changing room with warm golden sunlight coming through a high window, wooden benches, red and blue painted walls, colorful plain jerseys on metal hooks, no papers, no posters"
+PARKING="a city parking lot at night in the rain, one warm orange streetlight, glowing wet reflections on the ground, an old concrete wall, apartment windows lit far behind, cinematic contrast"
 NOTXT="No text, no letters, no numbers, no logos, no signs, no banners, no watermark anywhere in the image."
 # (id, titre, persos à l'image, décor, cadrage image, caméra, action, (qui parle, réplique, jeu) ou None = plan muet)
 clips=[

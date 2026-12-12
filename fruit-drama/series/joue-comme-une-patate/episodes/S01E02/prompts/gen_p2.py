@@ -13,7 +13,7 @@ C={"PATO_BEFORE":"skinny 17-year-old potato boy with golden-brown potato skin an
 POS={"PATO_BEFORE":"PATO BEFORE, the 1st from the left","PATO_AFTER":"PATO AFTER, the 2nd from the left","GOLDEN":"GOLDEN, the 3rd from the left","MR_GOLDEN":"MR GOLDEN, the 4th from the left","MAMAN":"MAMAN PATATE, the 5th from the left","CELERI":"COACH CELERI, the 6th from the left"}
 NOM={"PATO_BEFORE":("Pato","his"),"PATO_AFTER":("Pato","his"),"GOLDEN":("Golden","his"),"MR_GOLDEN":("Mr Golden","his"),"MAMAN":("Maman Patate","her"),"CELERI":("Coach Celeri","his")}
 QUI={"PATO":"the skinny potato boy","GOLDEN":"the golden apple boy in the white and gold kit","MR_GOLDEN":"the big red apple man in the cream-white suit","MAMAN":"the potato woman in the grey cleaning uniform","CELERI":"the old celery man in the navy tracksuit"}
-VS={"PATO":"young 17-year-old boy, clear, determined","GOLDEN":"young 17-year-old boy, bright, clear, mocking","MR_GOLDEN":"deep, rich, contemptuous man of 55","MAMAN":"soft, warm, tired woman of 45","CELERI":"raspy, slow, old man of 65"}
+VS={"PATO":"young 17-year-old boy, clear, determined","GOLDEN":"young 17-year-old boy, bright, clear, mocking","MR_GOLDEN":"deep, rich, contemptuous man of 55","MAMAN":"soft, warm, tired woman of 45","CELERI":"raspy, firm old man of 65"}
 TERRAIN="a youth football pitch in the city at golden hour, warm low sun and lens flare, bright green grass with muddy patches, a white goal with a plain net, apartment buildings and tall floodlights blurred behind, no advertising boards"
 TRIBUNE="a small stand next to the same city football pitch at golden hour, warm low sun, blurred colorful parents sitting behind, apartment buildings in the background"
 VESTIAIRE="an old changing room of a fictional neighborhood club, warm golden sunlight coming through a high window, wooden benches, plain red and blue painted walls with nothing on them, empty metal hooks, no jerseys on the walls, no flags, no banners, no frames, no crests, no papers, no posters"
@@ -82,19 +82,19 @@ clips=[
 ("C13","Céleri : la finale",["CELERI","PATO_AFTER"],VIEUX_STADE,
  "medium shot: Coach Celeri walking up to Pato on the pitch at night, serious, lips slightly parted; Pato from behind in the foreground, mouth closed.",
  "a slow push-in on Coach Celeri","Coach Celeri stops in front of Pato, serious; Pato keeps his mouth closed.",
- ("CELERI","Leur attaquant est blessé. Le club du quartier te veut pour la finale. Samedi.","serious, raspy, loud and clear")),
+ ("CELERI","Leur attaquant s'est cassé la jambe. Le club du quartier te veut pour la finale. Samedi, quinze heures.","serious, raspy, loud and clear")),
 ("C14","Pato : contre qui ?",["PATO_AFTER","CELERI"],VIEUX_STADE,
  "close-up: Pato, surprised then intense, lips slightly parted; Coach Celeri blurred in front of him, mouth closed.",
  "a slow push-in on Pato's face","Pato stares at the coach, his eyes narrowing; Coach Celeri keeps his mouth closed.",
- ("PATO","La finale ? Contre qui ? Dis-moi que c'est eux. Dis-moi que c'est eux.","intense, loud and clear")),
+ ("PATO","La finale ? Contre qui ? Dis-moi que c'est eux. Dis-moi que c'est ces bouffons en blanc et or.","intense, loud and clear")),
 ("C15","Céleri : Golden sera là",["CELERI","PATO_AFTER"],VIEUX_STADE,
  "close-up: Coach Celeri with a hard half-smile, lips slightly parted; Pato blurred in the foreground, mouth closed.",
  "a slow push-in on Coach Celeri's face","Coach Celeri nods slowly; Pato keeps his mouth closed.",
- ("CELERI","Contre le Real. Golden sera sur le terrain. Et son père, dans la tribune.","slow, raspy, loud and clear")),
+ ("CELERI","Contre le Real. Golden sera sur le terrain. Et son père sera en tribune, à te regarder.","slow, raspy, loud and clear")),
 ("C16","Pato : parfait (gros plan yeux)",["PATO_AFTER"],VIEUX_STADE,
  "extreme close-up of Pato's face, eyes burning with determination, a cold smile, lips slightly parted.",
  "a very slow push-in on his eyes, his mouth always in frame","Pato stares ahead, a cold smile.",
- ("PATO","Parfait. Qu'ils viennent tous. Je vais les détruire.","cold, slow, determined, loud and clear")),
+ ("PATO","Parfait. Qu'ils viennent tous. Samedi, je vais les détruire devant tout le stade.","cold, slow, determined, loud and clear")),
 ]
 
 o=[]; w=o.append
@@ -112,6 +112,6 @@ for cid,label,refs,dec,shot,cam,action,dia in clips:
     shut=" ".join(f"{NOM[r][0]} keeps {NOM[r][1]} mouth closed." for r in others)
     poss="her" if k=="MAMAN" else "his"
     mouth=f" {K} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens wide and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time, nothing in front of {poss} mouth."
-    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}, {poss} mouth always in frame. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {K} speaks ({QUI[k]}). {shut}\n{K}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\nAt the very first frame, {K} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.\n```\n")
+    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}, {poss} mouth always in frame. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {K} speaks ({QUI[k]}). {shut}\n{K}'s voice: {VS[k]}, {dl}, speaks at a lively natural conversational pace with no long pauses between sentences, still articulating every syllable clearly, the whole line lasts about 5 seconds.{mouth}\nAt the very first frame, {K} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))
 print(len(clips),"clips")

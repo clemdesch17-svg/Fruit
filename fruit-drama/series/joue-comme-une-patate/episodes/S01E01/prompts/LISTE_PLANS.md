@@ -92,7 +92,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Golden speaks to the whole stand, one open hand towards the pitch; Maman Patate keeps her mouth closed.
 Only MR GOLDEN speaks (the big red apple man in the cream-white suit). Maman Patate keeps her mouth closed.
 MR GOLDEN's voice: deep, rich, contemptuous man of 55, loud, cruel, slow, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MR GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, MR GOLDEN says once, in French: "Votre fils est une merde, madame. Il réussira jamais dans le foot. Jamais."
+At the very first frame, MR GOLDEN says once, in French: "Votre fils est un déchet, madame. Il réussira jamais dans le foot. Jamais."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
@@ -149,7 +149,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pato sits still, the ball on his knees, eyes full of tears.
 Only PATO speaks (the skinny potato boy). 
 PATO's voice: young 17-year-old boy, clear, determined, broken, sad, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. PATO speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, PATO says once, in French: "Non retenu... Six ans à me tuer à l'entraînement, et ils m'ont jeté comme une merde."
+At the very first frame, PATO says once, in French: "Non retenu... Six ans à me tuer à l'entraînement, et ils m'ont jeté comme un déchet."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

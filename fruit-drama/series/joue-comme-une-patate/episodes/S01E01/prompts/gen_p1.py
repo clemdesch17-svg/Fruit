@@ -30,7 +30,7 @@ clips=[
  "a slow push-in on Golden's face","Golden looks down at Pato with contempt, his foot on the ball; Pato keeps his mouth closed.",
  ("GOLDEN","Relève-toi, minable. Ici, c'est du foot, pas un club pour les ratés comme toi.","contemptuous, cold, loud and clear")),
 ("C03","M. Golden : la chose qui tombe",["MR_GOLDEN","MAMAN"],TRIBUNE,
- "medium shot: Mr Golden sitting in the stand, turning to Maman Patate sitting next to him, smug, lips slightly parted; Maman Patate looks at the pitch, mouth closed.",
+ "medium shot: Mr Golden sitting in the stand, turning to Maman Patate sitting next to him, smug, lips slightly parted; Maman Patate looks at the pitch, worried, no smile, mouth closed.",
  "a slow push-in on Mr Golden","Mr Golden turns to her with a smug smile; Maman Patate keeps her mouth closed.",
  ("MR_GOLDEN","C'est votre fils, ce truc qui se roule dans la boue ? Quelle honte, franchement.","disdainful, slow, loud and clear")),
 ("C04","Maman : il s'appelle Pato",["MAMAN","MR_GOLDEN"],TRIBUNE,
@@ -96,10 +96,11 @@ for cid,label,refs,dec,shot,cam,action,dia in clips:
     if dia is None:
         w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}. No cuts.\nSame character, no morphing, nobody looks at the camera.\nAction: {action}\nNobody speaks. Total silence: no voice, no music, no sound effects. No subtitles, no text.\n```\n"); continue
     k,l,dl=dia
+    K=k.replace('_',' ')
     others=[r for r in refs if not r.startswith(k)]
     shut=" ".join(f"{NOM[r][0]} keeps {NOM[r][1]} mouth closed." for r in others)
     poss="her" if k=="MAMAN" else "his"
-    mouth=f" {k} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens wide and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time, nothing in front of {poss} mouth."
-    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}, {poss} mouth always in frame. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {k} speaks ({QUI[k]}). {shut}\n{k}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\nAt the very first frame, {k} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.\n```\n")
+    mouth=f" {K} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens wide and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time, nothing in front of {poss} mouth."
+    w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}, {poss} mouth always in frame. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {K} speaks ({QUI[k]}). {shut}\n{K}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\nAt the very first frame, {K} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))
 print(len(clips),"clips")

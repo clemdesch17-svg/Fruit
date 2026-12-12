@@ -38,7 +38,7 @@ clips=[
 ("C04","Coco comprend",["COCO_AFTER"],BUREAU,
  "close-up of Coco by the window, cold, hurt, jaw clenched, lips slightly parted, never smiles.",
  "a very slow push-in on his face, his mouth always in frame","Coco stares out of the window, hurt then cold, he never smiles.",
- ("COCO","the coconut man in the cream-white suit","Une procuration... Donc hier soir, ma femme m'a pas pardonné. Elle m'a volé.","hurt, cold, slow")),
+ ("COCO","the coconut man in the cream-white suit","Hier soir, ma femme m'a pas pardonné. Elle a fait semblant... pour me voler.","hurt, cold, slow")),
 ("C04b","11 h 58",["PRUNEAU"],BUREAU,
  "medium close-up: Mr Pruneau looking at his gold pocket watch (no numbers visible), worried, lips slightly parted.",
  "a slow push-in on his face","Mr Pruneau looks at his pocket watch, then up at Coco, worried.",

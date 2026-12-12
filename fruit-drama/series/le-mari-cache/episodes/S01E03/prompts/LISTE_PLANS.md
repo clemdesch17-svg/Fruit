@@ -92,7 +92,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coco stares out of the window, hurt then cold, he never smiles.
 Only COCO speaks (the coconut man in the cream-white suit). 
 COCO's voice: deep, warm, calm and confident, clear, well articulated, hurt, cold, slow, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
-At the very first frame, COCO says once, in French: "Une procuration... Donc hier soir, ma femme m'a pas pardonné. Elle m'a volé."
+At the very first frame, COCO says once, in French: "Hier soir, ma femme m'a pas pardonné. Elle a fait semblant... pour me voler."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

@@ -51,3 +51,4 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 
 [2026-12-12] | faster-whisper avec initial_prompt = texte attendu « reconnaissait » 100 % des mots sur des bips (il recopie le prompt) ; sans prompt il entend « bip bip bip » et l'appariement par position acceptait tout | Alignement des sous-titres : transcription SANS initial_prompt, n'apparier un mot mal reconnu que s'il ressemble (ratio ≥ 0,6), et tester l'alignement sur un son sans parole avant de s'y fier
 [2026-12-12] | grain de flashback (noise) appliqué en 1080x1920 : 57 Mo pour 2,6 s | Poser le grain AVANT l'agrandissement (résolution source), force ~8
+[2026-12-12] | loudnorm linear=true (2 passes, mesure faite avec une autre cible) a sorti -15,4 LUFS au lieu de -14 | Mix final : gain linéaire = cible − mesure, limiteur seulement si le true peak dépasse, puis re-mesure et correction (boucle) ; toujours vérifier le LUFS final dans le rapport

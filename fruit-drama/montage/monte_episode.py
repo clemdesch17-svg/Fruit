@@ -418,15 +418,27 @@ class Monteur:
         if np.abs(mix).max() < 1e-4:
             self.journal["avertissements"].append("**son** — l'épisode n'a aucun son (ni voix, ni musique, ni SFX)")
             return None
+        if self.musiques:  # piste musique seule, pour vérifier le ducking
+            ecrire_wav(self.build / "bus_musique.wav", bus_m)
+        # Mix final à -14 LUFS intégré, true peak -1 dBTP : gain linéaire mesuré,
+        # limiteur seulement si le gain fait dépasser le true peak, puis vérification.
         brut = self.build / "mix_brut.wav"
-        ecrire_wav(brut, mix / max(1.0, float(np.abs(mix).max())))
-        m = mesure_lufs(brut)
+        crete = float(np.abs(mix).max())
+        mix = mix / max(1.0, crete)
+        ecrire_wav(brut, mix)
         sortie = self.build / "mix.wav"
-        run(["ffmpeg", "-v", "error", "-y", "-i", str(brut), "-af",
-             f"loudnorm=I={FINAL_LUFS}:TP={FINAL_TP}:LRA=11:measured_I={m['input_i']}:"
-             f"measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
-             f"measured_thresh={m['input_thresh']}:linear=true:print_format=summary",
-             "-ar", str(SR), "-ac", "2", str(sortie)])
+        m = mesure_lufs(brut)
+        g = FINAL_LUFS - m["input_i"]
+        for essai in range(3):
+            limite = "" if m["input_tp"] + g <= FINAL_TP - 0.2 else \
+                f",alimiter=limit={10 ** ((FINAL_TP - 1.0) / 20):.4f}:attack=1:release=60:level=disabled"
+            run(["ffmpeg", "-v", "error", "-y", "-i", str(brut), "-af", f"volume={g:.2f}dB{limite}",
+                 "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s24le", str(sortie)])
+            mf = mesure_lufs(sortie)
+            if abs(mf["input_i"] - FINAL_LUFS) <= 0.3:
+                break
+            g += FINAL_LUFS - mf["input_i"]
+        self.mix_mesure = {"lufs": mf["input_i"], "true_peak": mf["input_tp"], "limiteur": bool(limite)}
         return sortie
 
     # ---------------------------------------------------------- texte ASS

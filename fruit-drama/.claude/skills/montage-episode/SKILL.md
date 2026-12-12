@@ -11,7 +11,9 @@ Tout est dans `fruit-drama/montage/` (doc : `montage/README.md`). La grammaire e
 ## Déroulé
 1. **Vérifier le dossier** `fruit-drama/series/<histoire>/P<n>/` : `decoupage.json`, `clips/`,
    `voix.json` (écrit par /range : source de chaque réplique), `voix/` (répliques hors champ).
-   Si `bible.json` manque dans `series/<histoire>/`, le créer (police Anton, taille 134, vert #39FF14).
+   La DA de la série (`series/<histoire>/da.json`, skill direction-artistique) règle l'étalonnage,
+   les sous-titres, la musique, la carte de fin et les sons signature ; sans da.json, les défauts
+   de `montage/da.py` s'appliquent (Anton 134, mot clé #39FF14, « PARTIE N » blanc).
 2. **Lancer** (en arrière-plan, 1 à 10 min selon le nombre de plans) :
    ```bash
    cd fruit-drama && python3 montage/monte_episode.py <histoire> P<n>

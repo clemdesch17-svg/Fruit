@@ -8,9 +8,10 @@ des inserts, des transitions éclair et des sous-titres karaoké avec un mot ver
 
 | Étape | Qui | Sortie |
 |---|---|---|
-| 1. Script | le créatif (autre session Claude) | bible + arc + script de la partie |
-| 2. Découpage | le créatif | `series/<histoire>/P<n>/decoupage.json` |
-| 3. Prompts | le créatif | prompts Grok Image + Grok Imagine par plan (répliques comprises) |
+| 0. Série | `/serie <idée>` puis `/da <histoire>` | `bible.json`, `casting.png`, `da.json` |
+| 1. Script | `/ecris` (skill showrunner) | `P<n>/script.md` |
+| 2. Découpage | `/ecris <histoire> P<n>` ou `/refais` (skill production-pack) | `series/<histoire>/P<n>/decoupage.json`, vérifié par `verifie_decoupage.py` |
+| 3. Prompts | idem | `P<n>/prompts.md` : Grok Image + Grok Imagine par plan (répliques comprises) + clips voix |
 | 4. Génération | toi | clips Grok de plan (avec leur son) + « clips voix » Grok pour les répliques hors champ |
 | 5. Voix | — | **toutes les voix viennent du son des clips Grok** (pas d'ElevenLabs) |
 | 5b. Rangement | moi : `/range <histoire> P<n>` | fichiers renommés + planche de vérification |
@@ -61,11 +62,31 @@ python3 montage/sons_cc0.py                                             # banque
 - Les originaux restent dans `P<n>/bruts/` et `P<n>/voix_brutes/` ; l'état est dans `P<n>/rangement.json`.
 - Sons : `assets/CREDITS_sons.csv` liste la source et la licence CC0 de chaque son téléchargé.
 
+## Direction artistique : `series/<histoire>/da.json`
+Chaque série a sa DA (schéma complet et commande `/da` : `.claude/skills/direction-artistique/SKILL.md`).
+Clés absentes = défauts de `montage/da.py`.
+- **Écriture** (`/ecris`, `/refais`) : bloc image dans chaque prompt, caméra favorite / interdite,
+  rythme, transitions, signature.
+- **Montage** : étalonnage (`eq` + `colorbalance` ombres / hautes lumières + vignette + grain, posé
+  avant l'agrandissement, pas sur les flashbacks), sous-titres (police, taille, couleurs, position,
+  animation pop / fondu / glisse), musique par défaut et niveaux, carte de fin (« PARTIE {n} »,
+  couleur, police), sons signature (`ouverture`, `silence_avant`, `eclair`, `fin`), mot clé coloré
+  par personnage. Une caméra interdite « push-in », « zoom punch » ou « ralenti » est aussi coupée
+  au montage. Transition hors DA = erreur de grammaire ; rythme et éclairs contrôlés selon la DA.
+```bash
+python3 montage/da.py <histoire>                                   # DA lue + filtre d'étalonnage
+python3 montage/da.py <histoire> --da <fichier> --prompt-test --persos pato celeri --decor terrain
+python3 montage/extrait_da.py <histoire> --da <fichier> --sortie <mp4>   # extrait monté de ~10 s
+python3 montage/verifie_decoupage.py <histoire> P<n>               # découpage avant tournage
+```
+
 ## Arborescence
 ```
 fruit-drama/
   series/<histoire>/
-    bible.json                 police (Anton), taille_sous_titres (134), couleur_mot_vert, personnages
+    bible.json                 personnages (visuel, positions sur la planche, jeu, voix Grok), décors, arc
+    da.json                    direction artistique de la série
+    da/propositions/           propositions de /da (json, prompt image, extrait, comparaison)
     casting.png
     P1/ … P4/
       decoupage.json           fourni par le créatif
@@ -79,7 +100,8 @@ fruit-drama/
     musique/{tension,epique,triste,victoire}/
     polices/   Anton-Regular.ttf, BebasNeue-Regular.ttf
     modeles/   sous_titres.ass, score.ass, notification.ass, horloge.ass, carte_partie.ass
-  montage/     monte_episode.py, controle_episode.py, grammaire.py, alignement.py, commun.py
+  montage/     monte_episode.py, controle_episode.py, grammaire.py, alignement.py, commun.py,
+               da.py, extrait_da.py, verifie_decoupage.py, range_episode.py
 ```
 
 ## Format `decoupage.json`

@@ -1,0 +1,141 @@
+{
+ "titre": "Joue comme une patate",
+ "logline": "Pato, une petite patate de 17 ans, se fait virer du centre de formation parce que tout le monde dit qu'il « joue comme une patate ». Son rival Golden gagne tout ; le père de Golden jure que Pato ne réussira jamais. Six mois d'entraînement à 5 h du matin plus tard, ils se retrouvent en finale du Clasico des jeunes.",
+ "doc": "https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN",
+ "casting": {
+  "fichier": "casting.png",
+  "description": "six personnages en ligne, plein pied, fond studio sombre et chaud, sol brillant",
+  "prompt": "Create one single wide 16:9 image, no comment. Use the attached image as the exact reference: redraw the SAME six characters, same order, same faces, same hair, same skin colors, same poses, same outfits, same lighting and the same dark warm studio background with a glossy reflective floor. Pixar-style 3D animation, ultra detailed, cinematic lighting, crisp sharp focus, high resolution, highly detailed textures. Change only this: ALL clothes, socks and shoes are plain, with absolutely no logos, no brand marks, no swoosh, no crests, no badges, no numbers, no letters anywhere. From left to right: 1. PATO BEFORE: skinny 17-year-old potato boy with golden-brown potato skin and freckles, messy dark brown hair, a small green sprout on top of his head, big brown eyes, faded red and blue striped football jersey, black shorts, mismatched red and blue socks, worn muddy football boots, an old muddy ball under his arm. 2. PATO AFTER: the same potato boy six months later, athletic, short brown undercut hair, the small green sprout, confident smirk, arms crossed, red and blue striped football kit, white wristband, navy socks with red bands, black football boots, one foot on a ball. 3. GOLDEN: 17-year-old golden apple boy with smooth golden-yellow apple skin, swept blond hair, a small green leaf on top of his head, blue eyes, cocky smile, white and gold football kit, thin gold chain, white socks with gold bands, gold football boots, juggling a ball on his knee. 4. MR GOLDEN: 55-year-old red apple man with a big shiny red apple-skin face, slicked silver-grey hair, a small brown apple stem on top of his head, thick black eyebrows, stern cold look, arms crossed, cream-white suit, gold paisley scarf, gold rings, gold watch, gold shoes. 5. MAMAN PATATE: 45-year-old potato woman with golden-brown potato skin and freckles, brown hair in a bun with a small green sprout, warm brown eyes, kind tired smile, grey cleaning uniform dress with a white apron, white sneakers, holding a plain blue and red knitted scarf against her chest. 6. COACH CELERI: 65-year-old celery man with pale green celery skin, celery leaves sprouting from the top of his head, short white hair, grey stubble, hard eyes, arms crossed, navy tracksuit with red side stripes, a silver stopwatch on a chain around his neck, white sneakers, nothing in his mouth. Full body, all six standing in one row, nobody looks at the camera. No text, no letters, no numbers, no logos, no watermark anywhere in the image."
+ },
+ "clubs": {
+  "fc_potager": {
+   "couleurs": "bleu et rouge",
+   "stade": "La Terre Battue, vieux stade bouillant"
+  },
+  "real_pepins": {
+   "couleurs": "blanc et or",
+   "stade": "Le Palais d'Or, immense et brillant"
+  }
+ },
+ "personnages": {
+  "pato": {
+   "nom": "Pato",
+   "fruit": "pomme de terre",
+   "role": "le héros, qu'on dit nul",
+   "personnalite": "maladroit, têtu, ne lâche jamais",
+   "secret": "joue en cachette chaque nuit contre le mur du parking depuis ses 8 ans",
+   "positions": {
+    "avant": "PATO BEFORE, the 1st from the left",
+    "apres": "PATO AFTER, the 2nd from the left"
+   },
+   "visuel": {
+    "avant": "skinny 17-year-old potato boy with golden-brown potato skin and freckles, messy dark brown hair, a small green sprout on top of his head, big brown eyes, faded red and blue striped football jersey, black shorts, mismatched red and blue socks, worn muddy football boots",
+    "apres": "athletic 17-year-old potato boy with golden-brown potato skin and freckles, short brown undercut hair, a small green sprout on top of his head, confident eyes, red and blue striped football kit, white wristband, navy socks with red bands, black football boots"
+   },
+   "jeu": "stubborn, clumsy then precise, jaw clenched when hurt, never gives up, quick determined gestures",
+   "voix_grok": "young 17-year-old boy, clear, determined",
+   "couleur": "#D9A441"
+  },
+  "golden": {
+   "nom": "Golden",
+   "fruit": "pomme Golden",
+   "role": "le prodige du Real Pépins, rival de Pato",
+   "personnalite": "brillant, arrogant, écrasé par son père",
+   "secret": "a peur de perdre plus que tout : son père ne lui parle que quand il gagne",
+   "positions": {
+    "unique": "GOLDEN, the 3rd from the left"
+   },
+   "visuel": {
+    "unique": "17-year-old golden apple boy with smooth golden-yellow apple skin, swept blond hair, a small green leaf on top of his head, blue eyes, cocky smile, white and gold football kit, thin gold chain, white socks with gold bands, gold football boots"
+   },
+   "jeu": "cocky smile, chin up, juggles the ball without looking, glances for his father's approval",
+   "voix_grok": "young 17-year-old boy, bright, clear, mocking",
+   "couleur": "#FFD700"
+  },
+  "m_golden": {
+   "nom": "M. Golden",
+   "fruit": "grosse pomme rouge",
+   "role": "père de Golden, président du Real Pépins",
+   "personnalite": "riche, cruel, obsédé par la victoire",
+   "secret": "la mère de Pato fait le ménage chez lui",
+   "positions": {
+    "unique": "MR GOLDEN, the 4th from the left"
+   },
+   "visuel": {
+    "unique": "55-year-old red apple man with a big shiny red apple-skin face, slicked silver-grey hair, a small brown apple stem on top of his head, thick black eyebrows, stern cold look, cream-white suit, gold paisley scarf, gold rings, gold watch, gold shoes"
+   },
+   "jeu": "cold, still, arms crossed, never smiles, speaks without looking at people",
+   "voix_grok": "deep, rich, contemptuous man of 55",
+   "couleur": "#C9A227"
+  },
+  "maman": {
+   "nom": "Maman Patate",
+   "fruit": "pomme de terre",
+   "role": "mère de Pato, femme de ménage chez les Golden",
+   "personnalite": "douce, fière, épuisée",
+   "secret": "cache à Pato qu'elle se fait humilier au travail",
+   "positions": {
+    "unique": "MAMAN PATATE, the 5th from the left"
+   },
+   "visuel": {
+    "unique": "45-year-old potato woman with golden-brown potato skin and freckles, brown hair in a bun with a small green sprout, warm brown eyes, kind tired smile, grey cleaning uniform dress with a white apron, white sneakers, a plain blue and red knitted scarf"
+   },
+   "jeu": "tired soft movements, holds her knitted scarf against her chest, warm worried eyes",
+   "voix_grok": "soft, warm, tired woman of 45",
+   "couleur": "#E8B87A"
+  },
+  "celeri": {
+   "nom": "Coach Céleri",
+   "fruit": "céleri",
+   "role": "vieux coach de quartier qui entraîne Pato",
+   "personnalite": "dur, sec, peu de mots",
+   "secret": "ancienne légende du FC Potager, cassé par M. Golden quand ils jouaient ensemble",
+   "positions": {
+    "unique": "COACH CELERI, the 6th from the left"
+   },
+   "visuel": {
+    "unique": "65-year-old celery man with pale green celery skin, celery leaves sprouting from the top of his head, short white hair, grey stubble, hard eyes, navy tracksuit with red side stripes, a silver stopwatch on a chain around his neck, white sneakers, nothing in his mouth"
+   },
+   "jeu": "slow, hard stare, hands behind his back or arms crossed, checks his stopwatch, almost never smiles",
+   "voix_grok": "raspy, firm old man of 65",
+   "couleur": "#9BC53D"
+  },
+  "commentateur": {
+   "nom": "le commentateur",
+   "role": "commente le Clasico (voix seule, toujours hors champ)",
+   "positions": {},
+   "visuel": {},
+   "voix_grok": "very energetic French sports commentator, man, fast, explodes on every action",
+   "couleur": "#FFFFFF"
+  }
+ },
+ "decors": {
+  "terrain": "a youth football pitch in the city at golden hour, warm low sun and lens flare, bright green grass with muddy patches, a white goal with a plain net, apartment buildings and tall floodlights blurred behind, no advertising boards",
+  "tribune": "a small stand next to the same city football pitch at golden hour, warm low sun, blurred colorful parents sitting behind, apartment buildings in the background",
+  "vestiaire": "an old changing room of a fictional neighborhood club, warm golden sunlight coming through a high window, wooden benches, plain red and blue painted walls with nothing on them, empty metal hooks, no jerseys on the walls, no flags, no banners, no frames, no crests, no papers, no posters",
+  "parking": "a city parking lot at night in the rain, one warm orange streetlight, glowing wet reflections on the ground, an old concrete wall, apartment windows lit far behind, cinematic contrast",
+  "vieux_stade": "an old neighborhood football stadium just before dawn, deep blue sky with the first orange glow on the horizon, one warm floodlight on, worn concrete stands and stairs, old wooden benches, worn grass, no advertising boards",
+  "escaliers": "the long worn concrete stairs of the same old stadium stands just before dawn, deep blue sky with an orange glow on the horizon, one warm floodlight, puddles",
+  "vestiaire_real": "a luxurious changing room of a rich fictional club, white marble and gold, warm golden light from ceiling lamps, white leather seats, plain walls with nothing on them, no jerseys on the walls, no flags, no banners, no crests",
+  "chambre": "a tiny modest bedroom at night, one warm bedside lamp, an old single bed, a worn football in the corner, plain walls with nothing on them, no posters",
+  "palais": "a huge modern stadium pitch at golden hour, golden confetti in the air, warm low sun and lens flare, blurred crowd in the stands, no advertising boards",
+  "pluie": "the same old stadium pitch in the rain at night, one warm floodlight, glowing wet reflections, rain streaks",
+  "salon": "a small modest living room at midnight, one warm lamp, an old sofa, a small kitchen behind, plain walls with nothing on them, no posters, no frames",
+  "aube": "the same old stadium pitch at sunrise, warm golden low sun and long shadows, glowing dew on the grass"
+ },
+ "regles_image": {
+  "perso": "premium stylized 3D animated movie character, Pixar / DreamWorks quality, the same face, hair, skin and outfit as on the sheet",
+  "sans_logo": "This is a fictional club: all clothes, boots and walls are plain, with no real club crest, no emblem, no badge, no logos, no brand marks, no swoosh, no numbers, no letters anywhere.",
+  "sans_texte": "No text, no letters, no numbers, no logos, no signs, no banners, no watermark anywhere in the image."
+ },
+ "arc": {
+  "1": "« Tu réussiras jamais » : humiliation au match de détection, Pato viré, « Demain. 5 h. »",
+  "2": "Six mois : entraînement à la dure, vidéo virale de sa chute, Golden écrasé par son père, transformation, appel pour la finale",
+  "3": "Le Clasico : 2-0 pour le Real, Pato entre, remontée",
+  "4": "Fin du match, flashbacks, ouverture « SAISON 2 ? »"
+ },
+ "parties_publiees": {
+  "1": "episodes/S01E01 (voix Grok)",
+  "2": "episodes/S01E02 (voix Grok, shots.json = répliques publiées)"
+ }
+}

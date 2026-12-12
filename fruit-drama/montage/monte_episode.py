@@ -23,15 +23,16 @@ from PIL import ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from alignement import aligner  # noqa: E402
+from da import (charger_da, couleur_mot_cle, filtre_etalonnage, interdit,  # noqa: E402
+                signatures_son, valider_da)
 from commun import (AVANCE_VOIX, ECLAIR_DEMI, ECLAIR_IMAGES, ECLAIR_POST, FINAL_LUFS,  # noqa: E402
                     FINAL_TP, FLASH_IMAGES, FPS, H, J_CUT, JETER_DEBUT, JETER_FIN, MODELES,
-                    MUSIQUE, MUSIQUE_REMONTEE_DB, MUSIQUE_SOUS_VOIX_DB, POLICES, PUSH_IN,
+                    MUSIQUE, MUSIQUE_REMONTEE_DB, POLICES, PUSH_IN,
                     SEUIL_IMMOBILE, SERIES, SFX, SILENCE_MAX_REPLIQUES, SR, VOIX_LUFS, W, courbe_mouvement, duree_media,
                     ecrire_wav, ffmpeg_vers_x264, gain_db, lire_audio, lire_images, mesure_lufs,
                     parties_vertes, run, tirer_fichier)
 from grammaire import charger, ligne_de_temps, valider  # noqa: E402
 
-AMBIANCE_SOUS_MUSIQUE_DB = -12.0      # son d'ambiance des clips Grok, sous la musique
 AMBIANCE_REMONTEE_MAX_DB = 24.0       # ambiance très calme : remontée plafonnée (souffle)
 SFX_GAIN_DEFAUT = {"whoosh": -8.0, "boom": -2.0, "heartbeat": -6.0, "crowd": -10.0,
                    "impact": -4.0, "notification": -6.0}
@@ -49,6 +50,11 @@ def ass_couleur(hexa: str) -> str:
     return f"&H{hexa[4:6]}{hexa[2:4]}{hexa[0:2]}&".upper()
 
 
+def ass_couleur_style(hexa: str) -> str:
+    """Couleur pour une ligne « Style: » (&H00BBGGRR, sans & final)."""
+    return "&H00" + ass_couleur(hexa)[2:-1]
+
+
 class Monteur:
     def __init__(self, histoire: str, partie: str, forcer: bool = False):
         self.n = int(partie.upper().lstrip("P"))
@@ -64,6 +70,7 @@ class Monteur:
                         "decisions": {}, "erreurs_grammaire": []}
         bible = self.serie / "bible.json"
         self.bible = json.loads(bible.read_text(encoding="utf-8")) if bible.exists() else {}
+        self.da = charger_da(self.serie)      # direction artistique : series/<histoire>/da.json
 
     # ------------------------------------------------------------------ utils
     def log(self, msg: str):
@@ -78,7 +85,13 @@ class Monteur:
     # ------------------------------------------------------------- étapes
     def monter(self) -> Path:
         self.dec = charger(self.dossier / "decoupage.json")
-        verdict = valider(self.dec)
+        self.dec.setdefault("titre_carte", self.da["habillage"]["carte_fin"].format(n=self.n))
+        if not self.dec["musique"] and self.da["son"]["musique_par_defaut"]:
+            self.dec["musique"] = [{"de": 0.0, "a": None, "piste": self.da["son"]["musique_par_defaut"]}]
+        for e in valider_da(self.da):
+            self.journal["avertissements"].append(f"**da.json** — {e}")
+        self.log(f"DA : {self.da['nom']}" + ("" if self.da["_fichier"] else " (pas de da.json : DA par défaut)"))
+        verdict = valider(self.dec, self.da)
         self.journal["avertissements"] += verdict.avertissements
         if verdict.erreurs:
             self.journal["erreurs_grammaire"] = verdict.erreurs
@@ -190,8 +203,15 @@ class Monteur:
             mouv = float(courbe[a:b].mean()) if a < len(courbe) else 0.0
             dec.update({"in": round(t_in, 3), "out": round(t_in + L, 3), "duree_clip": round(D, 3),
                         "mouvement": round(mouv, 2)})
-            if p["camera"] == "push_in" or (p["camera"] == "auto" and mouv < SEUIL_IMMOBILE):
+            if p["camera"] == "push_in" or (p["camera"] == "auto" and mouv < SEUIL_IMMOBILE
+                                            and not interdit(self.da, "push_in")):
                 dec["push_in"] = True
+            if p["camera"] == "push_in" and interdit(self.da, "push_in"):
+                self.avert(p["id"], "push-in demandé alors que la DA l'interdit", "camera: fixe")
+            if p["zoom_punch"] and interdit(self.da, "zoom_punch"):
+                self.avert(p["id"], "zoom_punch alors que la DA l'interdit")
+            if v < 1 and interdit(self.da, "ralenti"):
+                self.avert(p["id"], f"ralenti (vitesse {v}) alors que la DA l'interdit")
             self.journal["decisions"][p["id"]] = dec
 
     # ----------------------------------------------------------- segments
@@ -232,6 +252,8 @@ class Monteur:
                 f.append(f"crop=w=iw/{e}:h=ih/{e}:x='clip({cx}*iw-ow/2,0,iw-ow)':y='clip({cy}*ih-oh/2,0,ih-oh)'")
             if p["flashback"]:  # grain posé avant l'agrandissement : plus fin à l'œil, bien moins lourd à encoder
                 f.append("hue=s=0,eq=contrast=1.08:brightness=-0.02,noise=alls=8:allf=t")
+            elif filtre_etalonnage(self.da):    # étalonnage de la DA, même règle pour le grain
+                f.append(filtre_etalonnage(self.da))
             f.append(f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1")
             if pad_debut > 0:
                 f.append(f"tpad=start_mode=clone:start_duration={pad_debut:.4f}")
@@ -387,7 +409,8 @@ class Monteur:
                 fin = grp[-1][2] + 0.2
                 if g + 1 < len(groupes) and groupes[g + 1][0][1] - grp[-1][2] < 0.5:
                     fin = groupes[g + 1][0][1]
-                evts.append({"voix": v["fichier"], "debut": debut, "fin": fin, "mots": [x[0] for x in grp]})
+                evts.append({"voix": v["fichier"], "locuteur": v.get("locuteur", ""), "debut": debut, "fin": fin,
+                             "mots": [x[0] for x in grp]})
         cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
         evts.sort(key=lambda e: e["debut"])
         for k in range(len(evts) - 1):                      # pas de chevauchement à l'écran
@@ -438,6 +461,13 @@ class Monteur:
             demandes = list(p["sfx"])
             if p["transition_entree"] == "eclair":
                 demandes.append({"categorie": "whoosh", "debut_abs": t0 - 0.12})
+            # signature sonore de la série (da.json → signature, type « son »)
+            quand = (["ouverture"] if i == 0 else []) + (["silence_avant"] if p["silence_avant"] else []) \
+                + (["eclair"] if p["transition_entree"] == "eclair" else [])
+            for q in quand:
+                for sg in signatures_son(self.da, q):
+                    demandes.append({"categorie": sg["sfx"], "gain_db": sg.get("gain_db", -6.0),
+                                     "debut_abs": t0 + float(sg.get("decalage", 0.0))})
             for s in demandes:
                 if s.get("fichier"):
                     f = (SFX / s["fichier"]) if not s["fichier"].startswith(("sfx/", "/")) else self.chemin(s["fichier"])
@@ -455,6 +485,9 @@ class Monteur:
                 poser(bus_s, gain_db(lire_audio(f), gdb), t)
                 self.sfx_poses.append({"plan": p["id"], "fichier": str(f.relative_to(SFX.parent)), "t": round(t, 3)})
         fs = self.dec["fin"].get("sfx")
+        fin_sig = signatures_son(self.da, "fin")
+        if fin_sig:
+            fs = fin_sig[0]["sfx"]
         if fs:
             f = self._banque(fs, "fin", deja)
             if f is not None:
@@ -483,12 +516,12 @@ class Monteur:
             poser(bus_m, sig, de)
             self.musiques.append({"fichier": str(f.relative_to(MUSIQUE.parent)), "de": de, "a": a})
         env = _activite_voix(bus_v)
-        g_musique = 10 ** ((MUSIQUE_SOUS_VOIX_DB + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
+        g_musique = 10 ** ((float(self.da["son"]["musique_sous_voix_db"]) + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
         if self.musiques:
             bus_m *= g_musique
         bus_m[coupe:] = 0.0
 
-        # Ambiance des clips Grok : AMBIANCE_SOUS_MUSIQUE_DB sous la musique (suit son ducking).
+        # Ambiance des clips Grok : da.son.ambiance_db sous la musique (suit son ducking).
         # Les plans à voix à l'écran ont déjà le son entier de leur clip sur le bus voix ;
         # les flashbacks restent muets (leurs clips contiennent les anciennes répliques).
         bus_a = np.zeros(n, np.float32)
@@ -518,7 +551,7 @@ class Monteur:
                 sig[-r:] *= np.linspace(1, 0, r)
             poser(bus_a, sig, t0)
             self.ambiances.append({"plan": p["id"], "niveau_clip_lufs": round(niveau, 1)})
-        bus_a *= g_musique * 10 ** (AMBIANCE_SOUS_MUSIQUE_DB / 20)
+        bus_a *= g_musique * 10 ** (float(self.da["son"]["ambiance_db"]) / 20)
         bus_a[coupe:] = 0.0
 
         mix = bus_v + bus_m + bus_s + bus_a
@@ -552,13 +585,16 @@ class Monteur:
 
     # ---------------------------------------------------------- texte ASS
     def ecrire_ass(self, evts: list[dict]) -> Path:
-        police = self.bible.get("police", "Anton")
-        taille = int(self.bible.get("taille_sous_titres", 134))
+        st_da = self.da["sous_titres"]
+        police = st_da["police"]
+        taille = int(st_da["taille"])
         fichier_police = next((f for f in POLICES.glob("*.ttf")
                                if f.stem.lower().replace("-regular", "").replace("neue", " neue")
                                .replace(" ", "") == police.lower().replace(" ", "")), POLICES / "Anton-Regular.ttf")
         pil = ImageFont.truetype(str(fichier_police), taille)
-        vert = ass_couleur(self.bible.get("couleur_mot_vert", "#39FF14"))
+        blanc = ass_couleur(st_da["couleur_texte"])
+        y = round(H * float(st_da["position"]))
+        anim = st_da["animation"]
         styles, dialogues = [], []
 
         def modele(nom: str) -> tuple[list[str], list[str]]:
@@ -566,20 +602,25 @@ class Monteur:
             return ([l for l in lignes if l.startswith("Style:")], [l for l in lignes if l.startswith("Dialogue:")])
 
         st, _ = modele("sous_titres.ass")
-        styles += [s.replace("{POLICE}", police).replace("{TAILLE}", str(taille)) for s in st]
+        styles += [s.replace("{POLICE}", police).replace("{TAILLE}", str(taille)).replace("&H00FFFFFF", ass_couleur_style(st_da["couleur_texte"]), 1)
+                   for s in st]
         for e in evts:
             mots = [re.sub(r"[.,;:…]+$", "", m).upper() for m in e["mots"]]
             mots = [m for m in mots if m]
             largeur = pil.getlength(" ".join(mots)) * 1.0 + 20
             s = min(1.0, 820 / largeur)
+            vert = ass_couleur(couleur_mot_cle(self.da, e.get("locuteur", "")))
             morceaux = []
             for brut in e["mots"]:
-                morceaux.append("".join(f"{{\\c{vert}}}{x.upper()}{{\\c&HFFFFFF&}}" if v else x.upper()
+                morceaux.append("".join(f"{{\\c{vert}}}{x.upper()}{{\\c{blanc}}}" if v else x.upper()
                                         for x, v in parties_vertes(aff_brut(brut))))
             a, b = round(112 * s), round(100 * s)
+            entree = {"pop": f"\\pos(540,{y})\\fscx{a}\\fscy{a}\\t(0,90,\\fscx{b}\\fscy{b})",
+                      "fondu": f"\\pos(540,{y})\\fscx{b}\\fscy{b}\\fad(120,0)",
+                      "glisse": f"\\move(540,{y + 40},540,{y},0,120)\\fscx{b}\\fscy{b}\\fad(80,0)",
+                      "aucune": f"\\pos(540,{y})\\fscx{b}\\fscy{b}"}.get(anim)
             dialogues.append(f"Dialogue: 1,{ass_temps(e['debut'])},{ass_temps(e['fin'])},SousTitre,,0,0,0,,"
-                             f"{{\\an5\\pos(540,1280)\\fscx{a}\\fscy{a}\\t(0,90,\\fscx{b}\\fscy{b})}}"
-                             + " ".join(morceaux))
+                             f"{{\\an5{entree}}}" + " ".join(morceaux))
         vus = set()
         for i, p in enumerate(self.plans):
             ov = p["overlay"]
@@ -596,7 +637,9 @@ class Monteur:
                 dialogues.append(l.replace("{DEBUT}", ass_temps(d0)).replace("{FIN}", ass_temps(d1))
                                  .replace("{TEXTE}", ov.get("texte", "")))
         st, dl = modele("carte_partie.ass")
-        styles += st
+        hab = self.da["habillage"]
+        styles += [x.replace("Carte,Anton,", f"Carte,{hab['police_titre']},")
+                   .replace("&H00FFFFFF", ass_couleur_style(hab["couleur_titre"]), 1) for x in st]
         c0 = (self.f_fin + self.f_noir) / FPS
         for l in dl:
             dialogues.append(l.replace("{DEBUT}", ass_temps(c0)).replace("{FIN}", ass_temps(self.duree_totale))
@@ -649,7 +692,8 @@ class Monteur:
         data = {
             "histoire": self.dec.get("histoire"), "partie": self.n, "final": str(final),
             "duree_totale": self.duree_totale, "fin_plans": self.fin_plans,
-            "fin": self.dec["fin"],
+            "fin": self.dec["fin"], "da": self.da["nom"],
+            "da_controle": {"rythme": self.da["rythme"], "transitions": self.da["transitions"]},
             "plans": [{**{k: p[k] for k in ("id", "type", "transition_entree", "flashback", "vitesse",
                                             "silence_avant", "camera")},
                        "clip": p.get("clip"), "debut": t["debut"], "fin": t["fin"], "duree": t["fin"] - t["debut"],

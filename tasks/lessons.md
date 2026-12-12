@@ -61,3 +61,5 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 [2026-12-12] | taux 11/13 = 84,6 % affiché « 85 % » en rouge sous un seuil de 85 % | afficher les taux arrondis vers le bas quand on les compare à un seuil
 [2026-12-12] | voix à l'écran Grok : la phrase dure ~5 s alors que le gros plan fait 1,5 s, la réplique suivante (synchro fixe) la chevauche si les plans d'entre-deux sont trop courts | au découpage, prévoir ≥ durée de la réplique (≈ 5 s) de plans avant la réplique suivante
 
+[2026-12-12] | extrait DA : mots whisper recollés avec des espaces → « Ferme -la » dans les sous-titres | garder les espaces d'origine de whisper et concaténer sans séparateur
+[2026-12-12] | prompt de test DA : la lumière du décor de la bible (« golden hour ») contredisait la DA froide | mettre le bloc de DA après le décor, marqué prioritaire sur la lumière du lieu

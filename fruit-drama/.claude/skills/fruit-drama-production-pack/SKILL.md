@@ -1,41 +1,190 @@
 ---
-name: fruit-drama-production-pack
-description: Transformer un script de fruit drama en prompts prêts à coller : images (Nano Banana/Midjourney), vidéo (Veo 3/Kling), voix (ElevenLabs) et plan de montage CapCut.
+name: "fruit-drama-production-pack"
+description: "Transformer une partie de fruit drama en découpage cinéma (decoupage.json, 35-45 plans, 85-95 s) et en prompts Grok Image + Grok Imagine prêts à coller (prompts.md), voix comprises (Grok), dans la direction artistique de la série (da.json). Utilisé par /ecris et /refais."
 ---
 
 # Fruit Drama Production Pack
 
-Entrée : bible + script d'une partie (fruit-drama/series/<titre>/). Sortie : tous les prompts techniques. INTERDIT : dessiner des images ou créer des voix par code (PIL, moviepy pour générer des visuels, gTTS, pyttsx3). AUTORISÉ : l'API Gemini via fruit-drama/pipeline/ (Nano Banana 2.1 + Gemini Omni Flash — Veo 3.1 est arrêté dans l'API Gemini) et l'assemblage ffmpeg.
+## Dans ce projet (prioritaire sur tout le reste de ce fichier)
 
-## Règle d'or
-ENCHAÎNE / COUPE : mêmes personnages qui continuent la même conversation → le clip suivant part de la dernière image du précédent (continuité, pas de pose de fin). Nouveau personnage, moment important ou changement de scène → COUPE : nouvelle image de référence et nouveau cadrage.
-Descriptions visuelles des persos et décors copiées MOT POUR MOT dans chaque prompt. Une action principale par plan.
+Ces adaptations viennent des décisions de l'utilisateur. Là où le texte d'origine (plus bas) dit
+autre chose, c'est cette section qui s'applique. Le reste des règles d'origine reste valable tel quel.
 
-## Étape 0 : fiches de référence
-Si pas encore faites : un prompt « character sheet » par perso (face, fond neutre, éclairage studio, pose neutre + trois-quarts). Rappeler de les générer en premier : toutes les scènes partent d'elles.
+**Entrées** (toutes dans `fruit-drama/series/<histoire>/`) :
+- `bible.json` : personnages (visuel EN copié mot pour mot, `positions` sur la planche, `jeu`,
+  `voix_grok`), décors, règles d'image, arc, parties publiées ;
+- `casting.png` : la planche casting validée (image1 de chaque prompt qui part de la planche) ;
+- `da.json` : la direction artistique de la série (voir le skill `direction-artistique`). Si elle
+  manque : `/da <histoire>` d'abord ;
+- le script de la partie (doc utilisateur, `references/`, ou `episodes/S01E0n/shots.json` pour une
+  partie déjà publiée).
 
-## Étape 1 : 4 sous-agents en parallèle (chacun reçoit bible + script)
-- IMAGE : 1 keyframe/plan en anglais = [style global] + [fiche copiée] + [décor] + [pose] + [expression] + [cadrage] + [éclairage] + "vertical 9:16 composition, no text, no watermark". Variante Midjourney (--ar 9:16 --style raw --v 7 + référence perso). Note Nano Banana (upload référence, « keep the exact same character design »). Jamais 2 cadrages identiques de suite.
-- VIDÉO : Veo 3 (≤ 8 s) = caméra + mouvement + The character says in French: "<réplique>" + voix + ambiance + "no subtitles, no music". Kling/Vidu (5 ou 10 s) sans dialogue + note lip-sync. Décrire l'état final. Négatif : "no deformed hands, no extra limbs, no morphing, no text, consistent character design".
-- VOIX : par réplique → perso, voix ElevenLabs fixe, texte annoté (… / MAJUSCULES), émotion, stabilité 30-40 % émotion / 60-70 % narration. Voix off narrateur si besoin.
-- MONTAGE : plan CapCut seconde par seconde (transitions, ralentis, zooms, sous-titres colorés par perso, musique + silences avant révélations, SFX, carte « Partie X/4 »), total 55-70 s.
+**Sorties** dans `series/<histoire>/P<n>/` :
+1. `decoupage.json` : le contrat du monteur (format plus bas). Les anciens fichiers deviennent
+   `*.ancien` avant d'être remplacés.
+2. `prompts.md` : un bloc par plan dans l'ordre des id, puis une section « Clips voix ». Chaque
+   bloc se copie d'un geste depuis un téléphone : titre court, puis l'image et la vidéo dans deux
+   blocs de code séparés (pas de tableau, pas de texte entre les lignes d'un prompt).
 
-## Étape 2 : contrôle de cohérence (1 sous-agent à froid)
-Reçoit bible + sorties. Vérifie : fiches identiques partout, répliques identiques script/vidéo/voix, durées (Veo ≤ 8 s, Kling ≤ 10 s), cadrages non répétés, total 55-70 s, aucun texte/logo/marque dans l'image, garde-fous. Liste les écarts → corrige tout.
+**Voix : 100 % Grok** (décision de l'utilisateur, remplace l'agent VOIX ElevenLabs et la règle
+« on ne lui fait jamais dire de texte ») :
+- réplique **à l'écran** : elle est écrite dans le prompt vidéo du plan qui la porte, entre
+  guillemets, avec la voix verrouillée du personnage (`voix_grok` de la bible) :
+  `He says in French, <voix>: "…"`. Le monteur garde le son du clip, calé sur l'image ;
+- réplique **hors champ** (narrateur, commentateur, voix sur un plan de réaction ou de dos,
+  flashback) : un **clip voix** Grok `P<n>-Vxx`, dont on ne garde que le son. Dans le découpage :
+  `"hors_champ": true`. Dans prompts.md : section « Clips voix », un prompt par clip (le personnage
+  de face en plan serré, fond neutre du décor, la réplique, la voix, « clear voice, no music »).
+- une réplique Grok dure ~3 à 5 s : prévoir au moins 5 s de plans entre deux répliques natives
+  successives (sinon le son du clip suivant arrive avant la fin de la phrase) ; `verifie_decoupage.py`
+  le contrôle ;
+- `texte` de chaque voix = la réplique exacte, avec **un seul mot en MAJUSCULES** (le mot clé,
+  affiché dans la couleur de la DA) ; `fichier: "voix/P<n>-Vxx.wav"` ; ids des voix dans l'ordre.
 
-## Étape 3 : livraison
-Fichier fruit-drama/series/<titre>/prod-partie-N.md, un bloc par plan :
-PLAN N (durée) — Image / Vidéo Veo 3 / Vidéo Kling / Voix
-Puis plan de montage + checklist : fiches → keyframes → vidéos → voix → montage → étiquette « contenu IA ».
-Ajoute aussi le bloc ```yaml « # fruitpipe:partie » lu par le pipeline (format : fruit-drama/pipeline/README.md), et le bloc « # fruitpipe:bible » dans bible.md s'il manque. Ensuite : `python3 fruitpipe.py estimer <titre> N`.
+**Durées** : une partie fait **85 à 95 s**, **35 à 45 plans**, durée moyenne = `da.rythme.duree_moyenne`
+(± `tolerance`), chaque plan entre 1,5 et 3,5 s (4 s pour le dernier). Ces chiffres remplacent
+« 25 à 35 plans, 60 à 75 s ».
 
-## « Plan N refait »
-Réécrit seulement ce plan : action simplifiée, cadrage plus serré, une émotion, caméra plus lente. 2 variantes.
+**Les 9 types de plans** (`type` dans le JSON ; les 6 d'origine + 3) : `ensemble`,
+`gros_plan_extreme`, `gros_plan`, `insert`, `plongee_pov`, `face_a_face`, `contre_plongee`,
+`plan_moyen`, `par_dessus_epaule`. Jamais deux fois le même d'affilée. Au moins 6 inserts et
+4 gros plans de réaction.
 
-## Skills associés (à appliquer)
-- `fd-shots` : ligne CAMERA variée, ENCHAÎNE/COUPE, rythme.
-- `fd-voice` : caractères, signatures vocales, dialogues remplis, émotion juste, réactions.
-- `fruit-drama-decors-ambiance` : décors fixes, figurants qui réagissent, lumière, sons d'ambiance.
-- `fruit-drama-plans-par-genre` : recettes de plans selon le genre (romance, comédie, drame, thriller, action/bagarre, fantastique, horreur, télé-réalité) + plans de coupe.
-- `fruit-drama-effets-sonores` : ligne Sound: détaillée (ambiance + bruitages + accent), placée dans le temps.
-- `fruit-drama-look-cinema` : bloc look cinéma, palette par décor, très gros plans d'émotion, plans de coupe, « Précédemment » (--precedemment) et transitions flash.
+**Direction artistique** (`da.json`, lue à chaque fois) :
+- `image.bloc_prompt` est collé tel quel dans CHAQUE prompt image, après le rappel de la planche
+  (il remplace le bloc de style de la bible quand les deux existent) ; la palette et la lumière
+  dominante de la DA s'imposent à tous les décors ;
+- mouvements de caméra : uniquement dans `camera.favoris` en priorité, jamais `camera.interdits`
+  (ni dans les prompts vidéo, ni en `camera`/`zoom_punch` dans le JSON) ;
+- transitions : seulement `transitions.autorisees`, selon `transitions.regles` (ex. éclair = changement
+  de lieu), au moins `min_eclairs`, au plus `max_flash_blanc` ;
+- son : pistes de musique prises dans `son.musique`, sons signature de `son.sfx_signature` dans les
+  `sfx` des plans ;
+- `signature` : appliquer chaque élément récurrent (ex. « ouverture » = un plan d'ouverture qui
+  bouge avant la première réplique).
+
+**Format de `decoupage.json`** (lu par `montage/grammaire.py`, ne pas inventer de champ) :
+```json
+{"histoire": "<slug>", "partie": 2,
+ "musique": [{"de": 0.0, "a": 30.0, "piste": "epique"}, {"de": 30.0, "a": null, "piste": "tension"}],
+ "plans": [
+  {"id": "P2-01", "clip": "clips/P2-01.mp4", "duree": 2.2, "type": "ensemble",
+   "personnages": ["pato"], "decor": "terrain", "description": "ce qu'on voit, en français",
+   "camera": "auto", "transition_entree": "coupe",
+   "depart": "planche", "voix": [], "sfx": [{"categorie": "crowd", "debut_dans_plan": 0.0, "gain_db": -6}]},
+  {"id": "P2-02", "clip": "clips/P2-02.mp4", "duree": 1.5, "type": "gros_plan",
+   "personnages": ["celeri"], "decor": "terrain", "depart": "maitre SC1",
+   "voix": [{"fichier": "voix/P2-V01.wav", "locuteur": "celeri",
+             "texte": "Le TALENT gagne des matchs, gamin."}]},
+  {"id": "P2-03", "clip": "clips/P2-01.mp4", "in": 2.4, "duree": 2.0, "type": "insert",
+   "zoom_punch": {"echelle": 1.5, "centre": [0.5, 0.45]}, "personnages": [],
+   "voix": [{"fichier": "voix/P2-V02.wav", "locuteur": "commentateur", "hors_champ": true,
+             "texte": "Et il TOMBE !"}]}
+ ]}
+```
+Champs optionnels connus : `in`, `out`, `camera` (auto / push_in / fixe), `transition_entree`
+(coupe / eclair / flash_blanc), `zoom_punch`, `vitesse`, `flashback`, `silence_avant`, `overlay`
+(`{"modele": "score"|"notification"|"horloge", …}`), `sfx` (catégorie = dossier de la banque de sons, `debut_dans_plan`, `gain_db`), et dans une voix `debut_dans_plan`, `echo`, `hors_champ`.
+`depart` et `decor` sont lus par prompts.md et ignorés du monteur. Un plan qui réutilise le clip
+d'un autre plan met le chemin de cet autre clip (`clips/P2-01.mp4`) : `/range` n'attend alors pas
+de clip pour lui.
+
+**Vérification obligatoire avant de livrer** :
+```bash
+cd fruit-drama && python3 montage/verifie_decoupage.py <histoire> P<n>
+```
+Zéro erreur exigée (types, durées, comptes, transitions et rythme de la DA, règle bouche, temps
+entre répliques natives). Le sous-agent de contrôle (étape 3) lit aussi ce rapport.
+
+## Règle d'or 3 : la bouche, les plans maîtres, un clip pour plusieurs plans
+
+1. **Règle bouche.** Une bouche visible dit au plus 4 à 5 mots (1,5 s) dans un même plan. Une
+   réplique plus longue continue hors champ (L-cut) sur un plan de réaction, un insert ou un plan
+   de dos : le plan suivant ne montre pas la bouche du locuteur. Dans le JSON, la voix reste sur le
+   plan où elle commence ; le monteur laisse le son courir sur les plans suivants.
+2. **Plans maîtres.** Pour chaque scène (SC1, SC2… = un lieu continu), on génère et on valide
+   d'abord un plan large (l'image maître), puis les gros plans de la scène sont faits en
+   modifiant cette image dans Grok (« same scene, same lighting, closer on … »). Dans prompts.md,
+   chaque plan dit d'où il part : **« Part de : planche casting »** ou **« Part de : image maître
+   SCn (plan P<n>-xx) »**, et l'ordre de génération conseillé liste les images maîtres en premier.
+3. **Un clip, plusieurs plans.** Un même clip Grok de 6 s peut servir 2 ou 3 plans : même `clip`,
+   `in`/`out` différents, et un `zoom_punch` pour changer de valeur de plan. On l'indique dans le
+   bloc du plan (« même clip que P<n>-xx, 2,4 → 4,4 s, zoom 1,5 ») et on ne fait pas de prompt
+   pour lui.
+
+---
+
+# Règles d'origine du skill (inchangées)
+
+
+Tu prends la bible et le script d'une partie (sortie du skill `fruit-drama-showrunner`). Tu produis le découpage plan par plan et tous les prompts que l'utilisateur colle dans ses outils. Tu ne génères JAMAIS d'image, de voix ou de vidéo par code (PIL, TTS) : le résultat est toujours mauvais. Seul l'assemblage final peut être scripté (le script de montage du projet de l'utilisateur), à partir des clips et voix qu'il a générés.
+
+Outils de l'utilisateur : Grok Image (images de départ), Grok Imagine (animation), ElevenLabs v3 (voix), CapCut ou le script de montage de son projet (assemblage). Grok ne donne pas la HD : on upscale au montage et on exporte en 1080x1920. S'il utilise Veo 3 ou Kling, garde la même structure de prompt vidéo.
+
+## Règle d'or 1 : la cohérence
+- Si la série n'a pas encore de PLANCHE CASTING validée, écris d'abord ce prompt (tous les personnages en une image 16:9, plein pied, fond gris anthracite, contour doré, no text, no brand logo) et fais-la valider avant tout plan.
+- La planche validée est jointe en image1 de chaque prompt image. On nomme les personnages par leur position sur la planche (« PATO BEFORE, 1st from the left »).
+- Les descriptions visuelles de la bible sont copiées mot pour mot. Aucune variation de tenue sans raison dans le scénario. Les EXPRESSIONS ne sont jamais dans les fiches fixes, seulement dans le plan. Une seule action principale par plan.
+- Le prompt vidéo décrit ce qu'on VOIT sur l'image validée, pas ce qui était prévu.
+
+## Règle d'or 2 : la grammaire des séries virales
+Analysée sur une série qui cartonne : un plan toutes les ~2 s, jamais un plan fixe de plus de 3 s, caméra toujours en mouvement, transitions éclair pour changer de lieu ou de personnage.
+
+6 types de plans à faire tourner (jamais deux fois le même d'affilée) :
+1. **Ensemble / establishing** : le décor en entier, pour situer.
+2. **Gros plan extrême** sur les yeux ou la bouche.
+3. **Insert d'objet** : main, téléphone, cadenas, ballon, poignée de main, billets.
+4. **Plongée / POV** : caméra de surveillance, mirador, tribune, vue du dessus.
+5. **Face-à-face en profil**, nez à nez, pour les confrontations.
+6. **Contre-plongée héroïque** pour les entrées et les transformations.
+
+Mouvements de caméra : slow push-in, low angle dolly, rack focus, over-the-shoulder, handheld, crash zoom, orbit lent, whip pan (pour les transitions).
+
+## Étape 1 : découpage (toi)
+Chaque beat de ~6 s du script devient 2 ou 3 plans de 2-3 s : celui qui parle, la réaction de celui qui reçoit, et si possible un insert. Total : 25 à 35 plans par partie, 60 à 75 s.
+
+Tableau : n° | durée | type de plan (1 à 6) | mouvement de caméra | transition d'entrée (coupe sèche / éclair) | personnage(s) | réplique ou morceau de réplique | son.
+Prévois une transition éclair à chaque changement de lieu et sur 2 ou 3 révélations. Le plan 1 est un hook visuel fort. Le dernier plan coupe au pic de tension.
+
+Livre aussi le découpage en JSON (`[{"plan":1,"in":0.0,"out":2.2,"type":"gros_plan","transition":"eclair","clip":"P1_C01.mp4","voix":"P1_V01.mp3","sous_titre":"T'ES QU'UN GROS PORC","mot_vert":"PORC"}]`) pour le script de montage.
+
+## Étape 2 : quatre sous-agents en parallèle
+Lance en même temps, avec l'outil Agent, 4 sous-agents. Chacun reçoit la bible, la planche casting (positions) et le découpage.
+
+**Agent IMAGE (Grok Image, 9:16)** : un prompt par plan. Ordre : « Create one single vertical 9:16 image, no comment. image1 = the CASTING SHEET. Use only [personnages + position]. Keep each character exactly as on the sheet. » + bloc de style de la bible + SHOT (type de plan, angle, cadrage, action, expression faciale précise, décor fixe, lumière) + « Nobody looks at the camera. No text, no letters, no numbers, no brand logos. » Les textes à l'écran (notifications, noms, scores) sont TOUJOURS ajoutés au montage, jamais générés. Jamais deux plans d'affilée avec le même cadrage.
+
+**Agent VIDÉO (Grok Imagine, 3 à 6 s)** : un prompt par plan, MINUTÉ (« 0–2 s : … 2–4 s : … »). Mouvement de caméra + action + mouvements de lèvres décrits (« fast sharp mouth movements », « slow soft mouth movements ») SANS les répliques, puis « no speech audio, only [ambiance] », puis la ligne de jeu d'acteur du personnage, puis « No text, no subtitles, no new objects or characters appear, no deformed hands, no extra limbs, no morphing. » Décris l'état final du plan pour faciliter l'enchаînement. Grok rate les voix françaises : on ne lui fait jamais dire de texte.
+
+**Agent VOIX (ElevenLabs v3)** : une ligne par réplique : personnage, texte à coller avec les tags d'émotion v3 (`[furious]`, `[whispers]`, `[mocking]`, `[sad]`, `[laughs]`, `[pause]`…), nom du fichier (P1_V01.mp3). Une voix fixe par personnage pour toute la série (âge, timbre, débit), stabilité 30 à 40 % pour l'émotion. Le commentateur sportif ou le narrateur a sa propre voix.
+
+**Agent MONTAGE** : plan seconde par seconde : ordre des plans, in/out, transitions (coupe sèche par défaut, éclair whip pan de 0,2-0,4 s avec whoosh sur les changements de lieu, flash blanc pour une révélation, noir en fin), speed ramps et ralentis, sous-titres karaoké 1 à 3 mots en majuscules blanches grasses à contour noir, mot clé en vert, aux deux tiers de la hauteur, musique à -18 dB sous les voix, silence d'une demi-seconde avant chaque révélation, effets sonores (battement de cœur, notification, boom), carte « PARTIE N » sur le dernier plan, upscale et export 1080x1920.
+
+## Étape 3 : contrôle (1 sous-agent à froid)
+Il reçoit seulement la bible et les sorties. Il vérifie :
+- durée moyenne des plans de 3 s maximum, jamais deux plans du même type d'affilée
+- au moins 3 inserts et 2 gros plans de réaction par partie
+- hook visuel dans les 2 premières secondes, cliffhanger sur le dernier plan
+- descriptions copiées à l'identique, positions de la planche correctes
+- répliques identiques entre script, voix et sous-titres ; aucune réplique dans les prompts vidéo
+- aucun texte, logo, marque ou vrai club demandé dans les images
+- durée totale entre 60 et 75 s
+- les garde-fous du showrunner sont respectés
+Il liste chaque écart. Corrige-les tous avant de livrer.
+
+## Étape 4 : livraison
+1. Le tableau de découpage + le JSON.
+2. Un bloc par plan, facile à copier :
+
+PLAN N (durée, type)
+- Image : …
+- Vidéo : …
+- Voix : …
+
+3. Le plan de montage.
+4. La checklist : planche casting validée → images (3-4 versions, garder la meilleure, vérifier visages, mains, texte) → vidéos (2 versions) → voix → montage → contrôle son coupé → étiquette « contenu IA » cochée.
+
+## Commande « Plan N refait »
+Si un plan a mal rendu, réécris seulement ce plan : action simplifiée, cadrage plus serré, une seule émotion, mouvement de caméra plus lent. Donne 2 variantes.
+
+## Commande « Retour image »
+Quand l'utilisateur envoie une image ou un clip généré : compare-le à la planche (visage, couleur de peau, coupe, tenue), vérifie les mains et l'absence de texte ou de logo. Dis clairement « on garde » ou « on refait », et si on garde, réécris le prompt vidéo pour qu'il colle exactement à l'image obtenue.

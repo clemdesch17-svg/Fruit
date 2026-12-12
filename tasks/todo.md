@@ -79,4 +79,15 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] controle_episode.py : tableau des taux, 🔴 < 85 % avec mots en cause (cas rouge testé : P2-05 v1 84 %)
 - [x] voix_elevenlabs.py, faux_elevenlabs.py, _test-range supprimés ; README, skills range/montage/controle, /range à jour
 - [x] Test series/_test-grok/P2 (9 vrais clips Grok P2, noms aléatoires, 1 zip, 1 clip voix, 2 versions, 5 plans qui réutilisent un clip) : /range COMPLET, /monte OK, captures + réécoute whisper OK
-- [ ] Reprendre ensuite : skills showrunner/production-pack (voix Grok), /serie /ecris /refais, test /refais P2
+- [x] Reprendre ensuite : skills showrunner/production-pack (voix Grok), /serie /ecris /refais (fait dans la section DA)
+
+## Direction artistique par série (demande 2026-12-12)
+- [x] montage/da.py : schéma da.json (image, etalonnage, camera, rythme, transitions, sous_titres, son, habillage, signature), défauts = grammaire de base, prompt d'image de test (--prompt-test)
+- [x] /monte : étalonnage avant l'agrandissement, sous-titres (police, taille, couleurs, position, animation), musique et niveaux, carte de fin, sons signature, caméra interdite ; grammaire : transitions hors DA = erreur, rythme de la DA
+- [x] /controle : rythme et éclairs selon la DA
+- [x] montage/extrait_da.py : extrait de ~10 s monté sur de vrais clips de la série (réplique Grok native, insert zoom, éclair, flash, carte)
+- [x] montage/verifie_decoupage.py : contrôle du découpage avant tournage (testé sur _test-grok P2 : erreurs attendues listées)
+- [x] joue-comme-une-patate : bible.json, casting.png, da.json « foot dramatique » ; propositions A foot / B thriller froid : extraits rendus, comparaison regardée (saturation 175 vs 121, carte or « PARTIE 1 » vs rouge « ÉPISODE 1 », mot clé vert vs jaune)
+- [x] skills : fruit-drama-production-pack et fruit-drama-showrunner (versions Grok de l'utilisateur + section « Dans ce projet » + Règle d'or 3), direction-artistique ; commandes /da /serie /ecris /refais ; README
+- [ ] À confirmer par l'utilisateur : couleur or #FFD24A de « PARTIE N », battement de cœur avant les révélations
+- [ ] /refais joue-comme-une-patate P2 — attendre la demande de l'utilisateur

@@ -11,9 +11,9 @@ Vidéo : `export/P2_final.mp4` · 30.4 s · 13 plans · planche : `export/P2_pla
 | ❌ | Durée totale | 30.4 s (visée 85–95 s) |
 | ❌ | Au moins 6 inserts | 3 |
 | ❌ | Au moins 4 gros plans de réaction | 3 (gros_plan + gros_plan_extreme) |
-| ❌ | Au moins 3 transitions éclair | 0 |
+| ❌ | Au moins 3 transitions éclair (DA) | 0 |
 | ❌ | Règle bouche : pas plus de 1.5 s de voix sur le gros plan du locuteur | 2 plan(s) |
-| ✅ | Durée moyenne des plans | 2.20 s (visée 2.0–2.5 s), 13 plans |
+| ✅ | Durée moyenne des plans (rythme de la DA) | 2.20 s (visée 2.0–2.5 s, DA « par défaut »), 13 plans |
 | ✅ | Durée maximale des plans | max 3.00 s |
 | ✅ | Pas deux types identiques à la suite | 0 répétition(s) |
 | ✅ | Pas de silence non voulu de plus de 0.6 s | 0 trouvé(s) |

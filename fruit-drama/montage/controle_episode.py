@@ -79,8 +79,13 @@ def controler(histoire: str, partie: str) -> int:
            f"{abs(d - sum(DUREE_EPISODE) / 2):.0f} s de plans"])
     durees = [p["duree"] for p in plans]
     moy = sum(durees) / len(durees)
-    verif(MOYENNE_MIN <= moy <= MOYENNE_MAX, "Durée moyenne des plans",
-          f"{moy:.2f} s (visée {MOYENNE_MIN}–{MOYENNE_MAX} s), {len(plans)} plans")
+    da = tl.get("da_controle") or {}
+    lo, hi = MOYENNE_MIN, MOYENNE_MAX
+    if da.get("rythme"):
+        c, tol = float(da["rythme"]["duree_moyenne"]), float(da["rythme"]["tolerance"])
+        lo, hi = round(c - tol, 2), round(c + tol, 2)
+    verif(lo <= moy <= hi, "Durée moyenne des plans (rythme de la DA)",
+          f"{moy:.2f} s (visée {lo}–{hi} s, DA « {tl.get('da', 'par défaut')} »), {len(plans)} plans")
     trop = [f"**{p['id']}** — {p['duree']:.2f} s → couper en deux plans de types différents"
             for i, p in enumerate(plans)
             if p["duree"] > (DUREE_MAX_FINAL if i == len(plans) - 1 else DUREE_MAX) + 0.01]
@@ -94,13 +99,20 @@ def controler(histoire: str, partie: str) -> int:
     ins = nb.get("insert", 0)
     rea = nb.get("gros_plan", 0) + nb.get("gros_plan_extreme", 0)
     ecl = sum(p["transition_entree"] == "eclair" for p in plans)
+    flashs = sum(p["transition_entree"] == "flash_blanc" for p in plans)
+    tr = da.get("transitions") or {}
+    min_ecl = int(tr.get("min_eclairs", MIN_ECLAIRS)) if "eclair" in tr.get("autorisees", ["eclair"]) else 0
+    max_flash = tr.get("max_flash_blanc")
     verif(ins >= MIN_INSERTS, f"Au moins {MIN_INSERTS} inserts", f"{ins}",
           [] if ins >= MIN_INSERTS else [f"**découpage** — ajouter {MIN_INSERTS - ins} insert(s)"])
     verif(rea >= MIN_REACTIONS, f"Au moins {MIN_REACTIONS} gros plans de réaction",
           f"{rea} (gros_plan + gros_plan_extreme)",
           [] if rea >= MIN_REACTIONS else [f"**découpage** — ajouter {MIN_REACTIONS - rea} gros plan(s) de réaction"])
-    verif(ecl >= MIN_ECLAIRS, f"Au moins {MIN_ECLAIRS} transitions éclair", f"{ecl}",
-          [] if ecl >= MIN_ECLAIRS else [f"**découpage** — passer {MIN_ECLAIRS - ecl} changement(s) de lieu en « eclair »"])
+    verif(ecl >= min_ecl, f"Au moins {min_ecl} transitions éclair (DA)", f"{ecl}",
+          [] if ecl >= min_ecl else [f"**découpage** — passer {min_ecl - ecl} changement(s) de lieu en « eclair »"])
+    if max_flash is not None:
+        verif(flashs <= int(max_flash), f"Au plus {max_flash} flash blanc (DA)", f"{flashs}",
+              [] if flashs <= int(max_flash) else ["**découpage** — garder le flash blanc pour les plus grosses révélations"])
 
     # 3. silences non voulus (hors noir + carte de fin, hors silences marqués silence_avant)
     voulus = [(v["debut"] - v["silence_avant"] - 0.3, v["debut"] + 0.2)

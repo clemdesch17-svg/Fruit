@@ -47,12 +47,13 @@ def charger(chemin: Path) -> dict:
     d["fin"].setdefault("carte", 1.2)
     d["fin"].setdefault("sfx", "boom")
     d.setdefault("musique", [])
-    d.setdefault("titre_carte", f"PARTIE {d.get('partie', '')}".strip())
     return d
 
 
-def valider(d: dict) -> Verdict:
+def valider(d: dict, da: dict | None = None) -> Verdict:
+    """da = direction artistique de la série (transitions autorisées, rythme visé)."""
     v = Verdict()
+    autorisees = set(da["transitions"]["autorisees"]) if da else set(TRANSITIONS) - {"noir"}
     plans = d["plans"]
     if not plans:
         v.err("découpage", "aucun plan")
@@ -71,6 +72,9 @@ def valider(d: dict) -> Verdict:
         elif p["transition_entree"] == "noir":
             v.err(pid, "transition « noir » interdite en cours d'épisode (le noir est réservé à la fin)",
                   "mettre « coupe », « eclair » ou « flash_blanc »")
+        elif p["transition_entree"] not in autorisees | {"coupe"}:
+            v.err(pid, f"transition « {p['transition_entree']} » exclue par la DA de la série",
+                  f"une de : {', '.join(sorted(autorisees | {'coupe'}))}")
         if i == 0 and p["transition_entree"] != "coupe":
             v.err(pid, "le premier plan doit démarrer sur l'action (transition « coupe »)")
         if p["camera"] not in CAMERAS:
@@ -115,8 +119,12 @@ def valider(d: dict) -> Verdict:
                              f"({duree} × {p['vitesse']}) : le out utilisé sera {attendu:.2f}")
     durees = [p.get("duree") or 0 for p in plans]
     moy = sum(durees) / len(durees)
-    if not (MOYENNE_MIN <= moy <= MOYENNE_MAX):
-        v.avert("découpage", f"durée moyenne des plans {moy:.2f} s (visée {MOYENNE_MIN}–{MOYENNE_MAX} s)")
+    lo, hi = MOYENNE_MIN, MOYENNE_MAX
+    if da:
+        cible, tol = float(da["rythme"]["duree_moyenne"]), float(da["rythme"]["tolerance"])
+        lo, hi = cible - tol, cible + tol
+    if not (lo <= moy <= hi):
+        v.avert("découpage", f"durée moyenne des plans {moy:.2f} s (visée {lo:.2f}–{hi:.2f} s)")
     return v
 
 

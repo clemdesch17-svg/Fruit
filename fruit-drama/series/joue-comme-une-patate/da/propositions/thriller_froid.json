@@ -1,0 +1,76 @@
+{
+ "nom": "thriller froid (essai)",
+ "image": {
+  "style": "semi-realistic dark 3D animated movie",
+  "palette": [
+   "teal",
+   "steel grey",
+   "sodium orange"
+  ],
+  "lumiere": "cold moonlight and harsh sodium streetlights, heavy shadows"
+ },
+ "etalonnage": {
+  "contraste": 1.18,
+  "saturation": 0.72,
+  "gamma": 0.95,
+  "ombres": {
+   "r": -0.06,
+   "g": 0.02,
+   "b": 0.12
+  },
+  "hautes_lumieres": {
+   "r": -0.02,
+   "g": 0.04,
+   "b": 0.06
+  },
+  "grain": 6,
+  "vignette": true
+ },
+ "camera": {
+  "favoris": [
+   "plans fixes tendus",
+   "rack focus"
+  ],
+  "interdits": [
+   "push_in",
+   "zoom_punch"
+  ]
+ },
+ "rythme": {
+  "duree_moyenne": 2.0,
+  "tolerance": 0.25
+ },
+ "transitions": {
+  "autorisees": [
+   "coupe"
+  ],
+  "min_eclairs": 0
+ },
+ "sous_titres": {
+  "police": "Bebas Neue",
+  "taille": 150,
+  "couleur_mot_cle": "#FFD000",
+  "position": 0.72,
+  "animation": "glisse"
+ },
+ "son": {
+  "musique": [
+   "tension"
+  ],
+  "musique_par_defaut": "tension",
+  "ambiance_db": -8
+ },
+ "habillage": {
+  "carte_fin": "ÉPISODE {n}",
+  "couleur_titre": "#E02020",
+  "police_titre": "Bebas Neue"
+ },
+ "signature": [
+  {
+   "type": "son",
+   "quand": "silence_avant",
+   "sfx": "impact",
+   "gain_db": -4
+  }
+ ]
+}

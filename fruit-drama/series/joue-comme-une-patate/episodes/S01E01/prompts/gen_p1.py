@@ -32,7 +32,7 @@ clips=[
 ("C03","M. Golden : la chose qui tombe",["MR_GOLDEN","MAMAN"],TRIBUNE,
  "medium shot: Mr Golden sitting in the stand, turning to Maman Patate sitting next to him, smug, lips slightly parted; Maman Patate looks at the pitch, worried, no smile, mouth closed.",
  "a slow push-in on Mr Golden","Mr Golden turns to her with a smug smile; Maman Patate keeps her mouth closed.",
- ("MR_GOLDEN","C'est votre fils, ce truc qui se roule dans la boue ? Quelle honte, franchement.","disdainful, slow, loud and clear")),
+ ("MR_GOLDEN","C'est votre fils, ce truc qui se roule par terre ? Quelle honte, franchement.","disdainful, slow, loud and clear")),
 ("C04","Maman : il s'appelle Pato",["MAMAN","MR_GOLDEN"],TRIBUNE,
  "close-up of Maman Patate turning to Mr Golden, hurt but proud, her scarf held at her chest, lips slightly parted; Mr Golden blurred next to her, mouth closed.",
  "a slow push-in on her face","Maman Patate looks at him, hurt but proud, hands on her scarf at chest level; Mr Golden keeps his mouth closed.",

@@ -54,7 +54,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Golden turns to her with a smug smile; Maman Patate keeps her mouth closed.
 Only MR GOLDEN speaks (the big red apple man in the cream-white suit). Maman Patate keeps her mouth closed.
 MR GOLDEN's voice: deep, rich, contemptuous man of 55, disdainful, slow, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. MR GOLDEN speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, MR GOLDEN says once, in French: "C'est votre fils, ce truc qui se roule dans la boue ? Quelle honte, franchement."
+At the very first frame, MR GOLDEN says once, in French: "C'est votre fils, ce truc qui se roule par terre ? Quelle honte, franchement."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

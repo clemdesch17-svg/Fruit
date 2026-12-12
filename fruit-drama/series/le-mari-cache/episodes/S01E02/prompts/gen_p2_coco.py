@@ -63,7 +63,7 @@ clips=[
  "a slow push-in on Coco","Coco straightens Pino's collar for him with a subtle half-smile; Pino sweats, frozen.",
  ("COCO","on the left, the coconut man in the cream-white suit","Toi, tu dois être le cavalier. Profite bien du buffet... c'est ton dernier repas gratuit.","calm, ice cold, subtle half-smile")),
 ("C09","Coco au micro",["COCO_AFTER"],SCENE,
- "medium close-up: Coco on stage at the microphone, in the spotlight, looking down at someone in the crowd, calm and cold, his face and mouth clearly visible.",
+ "medium close-up: Coco on stage at the microphone (the microphone is low, below his chin, never covering his mouth), in the spotlight, looking down at someone in the crowd, calm and cold, his face and mouth clearly visible.",
  "a very slow push-in on his face","Coco holds the microphone stand and looks at Fraisia in the crowd, calm, never smiles.",
  ("COCO","the coconut man in the cream-white suit","Ce matin, ma femme m'a appelé gros tas. Ce soir... je suis son patron.","calm, cold, every word weighs")),
 ("C09b","Promotion annulée",["PRUNEAU"],SCENE,

@@ -146,10 +146,10 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a quick push-in on Fraisia. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Fraisia bounces with excitement and points at the laptop; Pino keeps his mouth closed.
+Action: Fraisia, seated on the sofa, claps her hands with excitement, looking at Pino; her hands stay at chest level, never near her mouth; Pino keeps his mouth closed.
 Only FRAISIA speaks (the strawberry woman in the ivory blazer). Pino keeps his mouth closed.
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, excited, greedy, loud, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
-At the very first frame, FRAISIA says once, in French: "C'est midi ! Vas-y, clique ! Ce soir, on dort dans une villa, mon chéri !"
+At the very first frame, FRAISIA says once, in French: "Il est midi, mon chéri ! Ce soir, on dort dans une villa avec piscine !"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

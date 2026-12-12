@@ -8,3 +8,4 @@
 | C05 | 0-5.6 | OK, texte exact, colère nette, pose le téléphone face cachée. Fond -35 dB. |
 | C06 | 0-6.0 | OK (« en a mis » un peu mâché, lisible avec sous-titre). Golden déçu derrière, très bon. Trophée en forme de Coupe du monde (accepté). Fond -24.9 dB → débruiteur. |
 | C07 | 0-5.6 | OK (« matchs » un peu « mâches », passe avec sous-titre). Pato jongle derrière, ballon cohérent. Fond -24 dB → débruiteur. |
+| C08 | 0-5.5 | OK, texte exact, Maman épuisée/inquiète, Pato « après » fait ses pompes. Fond -35.7 dB. |

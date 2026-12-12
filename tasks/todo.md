@@ -71,3 +71,12 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] Test : faux inbox (5 clips noms aléatoires, 3 voix, 1 zip) → planche de vérification montrée
 - [x] Banques de sons remplies : 42 sons CC0 Freesound (assets/CREDITS_sons.csv)
 - [ ] Clé ElevenLabs (formulaire sécurisé) + voice_id par personnage dans series/joue-comme-une-patate/bible.json → générer P3 (24 voix, 1 037 caractères)
+
+## Voix Grok seulement (changement utilisateur 2026-12-12) — plus d'ElevenLabs
+- [x] alignement.py : transcrire/apparier réutilisables, « taux » = mots exacts reconnus (chiffres → lettres, pluriels muets ignorés), mots non reconnus listés ; ElevenLabs retiré
+- [x] range_episode.py : clips écoutés (whisper, cache) → ancrés sur le plan de leur réplique ou « clip voix » hors champ (quel que soit le nom) ; muets par date ; versions départagées par le taux ; voix.json ; bilan avec taux (🔴 < 85 %)
+- [x] monte_episode.py : voix à l'écran = son entier du clip calé sur l'image (mesuré : 1 ms) + L-cut ; hors champ = voix nettoyée ; ambiance -12 dB sous la musique (mesuré -13 à -15 dB RMS) ; flashbacks muets
+- [x] controle_episode.py : tableau des taux, 🔴 < 85 % avec mots en cause (cas rouge testé : P2-05 v1 84 %)
+- [x] voix_elevenlabs.py, faux_elevenlabs.py, _test-range supprimés ; README, skills range/montage/controle, /range à jour
+- [x] Test series/_test-grok/P2 (9 vrais clips Grok P2, noms aléatoires, 1 zip, 1 clip voix, 2 versions, 5 plans qui réutilisent un clip) : /range COMPLET, /monte OK, captures + réécoute whisper OK
+- [ ] Reprendre ensuite : skills showrunner/production-pack (voix Grok), /serie /ecris /refais, test /refais P2

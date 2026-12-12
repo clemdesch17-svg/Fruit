@@ -28,9 +28,11 @@ from commun import (AVANCE_VOIX, ECLAIR_DEMI, ECLAIR_IMAGES, ECLAIR_POST, FINAL_
                     MUSIQUE, MUSIQUE_REMONTEE_DB, MUSIQUE_SOUS_VOIX_DB, POLICES, PUSH_IN,
                     SEUIL_IMMOBILE, SERIES, SFX, SILENCE_MAX_REPLIQUES, SR, VOIX_LUFS, W, courbe_mouvement, duree_media,
                     ecrire_wav, ffmpeg_vers_x264, gain_db, lire_audio, lire_images, mesure_lufs,
-                    mot_est_vert, parties_vertes, run, tirer_fichier)
+                    parties_vertes, run, tirer_fichier)
 from grammaire import charger, ligne_de_temps, valider  # noqa: E402
 
+AMBIANCE_SOUS_MUSIQUE_DB = -12.0      # son d'ambiance des clips Grok, sous la musique
+AMBIANCE_REMONTEE_MAX_DB = 24.0       # ambiance très calme : remontée plafonnée (souffle)
 SFX_GAIN_DEFAUT = {"whoosh": -8.0, "boom": -2.0, "heartbeat": -6.0, "crowd": -10.0,
                    "impact": -4.0, "notification": -6.0}
 
@@ -90,6 +92,7 @@ class Monteur:
             self.log("Erreurs de grammaire ignorées (--forcer) :\n" + texte)
 
         self.plans = self.dec["plans"]
+        self.resoudre_voix()
         self.tl = ligne_de_temps(self.dec)
         self.fin_plans = self.tl[-1]["fin"]
         self.f_fin = self.tl[-1]["f1"]
@@ -108,6 +111,37 @@ class Monteur:
         final = self.assembler(ass, mix)
         self.ecrire_timeline(voix, evts, final)
         return final
+
+    # ------------------------------------------------------------ voix Grok
+    def resoudre_voix(self):
+        """Source de chaque réplique d'après voix.json (écrit par /range) :
+        - « clip » et c'est le clip du plan → voix native : son du clip calé sur l'image ;
+        - « clip » d'un autre plan → la phrase est découpée dans ce clip et posée hors champ ;
+        - « voix » → voix/<id>.wav (clip voix nettoyé) posée comme une voix normale ;
+        - absente de voix.json → le "fichier" du découpage (s'il existe)."""
+        f = self.dossier / "voix.json"
+        self.sources = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        (self.build / "voix_natives").mkdir(exist_ok=True)
+        for p in self.plans:
+            for v in p["voix"]:
+                v["_id"] = v.get("id") or Path(v["fichier"]).stem
+                src = self.sources.get(v["_id"])
+                v["_src"], v["_fichier"], v["_native"] = src, v["fichier"], None
+                if not src:
+                    continue
+                if src["source"] == "clip" and Path(src["clip"]) == Path(p.get("clip") or ""):
+                    v["_native"] = src
+                elif src["source"] == "clip":
+                    dest = self.build / "voix_natives" / f"{v['_id']}_hors_champ.wav"
+                    a = max(0.0, src["debut"] - 0.12)
+                    run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{src['fin'] + 0.25 - a:.3f}",
+                         "-i", str(self.chemin(src["clip"])), "-vn", "-ar", str(SR), "-ac", "1", str(dest)])
+                    v["_fichier"] = str(dest.relative_to(self.dossier))
+                else:
+                    v["_fichier"] = src["fichier"]
+
+    def native(self, p: dict) -> dict | None:
+        return next((v for v in p["voix"] if v.get("_native")), None)
 
     # ------------------------------------------------------------ analyse
     def analyser_clips(self):
@@ -130,8 +164,15 @@ class Monteur:
             L = N / FPS * v
             courbe, pas = courbe_mouvement(clip)
             lo, hi = JETER_DEBUT, D - JETER_FIN
-            if p["in"] is not None:
+            nat = self.native(p)
+            if nat and p["in"] is None:          # voix à l'écran : l'image démarre juste avant la phrase
+                t_in = max(0.0, nat["_native"]["debut"] - AVANCE_VOIX)
+            elif p["in"] is not None:
                 t_in = float(p["in"])
+                if nat and t_in > nat["_native"]["debut"] - 0.05:
+                    self.avert(p["id"], f"in = {t_in:.2f} s coupe le début de la réplique {nat['_id']} "
+                                        f"(elle commence à {nat['_native']['debut']:.2f} s dans le clip)",
+                               "mettre in à null")
             elif p["voix"]:
                 t_in = lo
             else:  # plan sans voix : la portion où ça bouge le plus
@@ -253,12 +294,42 @@ class Monteur:
             t0 = self.tl[i]["debut"]
             prec_parle = i > 0 and bool(self.plans[i - 1]["voix"])
             for k, v in enumerate(p["voix"]):
-                f = self.chemin(v["fichier"])
-                rec = {"plan": p["id"], "fichier": v["fichier"], "locuteur": v.get("locuteur", ""),
+                src = v["_src"] or {}
+                rec = {"plan": p["id"], "id": v["_id"], "fichier": v["_fichier"], "locuteur": v.get("locuteur", ""),
                        "texte": v["texte"], "echo": bool(v["echo"]),
+                       "source": ("son du clip (à l'écran)" if v["_native"] else
+                                  f"clip voix {src.get('origine', '')}".strip() if src else "fichier du découpage"),
+                       "taux_range": src.get("taux"),
                        "silence_avant": float(p["silence_avant"]) if k == 0 else 0.0}
+                dec = self.journal["decisions"][p["id"]]
+                if v["_native"] and not dec["manquant"]:
+                    # son du clip entier du plan, calé sur l'image, prolongé après la coupe jusqu'à la
+                    # fin de la phrase (L-cut) : pas de fichier voix
+                    nat = v["_native"]
+                    clip = self.chemin(p["clip"])
+                    a = dec["in"]
+                    b = min(dec["duree_clip"], max(dec["out"], nat["fin"] + 0.25))
+                    dest = self.build / "voix_natives" / f"{v['_id']}.wav"
+                    run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(clip),
+                         "-vn", "-af", "afade=t=out:st={:.3f}:d=0.05".format(max(0, b - a - 0.05)),
+                         "-ar", str(SR), "-ac", "1", str(dest)])
+                    if abs(float(p["vitesse"]) - 1) > 1e-3:
+                        self.avert(p["id"], f"voix à l'écran {v['_id']} sur un plan à vitesse {p['vitesse']} : "
+                                            f"le son reste à vitesse normale (désynchro)", "vitesse 1.0")
+                    parole = (t0 + nat["debut"] - a, t0 + nat["fin"] - a)
+                    if parole[0] < fin_prec - 0.01:
+                        self.avert(p["id"], f"la réplique {v['_id']} (à l'écran, synchro fixe) chevauche la "
+                                            f"précédente de {fin_prec - parole[0]:.2f} s",
+                                   "raccourcir les plans d'avant ou couper la réplique précédente plus tôt")
+                    rec.update({"fichier": str(dest.relative_to(self.dossier)), "debut": round(t0, 3),
+                                "fin": round(t0 + b - a, 3), "duree": round(b - a, 3),
+                                "parole": [round(parole[0], 3), round(parole[1], 3)]})
+                    fin_prec, plan_prec = parole[1], i
+                    placees.append(rec)
+                    continue
+                f = self.chemin(v["_fichier"])
                 if not f.exists():
-                    self.journal["manquants"].append(f"voix {v['fichier']} ({p['id']})")
+                    self.journal["manquants"].append(f"voix {v['_id']} ({p['id']})")
                     continue
                 d = duree_media(f)
                 if v["debut_dans_plan"] is not None:
@@ -297,6 +368,8 @@ class Monteur:
             self.log(f"alignement {v['fichier']}")
             al = aligner(self.chemin(v["fichier"]), v["texte"], cache)
             v["methode_synchro"] = al["methode"]
+            v["taux"] = al.get("taux")
+            v["non_reconnus"] = al.get("non_reconnus", [])
             mots = [(m, v["debut"] + a, v["debut"] + b) for m, a, b in al["mots"]]
             groupes, cur = [], []
             for j, (m, a, b) in enumerate(mots):
@@ -409,17 +482,53 @@ class Monteur:
             sig[-fo:] *= np.linspace(1, 0, min(fo, lg))
             poser(bus_m, sig, de)
             self.musiques.append({"fichier": str(f.relative_to(MUSIQUE.parent)), "de": de, "a": a})
+        env = _activite_voix(bus_v)
+        g_musique = 10 ** ((MUSIQUE_SOUS_VOIX_DB + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
         if self.musiques:
-            env = _activite_voix(bus_v)
-            bus_m *= 10 ** ((MUSIQUE_SOUS_VOIX_DB + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
+            bus_m *= g_musique
         bus_m[coupe:] = 0.0
 
-        mix = bus_v + bus_m + bus_s
+        # Ambiance des clips Grok : AMBIANCE_SOUS_MUSIQUE_DB sous la musique (suit son ducking).
+        # Les plans à voix à l'écran ont déjà le son entier de leur clip sur le bus voix ;
+        # les flashbacks restent muets (leurs clips contiennent les anciennes répliques).
+        bus_a = np.zeros(n, np.float32)
+        self.ambiances = []
+        for i, p in enumerate(self.plans):
+            dec = self.journal["decisions"][p["id"]]
+            if dec["manquant"] or p["flashback"] or self.native(p):
+                continue
+            clip = self.chemin(p["clip"])
+            vit = float(p["vitesse"])
+            tempo = f"atempo=0.5,atempo={vit / 0.5:.4f}" if vit < 0.5 else f"atempo={vit:.4f}"
+            tmp = self.build / "ambiance.wav"
+            try:
+                run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dec['in']:.3f}", "-t", f"{dec['out'] - dec['in']:.3f}",
+                     "-i", str(clip), "-vn", "-af", tempo, "-ar", str(SR), "-ac", "1", str(tmp)])
+                niveau = mesure_lufs(tmp)["input_i"]
+            except Exception:
+                continue                      # clip sans son
+            if not np.isfinite(niveau) or niveau < -60:
+                continue
+            sig = gain_db(lire_audio(tmp), min(AMBIANCE_REMONTEE_MAX_DB, VOIX_LUFS - niveau))
+            t0, t1 = self.tl[i]["debut"], self.tl[i]["fin"]
+            sig = sig[: int((t1 - t0) * SR)]
+            r = min(len(sig) // 2, int(0.015 * SR))
+            if r:
+                sig[:r] *= np.linspace(0, 1, r)
+                sig[-r:] *= np.linspace(1, 0, r)
+            poser(bus_a, sig, t0)
+            self.ambiances.append({"plan": p["id"], "niveau_clip_lufs": round(niveau, 1)})
+        bus_a *= g_musique * 10 ** (AMBIANCE_SOUS_MUSIQUE_DB / 20)
+        bus_a[coupe:] = 0.0
+
+        mix = bus_v + bus_m + bus_s + bus_a
         if np.abs(mix).max() < 1e-4:
             self.journal["avertissements"].append("**son** — l'épisode n'a aucun son (ni voix, ni musique, ni SFX)")
             return None
         if self.musiques:  # piste musique seule, pour vérifier le ducking
             ecrire_wav(self.build / "bus_musique.wav", bus_m)
+        if self.ambiances:  # ambiance des clips seule, pour vérifier son niveau sous la musique
+            ecrire_wav(self.build / "bus_ambiance.wav", bus_a)
         # Mix final à -14 LUFS intégré, true peak -1 dBTP : gain linéaire mesuré,
         # limiteur seulement si le gain fait dépasser le true peak, puis vérification.
         brut = self.build / "mix_brut.wav"
@@ -548,6 +657,7 @@ class Monteur:
                        "nb_voix": len(p["voix"]), "personnages": p.get("personnages")}
                       for p, t in zip(self.plans, self.tl)],
             "voix": voix, "sous_titres": evts, "sfx": getattr(self, "sfx_poses", []),
+            "ambiances": getattr(self, "ambiances", []),
             "musique": getattr(self, "musiques", []),
             "manquants": j["manquants"], "avertissements": j["avertissements"],
             "erreurs_grammaire": j["erreurs_grammaire"], "banques_vides": sorted(j["banques_vides"]),

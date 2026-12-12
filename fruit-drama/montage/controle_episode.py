@@ -19,11 +19,13 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from alignement import pourcent  # noqa: E402
 from commun import (DUREE_MAX, DUREE_MAX_FINAL, FINAL_LUFS, FINAL_TP, MOYENNE_MAX,  # noqa: E402
                     MOYENNE_MIN, SERIES, lire_images, mesure_lufs, run)
 
 DUREE_EPISODE = (85.0, 95.0)
 MIN_INSERTS, MIN_REACTIONS, MIN_ECLAIRS = 6, 4, 3
+TAUX_MIN = 0.85           # mots reconnus par whisper : en dessous, mot probablement écorché par Grok
 BOUCHE_MAX = 1.5          # secondes de parole max sur le gros plan du locuteur (règle bouche)
 SILENCE_MAX = 0.6
 SEUIL_MOUVEMENT_OUVERTURE = 0.3
@@ -134,13 +136,18 @@ def controler(histoire: str, partie: str) -> int:
         if e["voix"] not in fichiers:
             ecarts.append(f"**?** — sous-titre « {' '.join(e['mots'])} » sans voix")
     methodes = sorted({v.get("methode_synchro", "?") for v in tl["voix"]})
-    secours = [f"**{v['plan']}** — {v['fichier']} synchronisée par « {v.get('methode_synchro')} » "
-               f"(whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, "
-               f"ou fournir les timestamps ElevenLabs"
-               for v in tl["voix"]
-               if not v.get("methode_synchro", "").startswith(("whisper", "timestamps ElevenLabs"))]
-    verif(not secours, "Synchro au mot par whisper ou ElevenLabs (pas de secours)",
+    secours = [f"**{v['plan']}** — {v.get('id', v['fichier'])} synchronisée par « {v.get('methode_synchro')} » "
+               f"(whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond au son, "
+               f"ou régénérer la réplique dans Grok"
+               for v in tl["voix"] if not v.get("methode_synchro", "").startswith("whisper")]
+    verif(not secours, "Synchro au mot par alignement whisper (pas de secours)",
           f"{len(tl['voix']) - len(secours)}/{len(tl['voix'])} voix", secours)
+    ecorchees = [f"**{v['plan']}** — 🔴 {v.get('id', v['fichier'])} : {pourcent(v['taux'])} des mots reconnus, "
+                 f"non reconnus : {', '.join(v.get('non_reconnus') or [])} (« {v['texte']} ») → mot probablement "
+                 f"écorché : régénérer dans Grok"
+                 for v in tl["voix"] if v.get("taux") is not None and v["taux"] < TAUX_MIN]
+    verif(not ecorchees, f"Voix Grok : au moins {pourcent(TAUX_MIN)} des mots reconnus par whisper",
+          f"{len(tl['voix']) - len(ecorchees)}/{len(tl['voix'])} voix", ecorchees)
     verif(not ecarts, "Chaque voix a ses sous-titres (et inversement)",
           f"{len(tl['voix'])} voix, {len(tl['sous_titres'])} sous-titres ; synchro : {', '.join(methodes)}", ecarts)
 
@@ -193,6 +200,15 @@ def controler(histoire: str, partie: str) -> int:
         for t, _, ec in ko:
             for e in ec:
                 L.append(f"- {e}")
+    if tl["voix"]:
+        L += ["", "## Voix (son Grok) — mots reconnus par whisper", "",
+              "| Voix | Plan | Source | Mots reconnus | Réplique |", "|---|---|---|---|---|"]
+        for v in tl["voix"]:
+            t = v.get("taux")
+            manq = f" — non reconnus : {', '.join(v['non_reconnus'])}" if v.get("non_reconnus") else ""
+            taux = "?" if t is None else (pourcent(t) + manq if t >= TAUX_MIN else
+                                          f'<span style="color:red">🔴 **{pourcent(t)}** — à régénérer dans Grok{manq}</span>')
+            L.append(f"| {v.get('id', Path(v['fichier']).stem)} | {v['plan']} | {v.get('source', '')} | {taux} | {v['texte']} |")
     if tl["banques_vides"]:
         L += ["", "## Sons", "", "Montage fait **sans** ces banques (vides) : "
               + ", ".join(f"`{b}`" for b in tl["banques_vides"]) + ".",

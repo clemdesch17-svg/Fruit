@@ -1,0 +1,664 @@
+{
+ "clips": {
+  "grok_video_e5f0.mp4": {
+   "date": 1797109526.4271638,
+   "plan": "P2-07",
+   "version": 1,
+   "entendu": [
+    [
+     "parfait",
+     0.0,
+     0.78
+    ],
+    [
+     "s",
+     1.0,
+     1.04
+    ],
+    [
+     "ils",
+     1.04,
+     1.14
+    ],
+    [
+     "viennent",
+     1.14,
+     1.44
+    ],
+    [
+     "tous",
+     1.44,
+     1.94
+    ],
+    [
+     "samedi",
+     2.7,
+     3.12
+    ],
+    [
+     "je",
+     3.48,
+     3.56
+    ],
+    [
+     "vais",
+     3.56,
+     3.68
+    ],
+    [
+     "les",
+     3.68,
+     3.88
+    ],
+    [
+     "detruire",
+     3.88,
+     4.36
+    ],
+    [
+     "devant",
+     4.36,
+     4.6
+    ],
+    [
+     "tout",
+     4.6,
+     4.78
+    ],
+    [
+     "le",
+     4.78,
+     5.0
+    ],
+    [
+     "sade",
+     5.0,
+     5.28
+    ]
+   ],
+   "choisi": true
+  },
+  "download_77e1.mp4": {
+   "date": 1797109166.4271638,
+   "plan": "P2-05",
+   "version": 1,
+   "entendu": [
+    [
+     "je",
+     0.0,
+     0.72
+    ],
+    [
+     "me",
+     0.72,
+     1.0
+    ],
+    [
+     "repeserai",
+     1.0,
+     1.46
+    ],
+    [
+     "quand",
+     1.46,
+     1.64
+    ],
+    [
+     "ce",
+     1.64,
+     1.84
+    ],
+    [
+     "vieil",
+     1.84,
+     2.08
+    ],
+    [
+     "con",
+     2.08,
+     2.26
+    ],
+    [
+     "dira",
+     2.26,
+     2.54
+    ],
+    [
+     "mon",
+     2.54,
+     2.8
+    ],
+    [
+     "nom",
+     2.8,
+     2.98
+    ],
+    [
+     "avec",
+     2.98,
+     3.32
+    ],
+    [
+     "respect",
+     3.32,
+     4.04
+    ],
+    [
+     "pas",
+     4.68,
+     4.92
+    ],
+    [
+     "avant",
+     4.92,
+     5.3
+    ]
+   ],
+   "replique": "P2-V02",
+   "taux": 0.846,
+   "duree": 8.04,
+   "mouvement": 3.29,
+   "nettete": 398.1,
+   "choisi": false,
+   "impose": true
+  },
+  "video (9).mp4": {
+   "date": 1797109616.4271638,
+   "plan": "P2-12",
+   "version": 1,
+   "entendu": [
+    [
+     "six",
+     0.0,
+     0.8
+    ],
+    [
+     "mois",
+     0.8,
+     1.42
+    ],
+    [
+     "plus",
+     2.2,
+     2.32
+    ],
+    [
+     "personne",
+     2.32,
+     2.88
+    ],
+    [
+     "va",
+     2.88,
+     3.08
+    ],
+    [
+     "rire",
+     3.08,
+     3.4
+    ],
+    [
+     "de",
+     3.4,
+     3.62
+    ],
+    [
+     "moi",
+     3.62,
+     4.28
+    ],
+    [
+     "plus",
+     4.98,
+     5.18
+    ],
+    [
+     "jamais",
+     5.18,
+     5.58
+    ]
+   ],
+   "replique": "P2-V05",
+   "taux": 1.0,
+   "choisi": true
+  },
+  "grok_video_c04d.mp4": {
+   "date": 1797109256.4271638,
+   "plan": "P2-04",
+   "version": 1,
+   "entendu": [
+    [
+     "merci",
+     4.86,
+     5.46
+    ],
+    [
+     "d",
+     5.46,
+     5.46
+    ],
+    [
+     "avoir",
+     5.46,
+     5.46
+    ],
+    [
+     "regarde",
+     5.46,
+     5.46
+    ],
+    [
+     "cette",
+     5.46,
+     5.58
+    ],
+    [
+     "video",
+     5.58,
+     5.58
+    ]
+   ],
+   "choisi": true
+  },
+  "grok_video_8f3a.mp4": {
+   "date": 1797108896.4271638,
+   "plan": "P2-08",
+   "version": 1,
+   "entendu": [
+    [
+     "t",
+     0.0,
+     1.18
+    ],
+    [
+     "es",
+     1.18,
+     1.56
+    ],
+    [
+     "pret",
+     1.56,
+     1.96
+    ],
+    [
+     "gamin",
+     1.96,
+     2.98
+    ],
+    [
+     "six",
+     3.62,
+     3.84
+    ],
+    [
+     "mois",
+     3.84,
+     4.16
+    ],
+    [
+     "que",
+     4.16,
+     4.34
+    ],
+    [
+     "j",
+     4.34,
+     4.48
+    ],
+    [
+     "attendais",
+     4.48,
+     4.9
+    ],
+    [
+     "de",
+     4.9,
+     5.08
+    ],
+    [
+     "voir",
+     5.08,
+     5.24
+    ],
+    [
+     "ca",
+     5.24,
+     5.66
+    ]
+   ],
+   "replique": "P2-V03",
+   "taux": 1.0,
+   "choisi": true
+  },
+  "IMG_4471.mp4": {
+   "date": 1797109346.4271638,
+   "plan": "P2-02",
+   "version": 1,
+   "entendu": [
+    [
+     "le",
+     0.0,
+     0.7
+    ],
+    [
+     "talent",
+     0.7,
+     1.0
+    ],
+    [
+     "gagne",
+     1.0,
+     1.36
+    ],
+    [
+     "des",
+     1.36,
+     1.58
+    ],
+    [
+     "maches",
+     1.58,
+     1.88
+    ],
+    [
+     "gamins",
+     2.08,
+     2.44
+    ],
+    [
+     "le",
+     2.72,
+     2.9
+    ],
+    [
+     "travail",
+     2.9,
+     3.46
+    ],
+    [
+     "lui",
+     3.6,
+     3.84
+    ],
+    [
+     "il",
+     4.08,
+     4.26
+    ],
+    [
+     "gagne",
+     4.26,
+     4.46
+    ],
+    [
+     "des",
+     4.46,
+     4.74
+    ],
+    [
+     "carrieres",
+     4.74,
+     5.32
+    ]
+   ],
+   "replique": "P2-V01",
+   "taux": 0.846,
+   "choisi": true
+  },
+  "grok-video-2b91e7.mp4": {
+   "date": 1797108986.4271638,
+   "plan": "P2-01",
+   "version": 1,
+   "entendu": [],
+   "choisi": true
+  },
+  "grok_video_91aa.mp4": {
+   "date": 1797109436.0,
+   "plan": "P2-05",
+   "version": 2,
+   "entendu": [
+    [
+     "je",
+     0.0,
+     1.02
+    ],
+    [
+     "m",
+     1.02,
+     1.18
+    ],
+    [
+     "arreterai",
+     1.18,
+     1.8
+    ],
+    [
+     "quand",
+     1.8,
+     1.96
+    ],
+    [
+     "ce",
+     1.96,
+     2.2
+    ],
+    [
+     "vieil",
+     2.2,
+     2.48
+    ],
+    [
+     "con",
+     2.48,
+     2.66
+    ],
+    [
+     "dira",
+     2.66,
+     2.96
+    ],
+    [
+     "mon",
+     2.96,
+     3.26
+    ],
+    [
+     "nom",
+     3.26,
+     3.42
+    ],
+    [
+     "avec",
+     3.42,
+     3.74
+    ],
+    [
+     "respect",
+     3.74,
+     4.3
+    ],
+    [
+     "pas",
+     4.96,
+     5.18
+    ],
+    [
+     "avant",
+     5.18,
+     5.46
+    ]
+   ],
+   "replique": "P2-V02",
+   "taux": 0.923,
+   "duree": 8.04,
+   "mouvement": 3.55,
+   "nettete": 415.8,
+   "choisi": true,
+   "impose": true
+  },
+  "video (7).mp4": {
+   "date": 1797109076.0,
+   "plan": null,
+   "version": null,
+   "entendu": [
+    [
+     "leur",
+     0.0,
+     0.72
+    ],
+    [
+     "attaquant",
+     0.72,
+     1.02
+    ],
+    [
+     "s",
+     1.02,
+     1.1
+    ],
+    [
+     "est",
+     1.1,
+     1.24
+    ],
+    [
+     "casse",
+     1.24,
+     1.46
+    ],
+    [
+     "la",
+     1.46,
+     1.66
+    ],
+    [
+     "jambe",
+     1.66,
+     2.22
+    ],
+    [
+     "le",
+     2.48,
+     2.58
+    ],
+    [
+     "club",
+     2.58,
+     2.74
+    ],
+    [
+     "du",
+     2.74,
+     2.92
+    ],
+    [
+     "quartier",
+     2.92,
+     3.28
+    ],
+    [
+     "te",
+     3.28,
+     3.46
+    ],
+    [
+     "veut",
+     3.46,
+     3.52
+    ],
+    [
+     "pour",
+     3.52,
+     3.72
+    ],
+    [
+     "la",
+     3.72,
+     3.9
+    ],
+    [
+     "finale",
+     3.9,
+     4.24
+    ],
+    [
+     "samedi",
+     4.92,
+     5.32
+    ],
+    [
+     "15",
+     5.38,
+     5.56
+    ],
+    [
+     "heures",
+     5.56,
+     5.94
+    ]
+   ],
+   "replique": "P2-V04",
+   "taux": 0.944,
+   "clip_voix": "P2-V04"
+  }
+ },
+ "voix": {},
+ "journal": [
+  {
+   "date": "2026-12-12T21:54:19",
+   "notes": [
+    "zip décompressé : grok_export_lot2.zip",
+    "découpage rangé : P2_decoupage_final.json → decoupage.json (13 plans)",
+    "grok_video_8f3a.mp4 : contient P2-V03 (100% des mots reconnus) → P2-08",
+    "video (7).mp4 : clip voix de P2-V04 (hors champ, 94% des mots reconnus)",
+    "download_77e1.mp4 : contient P2-V02 (85% des mots reconnus) → P2-05",
+    "IMG_4471.mp4 : contient P2-V01 (85% des mots reconnus) → P2-02",
+    "grok_video_91aa.mp4 : contient P2-V02 (92% des mots reconnus) → P2-05",
+    "video (9).mp4 : contient P2-V05 (100% des mots reconnus) → P2-12",
+    "P2-05 : 2 versions → v2 (mots reconnus 92%, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 85%, mouvement 3.29, netteté 398.1)"
+   ]
+  },
+  {
+   "date": "2026-12-12T21:55:50",
+   "notes": [
+    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
+   ]
+  },
+  {
+   "date": "2026-12-12T21:58:20",
+   "notes": [
+    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
+   ]
+  },
+  {
+   "date": "2026-12-12T22:00:13",
+   "notes": [
+    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
+   ]
+  },
+  {
+   "date": "2026-12-12T22:02:59",
+   "notes": [
+    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)",
+    "P2-05 : v1 imposée"
+   ]
+  },
+  {
+   "date": "2026-12-12T22:04:31",
+   "notes": [
+    "P2-05 : v2 imposée"
+   ]
+  }
+ ],
+ "_fichiers_generes": [
+  "P2-07.mp4",
+  "P2-05_v1.mp4",
+  "P2-05_v2.mp4",
+  "P2-05.mp4",
+  "P2-12.mp4",
+  "P2-04.mp4",
+  "P2-08.mp4",
+  "P2-02.mp4",
+  "P2-01.mp4"
+ ]
+}

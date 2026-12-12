@@ -7,25 +7,36 @@
     python3 montage/range_episode.py <histoire> P<n> --echanger P3-05 P3-06
     python3 montage/range_episode.py <histoire> P<n> --version P3-05 v2  # impose la version gardée
     python3 montage/range_episode.py <histoire> P<n> --placer "<clip brut>" P3-05
-    python3 montage/range_episode.py <histoire> P<n> --voix <fichier_brut> P3-V05.mp3
+    python3 montage/range_episode.py <histoire> P<n> --voix <son_déposé> P3-V05
+
+Toutes les voix viennent du son des clips Grok (pas d'ElevenLabs).
 
 Règles :
 - zips décompressés (dates d'origine conservées) ; le .json qui contient "plans" devient
-  decoupage.json ; le CSV des voix est rangé à côté ;
-- clips triés par date (date de modification, ou date dans le zip) puis associés aux plans
-  sans clip, dans l'ordre des id ; s'il y a plus de clips que de plans libres, les clips
-  consécutifs dont la 1re image se ressemble le plus sont des versions du même plan
-  (même image de départ Grok) ; la meilleure (mouvement + netteté) devient le clip du plan ;
-- voix déposées : transcrites (faster-whisper) et comparées aux textes du découpage ;
-  ≥ 80 % → renommées, sinon « à confirmer » ;
+  decoupage.json ;
+- le son de chaque clip déposé est transcrit (faster-whisper, gardé en cache) et comparé aux
+  répliques du découpage :
+    · réplique à l'écran reconnue → le clip va sur le plan qui porte cette réplique ;
+    · réplique hors champ reconnue → c'est un « clip voix » (quel que soit son nom) : on n'en
+      garde que le son ;
+    · rien de reconnu → clip muet : rangé par date (date de modification, ou date dans le zip)
+      sur les plans encore libres, dans l'ordre des id ; s'il y a plus de clips que de plans
+      libres, les clips consécutifs dont la 1re image se ressemble le plus sont des versions
+      du même plan (même image de départ Grok) ;
+- version gardée = taux de mots reconnus de la réplique, puis mouvement + netteté ;
+- voix.json : pour chaque réplique, sa source —
+    · « clip » : le son du clip du plan, avec le début et la fin de la phrase dans le clip
+      (synchro native, aucun fichier voix) ;
+    · « voix » : voix/<id>.wav, son du clip voix coupé avant et après la phrase et
+      légèrement débruité ;
+  et le taux de mots reconnus (🔴 sous 85 % : mot probablement écorché, à régénérer dans Grok) ;
+- sons déposés en audio (hors banques) : traités comme des clips voix ;
 - sortie : export/P<n>_verif_clips.jpg (planche de vérification) et export/P<n>_rangement.md.
 """
 from __future__ import annotations
 
 import argparse
-import csv
 import datetime as dt
-import difflib
 import json
 import os
 import shutil
@@ -37,13 +48,16 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from alignement import pourcent  # noqa: E402
 from commun import (MUSIQUE, POLICES, RACINE, SERIES, SFX, courbe_mouvement, duree_media,  # noqa: E402
-                    lire_audio, lire_images, normaliser_mot, run)
+                    lire_audio, lire_images, run)
 
 INBOX = RACINE / "inbox"
 VIDEO = {".mp4", ".mov", ".webm", ".mkv", ".m4v"}
 AUDIO = {".mp3", ".wav", ".m4a", ".ogg", ".flac", ".aac"}
-SEUIL_VOIX = 0.80
+SEUIL_VOIX = 0.80     # son déposé en audio : rattaché à une réplique à partir de ce taux
+SEUIL_ID = 0.60       # un clip « contient » une réplique à partir de ce taux de mots reconnus
+SEUIL_TAUX = 0.85     # sous ce taux : mot probablement écorché → à régénérer dans Grok
 BANQUES = {d.name: d for d in list(SFX.iterdir()) + list(MUSIQUE.iterdir()) if d.is_dir()} \
     if SFX.exists() and MUSIQUE.exists() else {}
 
@@ -87,7 +101,7 @@ class Rangeur:
 
         fichiers = [f for f in INBOX.rglob("*") if f.is_file() and "_traite" not in f.parts
                     and not f.name.startswith(".")]
-        decoupages, csvs, clips, audios, sons = [], [], [], [], []
+        decoupages, clips, audios, sons = [], [], [], []
         for f in fichiers:
             ext = f.suffix.lower()
             if ext == ".json":
@@ -98,9 +112,6 @@ class Rangeur:
                         continue
                 except (UnicodeDecodeError, json.JSONDecodeError):
                     pass
-            elif ext == ".csv" and "texte_elevenlabs_a_coller" in f.read_text(encoding="utf-8", errors="replace")[:500]:
-                csvs.append(f)
-                continue
             elif ext in VIDEO:
                 clips.append(f)
                 continue
@@ -111,11 +122,6 @@ class Rangeur:
             self.notes.append(f"ignoré (type inconnu) : {f.relative_to(INBOX)}")
 
         self._ranger_decoupage(decoupages, traite)
-        for f in csvs:
-            dest = self.dossier / f"P{self.n}_voix_a_generer.csv"
-            shutil.copy2(f, dest)
-            self._archiver(f, traite)
-            self.notes.append(f"CSV des voix rangé : {dest.name}")
         for f, banque in sons:
             dest = BANQUES[banque.name] / f.name
             shutil.move(str(f), dest)
@@ -186,6 +192,75 @@ class Rangeur:
     def a_tourner(self) -> list[str]:
         return [p["id"] for p in self.plans() if not self.reutilise(p)]
 
+    # ------------------------------------------------------------ répliques
+    def repliques(self) -> list[dict]:
+        """Répliques du découpage : id, texte, locuteur, plan, porteur (plan dont le clip montre
+        le locuteur) et hors_champ (champ explicite, sinon locuteur absent des personnages)."""
+        plans = self.plans()
+        ids = {p["id"] for p in plans}
+        res = []
+        for p in plans:
+            src = self.reutilise(p)
+            porteur = p["id"] if not src else (src if src in ids else None)   # None = flashback
+            for v in p.get("voix", []):
+                hc = v.get("hors_champ")
+                if hc is None:
+                    persos = p.get("personnages")
+                    hc = bool(persos) and v.get("locuteur") not in persos
+                res.append({"id": v.get("id") or Path(v["fichier"]).stem, "texte": v["texte"],
+                            "locuteur": v.get("locuteur", ""), "plan": p["id"], "porteur": porteur,
+                            "hors_champ": bool(hc) or porteur is None})
+        return res
+
+    def ecouter(self, f: Path, etat: dict) -> list:
+        """Mots entendus dans le son d'un clip ou d'une voix (transcription gardée dans l'état)."""
+        if "entendu" not in etat:
+            from alignement import transcrire
+            try:
+                sig = lire_audio(f, 16000)
+            except Exception:      # clip sans piste son
+                sig = np.zeros(0, np.float32)
+            rec = transcrire(sig) if len(sig) > 1600 else []
+            etat["entendu"] = [[m, round(a, 2), round(b, 2)] for m, a, b in rec]
+        return etat["entendu"]
+
+    @staticmethod
+    def trouver(entendu: list, texte: str) -> tuple[float, float | None, float | None, list[str]]:
+        """(taux de mots reconnus, début, fin de la phrase dans le son, mots non reconnus)."""
+        from alignement import _parts, apparier, mots_du_texte
+        # re-normalisés à chaque fois : la transcription en cache reste valable si la normalisation change
+        reconnus = [(p, a, b) for m, a, b in entendu for p in _parts(m)]
+        temps, taux, _, manquants = apparier(mots_du_texte(texte), reconnus)
+        t = [x for x in temps if x]
+        return taux, (t[0][0] if t else None), (t[-1][1] if t else None), manquants
+
+    def meilleure_replique(self, entendu: list, repliques: list[dict]):
+        best = (0.0, None)
+        for r in repliques:
+            taux = self.trouver(entendu, r["texte"])[0]
+            if taux > best[0]:
+                best = (taux, r)
+        return best
+
+    def identifier_clips(self, nouveaux: list[str]) -> list[str]:
+        """Rattache chaque nouveau clip à la réplique qu'il contient ; renvoie les clips muets."""
+        reps = self.repliques()
+        muets = []
+        for n in nouveaux:
+            c = self.etat["clips"][n]
+            taux, r = self.meilleure_replique(self.ecouter(self.dossier / "bruts" / n, c), reps)
+            if r is None or taux < SEUIL_ID:
+                muets.append(n)
+                continue
+            c.update(replique=r["id"], taux=round(taux, 3))
+            if r["hors_champ"]:
+                c["clip_voix"] = r["id"]
+                self.notes.append(f"{n} : clip voix de {r['id']} (hors champ, {pourcent(taux)} des mots reconnus)")
+            else:
+                self._ajouter_version(n, r["porteur"])
+                self.notes.append(f"{n} : contient {r['id']} ({pourcent(taux)} des mots reconnus) → {r['porteur']}")
+        return muets
+
     def _signature(self, nom: str) -> np.ndarray:
         im = lire_images(self.dossier / "bruts" / nom, 48, 85, gris=True, filtre="trim=0:0.2")
         return im[0].astype(np.float32) if len(im) else np.zeros((85, 48), np.float32)
@@ -195,12 +270,17 @@ class Rangeur:
         nouveaux = sorted(nouveaux, key=lambda n: (self.etat["clips"][n]["date"], n))
         if not nouveaux:
             return
+        for n in nouveaux:                       # transcription de chaque clip (gardée en cache)
+            self.ecouter(self.dossier / "bruts" / n, self.etat["clips"][n])
         if pour:
             if pour not in ids:
                 raise SystemExit(f"Plan inconnu : {pour}")
             for c in nouveaux:
                 self._ajouter_version(c, pour)
             self.notes.append(f"{len(nouveaux)} clip(s) ajouté(s) comme versions de {pour}")
+            return
+        nouveaux = self.identifier_clips(nouveaux)
+        if not nouveaux:
             return
         occupes = {c["plan"] for c in self.etat["clips"].values() if c["plan"]}
         libres = [i for i in ids if i not in occupes]
@@ -246,6 +326,10 @@ class Rangeur:
         return c
 
     def choisir_versions(self):
+        a_lecran: dict[str, list[dict]] = {}
+        for r in self.repliques():
+            if not r["hors_champ"]:
+                a_lecran.setdefault(r["porteur"], []).append(r)
         par_plan: dict[str, list[str]] = {}
         for nom, c in self.etat["clips"].items():
             if c["plan"]:
@@ -259,15 +343,21 @@ class Rangeur:
             q = {n: self.qualite(n) for n in noms}
             mm = max(x["mouvement"] for x in q.values()) or 1
             nm = max(x["nettete"] for x in q.values()) or 1
-            score = {n: q[n]["mouvement"] / mm + q[n]["nettete"] / nm for n in noms}
+            # la réplique bien dite d'abord (taux × 3), puis mouvement + netteté
+            reps = a_lecran.get(plan, [])
+            taux = {n: (sum(self.trouver(self.ecouter(self.dossier / "bruts" / n, self.etat["clips"][n]),
+                                         r["texte"])[0] for r in reps) / len(reps)) if reps else None
+                    for n in noms}
+            score = {n: q[n]["mouvement"] / mm + q[n]["nettete"] / nm + 3 * (taux[n] or 0) for n in noms}
             best = max(noms, key=lambda n: score[n])
             for n in noms:
                 self.etat["clips"][n]["choisi"] = n == best
-            v = self.etat["clips"][best]["version"]
-            autres = ", ".join(f"v{self.etat['clips'][n]['version']} (mouvement {q[n]['mouvement']}, "
-                               f"netteté {q[n]['nettete']})" for n in noms if n != best)
-            self.notes.append(f"{plan} : {len(noms)} versions → v{v} gardée (mouvement {q[best]['mouvement']}, "
-                              f"netteté {q[best]['nettete']}) contre {autres}")
+
+            def desc(n):
+                t = f"mots reconnus {pourcent(taux[n])}, " if taux[n] is not None else ""
+                return f"v{self.etat['clips'][n]['version']} ({t}mouvement {q[n]['mouvement']}, netteté {q[n]['nettete']})"
+            self.notes.append(f"{plan} : {len(noms)} versions → {desc(best)} gardée contre "
+                              + ", ".join(desc(n) for n in noms if n != best))
 
     def materialiser(self):
         """Reconstruit clips/ depuis l'état : <id>.mp4 = version gardée, <id>_vK.mp4 = chaque version."""
@@ -346,70 +436,84 @@ class Rangeur:
         self.notes.append(f"{plan} : v{v} imposée")
 
     # -------------------------------------------------------------- voix
-    def textes_voix(self) -> list[tuple[str, str]]:
-        """(fichier cible, texte) depuis le découpage, sinon depuis le CSV."""
-        res = []
-        f = self.dossier / "decoupage.json"
-        if f.exists():
-            for p in json.loads(f.read_text(encoding="utf-8"))["plans"]:
-                for v in p.get("voix", []):
-                    res.append((Path(v["fichier"]).name, v.get("texte", "")))
-        csvf = self.dossier / f"P{self.n}_voix_a_generer.csv"
-        if not res and csvf.exists():
-            for r in csv.DictReader(csvf.open(encoding="utf-8"), delimiter=";"):
-                res.append((r["fichier"], r.get("texte_sous_titres") or r["texte_elevenlabs_a_coller"]))
-        return res
-
     def identifier_voix(self):
-        a_faire = [n for n, v in self.etat["voix"].items() if v.get("statut") in ("nouveau",)]
-        if not a_faire:
-            return
-        from alignement import _whisper
-        cibles = self.textes_voix()
-        prises = {v["cible"] for v in self.etat["voix"].values() if v.get("statut") == "ok"}
-        scores = []
+        """Sons déposés en audio (hors banques) : rattachés à une réplique, comme des clips voix."""
+        a_faire = [n for n, v in self.etat["voix"].items() if v.get("statut") == "nouveau"]
+        reps = self.repliques()
         for n in a_faire:
-            sig = lire_audio(self.dossier / "voix_brutes" / n, 16000)
-            segs, _ = _whisper().transcribe(sig, language="fr", beam_size=5, condition_on_previous_text=False)
-            texte = " ".join(s.text.strip() for s in segs)
-            self.etat["voix"][n]["transcription"] = texte
-            a = [normaliser_mot(m) for m in texte.split() if normaliser_mot(m)]
-            for fichier, t in cibles:
-                if fichier in prises:
-                    continue
-                b = [normaliser_mot(m) for m in t.split() if normaliser_mot(m)]
-                scores.append((difflib.SequenceMatcher(a=a, b=b, autojunk=False).ratio(), n, fichier))
-        faits = set()
-        for s, n, fichier in sorted(scores, reverse=True):
-            if n in faits or fichier in prises:
-                continue
             v = self.etat["voix"][n]
-            v.update(cible=fichier, score=round(s, 2))
-            if s >= SEUIL_VOIX:
-                v["statut"] = "ok"
-                prises.add(fichier)
-                self._placer_voix(n, fichier)
-            else:
-                v["statut"] = "a_confirmer"
-            faits.add(n)
-        for n in a_faire:
-            if n not in faits:
-                self.etat["voix"][n].update(statut="a_confirmer", cible=None, score=0)
+            taux, r = self.meilleure_replique(self.ecouter(self.dossier / "voix_brutes" / n, v), reps)
+            v.update(cible=r["id"] if r else None, score=round(taux, 3),
+                     statut="ok" if r and taux >= SEUIL_VOIX else "a_confirmer")
 
-    def _placer_voix(self, brut: str, fichier: str):
-        src = self.dossier / "voix_brutes" / brut
-        dest = self.dossier / "voix" / fichier
-        if src.suffix.lower() == dest.suffix.lower():
-            shutil.copy2(src, dest)
-        else:
-            run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-c:a", "libmp3lame", "-b:a", "192k", str(dest)])
-
-    def forcer_voix(self, brut: str, fichier: str):
+    def forcer_voix(self, brut: str, cible: str):
         if brut not in self.etat["voix"]:
             raise SystemExit(f"Voix brute inconnue : {brut} (voir voix_brutes/)")
-        self.etat["voix"][brut].update(statut="ok", cible=fichier, impose=True)
-        self._placer_voix(brut, fichier)
-        self.notes.append(f"voix {brut} → {fichier} (confirmée à la main)")
+        cible = Path(cible).stem
+        if cible not in {r["id"] for r in self.repliques()}:
+            raise SystemExit(f"Réplique inconnue : {cible}")
+        self.etat["voix"][brut].update(statut="ok", cible=cible, impose=True)
+        self.notes.append(f"voix {brut} → {cible} (confirmée à la main)")
+
+    def _phrase(self, f: Path, etat: dict, texte: str):
+        """(taux, début, fin) de la phrase dans un son, bornes rognées sur le son réellement actif."""
+        from alignement import _recaler
+        taux, a, b, manquants = self.trouver(self.ecouter(f, etat), texte)
+        if a is None:
+            return taux, None, None, manquants
+        (a, b), = _recaler([(a, b)], lire_audio(f, 16000), 16000)
+        return taux, round(a, 3), round(b, 3), manquants
+
+    def _extraire(self, src: Path, a: float, b: float, rid: str) -> str:
+        """Son d'un clip voix : coupé avant et après la phrase, passe-haut et débruitage léger."""
+        a2, b2 = max(0.0, a - 0.12), min(duree_media(src), b + 0.25)
+        d = b2 - a2
+        dest = self.dossier / "voix" / f"{rid}.wav"
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a2:.3f}", "-t", f"{d:.3f}", "-i", str(src), "-vn",
+             "-af", f"highpass=f=70,afftdn=nr=10:nf=-45,afade=t=in:d=0.02,afade=t=out:st={max(0, d - 0.06):.3f}:d=0.06",
+             "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", str(dest)])
+        return str(dest.relative_to(self.dossier))
+
+    def sources_voix(self) -> dict:
+        """voix.json : d'où vient chaque réplique (son du clip du plan, ou clip voix nettoyé)."""
+        plans = {p["id"]: p for p in self.plans()}
+        choisis = {c["plan"]: n for n, c in self.etat["clips"].items() if c["plan"] and c.get("choisi")}
+        bruts = self.dossier / "bruts"
+        sources = {}
+        for r in self.repliques():
+            src = None
+            porteur = r["porteur"]
+            if not r["hors_champ"] and porteur in choisis:          # 1. dans le clip du plan
+                n = choisis[porteur]
+                taux, a, b, manq = self._phrase(bruts / n, self.etat["clips"][n], r["texte"])
+                if taux >= SEUIL_ID:
+                    src = {"source": "clip", "clip": plans[porteur].get("clip") or f"clips/{porteur}.mp4",
+                           "debut": a, "fin": b, "taux": round(taux, 3), "non_reconnus": manq, "origine": n}
+            if src is None:                                          # 2. clip voix ou son déposé
+                cands = [(c.get("taux", 0), bruts / n, c) for n, c in self.etat["clips"].items()
+                         if c.get("clip_voix") == r["id"]]
+                cands += [(v.get("score", 0), self.dossier / "voix_brutes" / n, v)
+                          for n, v in self.etat["voix"].items() if v.get("statut") == "ok" and v.get("cible") == r["id"]]
+                if not cands:                                        # 3. réplique dite dans le clip d'un autre plan
+                    for plan, n in choisis.items():
+                        if plan != porteur:
+                            t = self.trouver(self.ecouter(bruts / n, self.etat["clips"][n]), r["texte"])[0]
+                            if t >= SEUIL_ID:
+                                cands.append((t, bruts / n, self.etat["clips"][n]))
+                if cands:
+                    _, f, etat = max(cands, key=lambda x: x[0])
+                    taux, a, b, manq = self._phrase(f, etat, r["texte"])
+                    if a is not None:
+                        src = {"source": "voix", "fichier": self._extraire(f, a, b, r["id"]),
+                               "taux": round(taux, 3), "non_reconnus": manq, "origine": f.name}
+                        if r["hors_champ"] is False:
+                            src["note"] = f"réplique à l'écran introuvable dans le clip de {porteur} : posée hors champ"
+            if src:
+                src.update(plan=r["plan"], locuteur=r["locuteur"])
+                sources[r["id"]] = src
+        (self.dossier / "voix.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1), encoding="utf-8")
+        self.sources = sources
+        return sources
 
     # ------------------------------------------------------------ bilan
     def planche(self) -> Path:
@@ -419,14 +523,16 @@ class Rangeur:
             if c["plan"]:
                 par_plan.setdefault(c["plan"], []).append((nom, c))
         cw, ih, th = 300, 533, 170
-        dispo = {f.name for f in (self.dossier / "voix").iterdir()}
+        sources = getattr(self, "sources", {})
 
         def voix_txt(p):
-            noms = [Path(v["fichier"]).name for v in p.get("voix", [])]
-            if not noms:
+            ids = [v.get("id") or Path(v["fichier"]).stem for v in p.get("voix", [])]
+            if not ids:
                 return " · sans voix"
-            manq = [x for x in noms if x not in dispo]
-            return " · voix OK" if not manq else " · VOIX MANQUANTE"
+            if any(i not in sources for i in ids):
+                return " · VOIX MANQUANTE"
+            t = min(sources[i]["taux"] for i in ids)
+            return f" · voix {pourcent(t)}" + (" À REFAIRE" if t < SEUIL_TAUX else "")
         cellules = []
         for p in plans:
             versions = sorted(par_plan.get(p["id"], []), key=lambda x: x[1]["version"])
@@ -451,12 +557,17 @@ class Rangeur:
                 cellules.append((p["id"] + vlab, desc, p.get("description", ""),
                                  im[0] if len(im) else None, f"{nom[:34]}\n{horodatage(c['date'])}{voix_txt(p)}",
                                  bool(c.get("choisi")) and len(versions) > 1))
-        orphelins = [(n, c) for n, c in self.etat["clips"].items() if not c["plan"]]
-        for nom, c in orphelins:
+        for nom, c in self.etat["clips"].items():
+            if c["plan"]:
+                continue
             f = self.dossier / "bruts" / nom
             im = lire_images(f, cw, ih, filtre="trim=0:0.1")
-            cellules.append(("NON ATTRIBUÉ", "", "", im[0] if len(im) else None,
-                             f"{nom[:34]}\n{horodatage(c['date'])}", False))
+            if c.get("clip_voix"):
+                cellules.append((f"VOIX {c['clip_voix']}", "clip voix (son seul)", "", im[0] if len(im) else None,
+                                 f"{nom[:34]}\n{horodatage(c['date'])} · {pourcent(c.get('taux', 0))}", False))
+            else:
+                cellules.append(("NON ATTRIBUÉ", "", "", im[0] if len(im) else None,
+                                 f"{nom[:34]}\n{horodatage(c['date'])}", False))
         cols = min(5, max(1, len(cellules)))
         lignes = -(-len(cellules) // cols)
         W, Hc = cols * (cw + 12) + 12, ih + th + 12
@@ -481,7 +592,7 @@ class Rangeur:
             if detail:
                 dr.text((x, y + ih + 72), detail[:34], font=f_txt, fill=(170, 170, 170))
             for j, ligne in enumerate(src.split("\n")):
-                rouge = "MANQUANTE" in ligne or "PAS DE CLIP" in ligne
+                rouge = "MANQUANTE" in ligne or "PAS DE CLIP" in ligne or "À REFAIRE" in ligne
                 dr.text((x, y + ih + 96 + 22 * j), ligne, font=f_txt, fill=(255, 120, 120) if rouge else (140, 140, 140))
         sortie = self.dossier / "export" / f"P{self.n}_verif_clips.jpg"
         img.save(sortie, quality=88)
@@ -496,11 +607,12 @@ class Rangeur:
             if src and src not in {q["id"] for q in plans}:
                 if not (self.dossier / p["clip"]).is_file():
                     sans_clip.append(f"{p['id']} (flashback introuvable : {p['clip']})")
-        voix_dispo = {f.name for f in (self.dossier / "voix").iterdir()}
-        voix_manq = [f"{f} ({next(p['id'] for p in plans for v in p.get('voix', []) if Path(v['fichier']).name == f)})"
-                     for f, _ in self.textes_voix() if f not in voix_dispo]
+        reps = self.repliques()
+        sources = getattr(self, "sources", {})
+        voix_manq = [f"{r['id']} ({r['plan']}, {'hors champ' if r['hors_champ'] else 'à l’écran'}) "
+                     f"« {r['texte']} »" for r in reps if r["id"] not in sources]
         a_conf = [(n, v) for n, v in self.etat["voix"].items() if v.get("statut") == "a_confirmer"]
-        orphelins = [n for n, c in self.etat["clips"].items() if not c["plan"]]
+        orphelins = [n for n, c in self.etat["clips"].items() if not c["plan"] and not c.get("clip_voix")]
         vides = [str(d.relative_to(RACINE)) for d in BANQUES.values()
                  if not any(f.suffix.lower() in AUDIO for f in d.iterdir())]
         complet = not (sans_clip or voix_manq or a_conf)
@@ -521,16 +633,30 @@ class Rangeur:
                 L.append(f"| {p['id']} | {p.get('type', '')} | réutilise {self.reutilise(p)} | | |")
             elif p["id"] not in par_plan:
                 L.append(f"| {p['id']} | {p.get('type', '')} | **MANQUANT** | | |")
-        L += ["", "## Voix déposées", ""]
-        for n, v in self.etat["voix"].items():
-            etat = "✅" if v.get("statut") == "ok" else "❓ à confirmer"
-            L.append(f"- {etat} `{n}` → {v.get('cible') or '?'} (correspondance {v.get('score', 0):.0%}) — "
-                     f"entendu : « {v.get('transcription', '')} »")
-        if not self.etat["voix"]:
-            L.append("- aucune (option A : génération ElevenLabs avec `voix_elevenlabs.py`)")
+        L += ["", "## Voix (son Grok)", "",
+              f"Taux = mots de la réplique reconnus à l'identique par whisper. "
+              f"🔴 sous {pourcent(SEUIL_TAUX)} : mot probablement écorché → régénérer le clip dans Grok.", "",
+              "| Voix | Plan | Source | Mots reconnus | Réplique |", "|---|---|---|---|---|"]
+        for r in reps:
+            src = sources.get(r["id"])
+            if src is None:
+                L.append(f"| {r['id']} | {r['plan']} | **MANQUANTE** | | {r['texte']} |")
+                continue
+            quoi = (f"son du clip de {r['porteur']} ({src['debut']:.2f}–{src['fin']:.2f} s)" if src["source"] == "clip"
+                    else f"clip voix `{src['origine']}` → `{src['fichier']}`")
+            if src.get("note"):
+                quoi += f" ⚠ {src['note']}"
+            t = src["taux"]
+            manq = f" — non reconnus : {', '.join(src['non_reconnus'])}" if src.get("non_reconnus") else ""
+            taux = (pourcent(t) + manq if t >= SEUIL_TAUX else
+                    f'<span style="color:red">🔴 **{pourcent(t)}** à régénérer{manq}</span>')
+            L.append(f"| {r['id']} | {r['plan']} | {quoi} | {taux} | {r['texte']} |")
         L += ["", "## Ce qui manque", ""]
         L += [f"- clip : {x}" for x in sans_clip] + [f"- voix : {x}" for x in voix_manq]
-        L += [f"- voix à confirmer : {n} (meilleure piste : {v.get('cible')}, {v.get('score', 0):.0%})" for n, v in a_conf]
+        L += [f"- son déposé à confirmer : {n} (meilleure réplique : {v.get('cible')}, {pourcent(v.get('score', 0))})" for n, v in a_conf]
+        L += [f"- 🔴 voix à régénérer dans Grok (mot écorché ?) : {i} ({pourcent(s['taux'])}, "
+              f"non reconnus : {', '.join(s.get('non_reconnus', []))})"
+              for i, s in sources.items() if s["taux"] < SEUIL_TAUX]
         L += [f"- clip non attribué : {x}" for x in orphelins]
         L += [f"- banque de sons vide : {x}" for x in vides]
         if L[-1] == "":
@@ -561,7 +687,7 @@ def main():
     ap.add_argument("--de", type=int, default=1, help="décalage (+1 = vers les plans suivants)")
     ap.add_argument("--echanger", nargs=2, metavar=("PLAN_A", "PLAN_B"))
     ap.add_argument("--version", nargs=2, metavar=("PLAN", "VK"))
-    ap.add_argument("--voix", nargs=2, metavar=("FICHIER_BRUT", "CIBLE"))
+    ap.add_argument("--voix", nargs=2, metavar=("SON_DEPOSE", "VOIX"), help="ex. --voix audio.wav P3-V05")
     ap.add_argument("--placer", nargs=2, metavar=("CLIP_BRUT", "PLAN"), help="attribue un clip (ex. non attribué) à un plan")
     a = ap.parse_args()
     r = Rangeur(a.histoire, a.partie)
@@ -581,6 +707,7 @@ def main():
     if a.version:
         r.imposer_version(*a.version)
     r.materialiser()
+    r.sources_voix()
     planche = r.planche()
     rapport, complet = r.bilan()
     r.sauver()

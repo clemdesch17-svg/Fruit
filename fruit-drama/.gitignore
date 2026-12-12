@@ -9,6 +9,6 @@ series/_test-reel/P1/voix/
 inbox/
 series/*/P*/bruts/
 series/*/P*/voix_brutes/
-series/_test-range/P3/clips/
-series/_test-range/P3/voix/
+series/_test-grok/P*/clips/
+series/_test-grok/P*/voix/
 .env

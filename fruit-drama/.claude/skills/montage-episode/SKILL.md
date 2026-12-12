@@ -1,6 +1,6 @@
 ---
 name: montage-episode
-description: Monter automatiquement une partie de série TikTok fruit drama à partir de series/<histoire>/P<n>/decoupage.json, des clips Grok et des voix ElevenLabs — « monte <histoire> P<n> », « monte joue-comme-une-patate P3 », « remonte la partie ». Lance montage/monte_episode.py (grammaire TRAPPED : plans de 1,5-3 s, éclairs, sous-titres karaoké mot vert, ducking, -14 LUFS), puis le contrôle. Remplace fd-edit pour toute partie qui a un decoupage.json.
+description: Monter automatiquement une partie de série TikTok fruit drama à partir de series/<histoire>/P<n>/decoupage.json, des clips Grok (voix comprises : toutes les voix viennent de Grok) — « monte <histoire> P<n> », « monte joue-comme-une-patate P3 », « remonte la partie ». Lance montage/monte_episode.py (grammaire TRAPPED : plans de 1,5-3 s, éclairs, sous-titres karaoké mot vert, ducking, -14 LUFS), puis le contrôle. Remplace fd-edit pour toute partie qui a un decoupage.json.
 ---
 
 # montage-episode — « monte <histoire> P<n> »
@@ -9,7 +9,8 @@ Tout est dans `fruit-drama/montage/` (doc : `montage/README.md`). La grammaire e
 **non négociable** et codée dans `montage/commun.py` + `montage/grammaire.py`.
 
 ## Déroulé
-1. **Vérifier le dossier** `fruit-drama/series/<histoire>/P<n>/` : `decoupage.json`, `clips/`, `voix/`.
+1. **Vérifier le dossier** `fruit-drama/series/<histoire>/P<n>/` : `decoupage.json`, `clips/`,
+   `voix.json` (écrit par /range : source de chaque réplique), `voix/` (répliques hors champ).
    Si `bible.json` manque dans `series/<histoire>/`, le créer (police Anton, taille 134, vert #39FF14).
 2. **Lancer** (en arrière-plan, 1 à 10 min selon le nombre de plans) :
    ```bash
@@ -25,15 +26,18 @@ Tout est dans `fruit-drama/montage/` (doc : `montage/README.md`). La grammaire e
 6. Commit + push (jamais `build/`, déjà ignoré).
 
 ## Ce que le script fait seul (ne pas refaire à la main)
-- in/out automatiques : 0,3 s jetées au début et à la fin ; plan avec voix → in à 0,3 s ;
-  plan sans voix → la portion qui bouge le plus.
+- in/out automatiques : 0,3 s jetées au début et à la fin ; réplique à l'écran → in 0,15 s avant
+  la phrase dans le clip ; plan sans voix → la portion qui bouge le plus.
 - Push-in 100→106 % si le clip est presque immobile (`camera: auto`), zoom_punch, ralenti
   minterpolate, flashback N&B + grain + vignette, flash blanc, éclair whip-pan + whoosh.
-- Voix : -16 LUFS chacune, J-cut (0,2 s), L-cut libre (une voix peut déborder sur les plans
-  suivants), ≤ 0,25 s entre deux répliques, `silence_avant` respecté, échos (réverb, -6 dB).
-- Sous-titres : alignement faster-whisper au mot (timestamps ElevenLabs si
-  `voix/<nom>.timestamps.json` existe), 1-3 mots, MAJUSCULES, mot vert = le mot écrit en
-  MAJUSCULES dans `texte`. Secours « énergie » signalé dans le rapport.
+- Réplique à l'écran : le son entier du clip du plan, calé sur l'image (synchro native), prolongé
+  après la coupe jusqu'à la fin de la phrase (L-cut) ; chevauchement avec la réplique d'avant signalé.
+- Réplique hors champ : `voix/<id>.wav` (clip voix nettoyé), J-cut (0,2 s), ≤ 0,25 s entre deux
+  répliques, `silence_avant` respecté, échos (réverb, -6 dB). Toutes les voix à -16 LUFS.
+- Ambiance des autres clips à -12 dB sous la musique (suit le ducking) ; flashbacks muets.
+- Sous-titres : alignement forcé faster-whisper sur le son Grok avec le texte du découpage,
+  1-3 mots, MAJUSCULES, mot vert = le mot écrit en MAJUSCULES dans `texte`. Taux de mots reconnus
+  par voix dans le rapport (🔴 < 85 % = à régénérer dans Grok). Secours « énergie » signalé.
 - Musique tirée au hasard dans `assets/musique/<dossier>/`, ducking sur la voix, SFX tirés
   dans `assets/sfx/<catégorie>/` ; banque vide → montage sans, signalé.
 - Clip ou voix absent → carton gris « MANQUANT <id> », listé dans le rapport.

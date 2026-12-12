@@ -56,3 +56,8 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 [2026-12-12] | « Un-ZÉRO » : mot vert non détecté (minuscules dans « Un ») et whisper écrit « un zéro » en 2 mots | Mot vert et appariement par parties de mot (séparateurs - et ') ; valider chaque CSV de voix avant le montage
 [2026-12-12] | sons_cc0 : crédits écrits seulement à la fin → un 403 Freesound en cours de route a laissé 8 sons sans crédit | Écrire chaque crédit juste après chaque téléchargement ; réessayer les 403/429 avec attente
 [2026-12-12] | les fichiers poussés par git n'ont pas de date utile (date du checkout) | Pour l'ordre des clips : pièces jointes copiées avec cp -p dans l'ordre du message, ou zip (dates conservées) ; planche de vérification obligatoire
+[2026-12-12] | whisper écrit « 15 heures » quand Grok dit « quinze heures » → mot compté non reconnu | normaliser les deux côtés (chiffres en lettres, s/x final muet) avant de compter les mots reconnus
+[2026-12-12] | transcription mise en cache déjà normalisée : un changement de normalisation a faussé les taux (92 % → 76 %) | stocker la transcription brute ou re-normaliser à chaque comparaison
+[2026-12-12] | taux 11/13 = 84,6 % affiché « 85 % » en rouge sous un seuil de 85 % | afficher les taux arrondis vers le bas quand on les compare à un seuil
+[2026-12-12] | voix à l'écran Grok : la phrase dure ~5 s alors que le gros plan fait 1,5 s, la réplique suivante (synchro fixe) la chevauche si les plans d'entre-deux sont trop courts | au découpage, prévoir ≥ durée de la réplique (≈ 5 s) de plans avant la réplique suivante
+

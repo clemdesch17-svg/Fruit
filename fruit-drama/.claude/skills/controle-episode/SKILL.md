@@ -20,7 +20,9 @@ Sorties : `series/<histoire>/P<n>/export/P<n>_rapport.md` et `P<n>_planche.jpg` 
 | Silences non voulus | aucun > 0,6 s (hors noir final et `silence_avant`) |
 | Niveau | -14 LUFS ±1, true peak ≤ -1 dBTP |
 | Sous-titres | chaque voix a les siens, chacun a sa voix |
-| Synchro | whisper ou ElevenLabs ; le secours « énergie » / « APPROX » est un KO à vérifier |
+| Synchro | alignement whisper ; le secours « énergie » / « APPROX » est un KO à vérifier |
+| Voix Grok | ≥ 85 % des mots reconnus par whisper ; 🔴 sinon (mot écorché → régénérer dans Grok) |
+| Règle bouche | ≤ 1,5 s de voix sur un gros plan / gros plan extrême du locuteur |
 | Ouverture | mouvement dès la première seconde |
 | Fichiers | aucun MANQUANT |
 

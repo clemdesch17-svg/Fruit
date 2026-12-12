@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SousTitre,Anton,134,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,9,4,5,90,170,0,1
+Style: Carte,Anton,190,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.00,0:00:03.36,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx108\fscy108\t(0,90,\fscx96\fscy96)}LE {\c&H14FF39&}TALENT{\c&HFFFFFF&} GAGNE
+Dialogue: 1,0:00:03.36,0:00:04.08,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DES MATCHS
+Dialogue: 1,0:00:04.08,0:00:04.72,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GAMIN
+Dialogue: 1,0:00:04.72,0:00:05.62,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LE TRAVAIL
+Dialogue: 1,0:00:05.62,0:00:06.08,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LUI
+Dialogue: 1,0:00:06.08,0:00:06.72,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IL GAGNE DES
+Dialogue: 1,0:00:06.72,0:00:07.50,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}CARRIÈRES
+Dialogue: 1,0:00:08.34,0:00:09.76,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JE M'ARRÊTERAI
+Dialogue: 1,0:00:09.76,0:00:10.42,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}QUAND CE VIEUX
+Dialogue: 1,0:00:10.42,0:00:11.16,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}{\c&H14FF39&}CON{\c&HFFFFFF&} DIRA MON
+Dialogue: 1,0:00:11.16,0:00:12.20,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx94\fscy94\t(0,90,\fscx84\fscy84)}NOM AVEC RESPECT
+Dialogue: 1,0:00:12.86,0:00:13.48,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PAS AVANT
+Dialogue: 1,0:00:14.40,0:00:16.39,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}T'ES {\c&H14FF39&}PRÊT{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.39,0:00:17.20,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GAMIN
+Dialogue: 1,0:00:18.04,0:00:18.74,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SIX MOIS QUE
+Dialogue: 1,0:00:18.74,0:00:19.48,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}J'ATTENDAIS DE
+Dialogue: 1,0:00:19.48,0:00:20.14,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}VOIR ÇA
+Dialogue: 1,0:00:20.32,0:00:21.33,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx110\fscy110\t(0,90,\fscx98\fscy98)}LEUR ATTAQUANT
+Dialogue: 1,0:00:21.33,0:00:21.97,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}S'EST CASSÉ LA
+Dialogue: 1,0:00:21.97,0:00:22.79,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JAMBE
+Dialogue: 1,0:00:22.79,0:00:23.23,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LE CLUB DU
+Dialogue: 1,0:00:23.23,0:00:23.83,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx104\fscy104\t(0,90,\fscx93\fscy93)}QUARTIER TE VEUT
+Dialogue: 1,0:00:23.83,0:00:24.60,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}POUR LA {\c&H14FF39&}FINALE{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.60,0:00:25.21,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SIX MOIS
+Dialogue: 1,0:00:25.21,0:00:25.63,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SAMEDI
+Dialogue: 1,0:00:25.63,0:00:26.39,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}QUINZE HEURES
+Dialogue: 1,0:00:26.80,0:00:27.68,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx97\fscy97\t(0,90,\fscx87\fscy87)}PLUS PERSONNE VA
+Dialogue: 1,0:00:27.68,0:00:28.59,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}RIRE DE {\c&H14FF39&}MOI{\c&HFFFFFF&}
+Dialogue: 9,0:00:29.20,0:00:30.40,Carte,,0,0,0,,{\an5\pos(540,960)\fad(60,0)\fscx125\fscy125\t(0,160,\fscx100\fscy100)}PARTIE 2

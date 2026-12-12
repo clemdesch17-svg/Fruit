@@ -155,6 +155,10 @@ def ecrire_ass(chemin, bib, plans, durees, mots_par_plan=None, decalage=0.0):
 def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, rappel=None):
     tmp = os.path.join(os.path.dirname(sortie), "_montage")
     os.makedirs(tmp, exist_ok=True)
+    # 0 bis) enlever le bourdonnement de fond de Grok (profil = fin muette de chaque clip)
+    if partie.get("debruiter"):
+        import debruiter
+        clips = [debruiter.debruiter(c, os.path.join(tmp, "propre"), prop=0.85) for c in clips]
     # 0) repérer les mots prononcés (sous-titres + coupe des silences)
     import transcrire
     mots = transcrire.mots_des_clips(clips, os.path.join(os.path.dirname(clips[0]), "mots.json"))

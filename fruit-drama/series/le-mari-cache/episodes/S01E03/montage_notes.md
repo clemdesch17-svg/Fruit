@@ -19,3 +19,4 @@
 - C10b : OK. Texte complet et juste, Fraisia furieuse, bouche bien animée, doigt loin de la bouche. Fond -48 dB. Parole dès 0.86 → garder 0.55-5.7.
 - C11 : bouche/visage OK, mais « quand même » est sorti « quand t'aimes » → couper après « comme ça » : garder 0-4.6. Sous-titre : « Mon amour... c'est moi, ta femme ! Tu vas pas me laisser comme ça ? ». Fond -35.7 dB → débruiteur.
 - C12 : OK. Texte juste (« ramasse » un peu traîné, Whisper hésite avec « ramassais » ; le sous-titre affiche RAMASSE). Coco calme, bouche bien animée. Blanc de 0.7 s entre « Moi » et « je » → 2 plans : 0-3.85 puis 4.3-6.2 avec punch. Fond -27.8 dB → débruiteur.
+- C13 : OK. Texte complet et juste, Coco ému, tête de coco, bouche animée. Blanc de 1.2 s avant « Adieu, chou » → 2 plans : 0-4.0 puis 4.85-6.1 avec punch. Fond -38.9 dB.

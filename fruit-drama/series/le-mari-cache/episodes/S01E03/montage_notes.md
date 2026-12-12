@@ -14,3 +14,4 @@
 | C06 v2 | 2,3-5,6 s | « midi » → « bisi » (3e échec sur « midi ») → on garde « Ce soir, on dort dans une villa avec piscine ! » ; fond très propre (-52 dB) |
 | C07 | 0,3-5,5 s | réplique complète 0,6-5,2 ; gros plan choc, sueur ; fond propre |
 - C08 : OK. Texte complet et juste (« boîte », « canapé » nets), bouche de Coco bien visible, Pruneau bouche fermée. Fond -32 dB → débruiteur. Garder 0-6.0.
+- C09 : OK. Texte complet et juste (« signature » net), bouche de Pruneau visible, téléphone loin du visage. Coco a la veste sans manches (accepté, il est flou derrière). Fond -38 dB. Garder 0-5.5.

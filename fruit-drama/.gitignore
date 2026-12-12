@@ -1,0 +1,5 @@
+# chaîne de montage : fichiers intermédiaires et vidéos de test
+series/*/P*/build/
+series/_test-*/P*/export/*.mp4
+series/_test-manquant/
+__pycache__/

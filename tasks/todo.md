@@ -55,8 +55,8 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [ ] P4 (P3/P4 = scènes de match : 1 action par clip, ralentis, gros plans pied/ballon, clips d'action muets)
 
 ## Chaîne de montage automatique (brief utilisateur 2026-12-12)
-- [ ] 1. Proposer arborescence + format decoupage.json définitifs → ATTENDRE OK
-- [ ] 2. monte_episode.py + test sur 5 clips factices (captures éclair 3 images, sous-titre mot vert, planche, rapport)
-- [ ] 3. controle_episode.py
+- [x] 1. Arborescence + format decoupage.json validés par l'utilisateur (9 types, mot vert dans texte, L-cut libre, musique par dossier, flashback, Anton)
+- [x] 2. monte_episode.py + test 5 clips factices (series/_test-montage/P1/export : captures, planche, rapport) + test MANQUANT
+- [x] 3. controle_episode.py (fait en même temps : nécessaire pour le rapport du test) — ATTENDRE OK utilisateur pour 4-5
 - [ ] 4. Skills montage-episode + controle-episode + commande « monte <histoire> P<n> »
 - [ ] 5. README (script → découpage → prompts → génération → voix → montage → contrôle)

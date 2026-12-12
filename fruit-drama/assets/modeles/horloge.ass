@@ -1,0 +1,3 @@
+; Horloge de match (ex. 90') en haut à gauche, bandeau rouge. Variables : {DEBUT} {FIN} {TEXTE}
+Style: Horloge,Anton,84,&H00FFFFFF,&H00FFFFFF,&H002020C8,&H002020C8,0,0,0,0,100,100,2,0,3,16,0,7,0,0,0,1
+Dialogue: 5,{DEBUT},{FIN},Horloge,,0,0,0,,{\an7\pos(80,240)\fad(100,0)}{TEXTE}

@@ -1,0 +1,3 @@
+; Style des sous-titres karaoké. {POLICE} et {TAILLE} viennent de bible.json (défaut Anton, 134 = 7 % de 1920).
+; Couleurs ASS = &HAABBGGRR. Blanc, contour noir épais, légère ombre. Position fixée par le script : \pos(540,1280) (2/3 de la hauteur).
+Style: SousTitre,{POLICE},{TAILLE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,9,4,5,90,170,0,1

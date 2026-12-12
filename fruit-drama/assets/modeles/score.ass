@@ -1,0 +1,3 @@
+; Score incrusté en haut, dans un bandeau bleu nuit. Variables : {DEBUT} {FIN} {TEXTE}
+Style: Score,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00402010,&H00402010,0,0,0,0,100,100,2,0,3,20,0,8,0,0,0,1
+Dialogue: 5,{DEBUT},{FIN},Score,,0,0,0,,{\an8\pos(540,250)\fad(100,0)\fscx115\fscy115\t(0,120,\fscx100\fscy100)}{TEXTE}

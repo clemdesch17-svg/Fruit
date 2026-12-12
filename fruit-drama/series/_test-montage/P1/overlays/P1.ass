@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SousTitre,Anton,134,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,9,4,5,90,170,0,1
+Style: Horloge,Anton,84,&H00FFFFFF,&H00FFFFFF,&H002020C8,&H002020C8,0,0,0,0,100,100,2,0,3,16,0,7,0,0,0,1
+Style: Notif,Anton,54,&H00202020,&H00202020,&H00F5F5F5,&H00F5F5F5,0,0,0,0,100,100,1,0,3,26,0,8,0,0,0,1
+Style: Score,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00402010,&H00402010,0,0,0,0,100,100,2,0,3,20,0,8,0,0,0,1
+Style: Carte,Anton,190,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.27,0:00:01.49,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LE {\c&H14FF39&}CLASICO{\c&HFFFFFF&} DES
+Dialogue: 1,0:00:01.49,0:00:02.09,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JEUNES
+Dialogue: 1,0:00:02.42,0:00:03.10,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}CE SOIR
+Dialogue: 1,0:00:03.10,0:00:04.45,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx99\fscy99\t(0,90,\fscx89\fscy89)}C'EST MON {\c&H14FF39&}MATCH{\c&HFFFFFF&}
+Dialogue: 1,0:00:04.56,0:00:05.73,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx88\fscy88\t(0,90,\fscx79\fscy79)}GOLDEN CHAMBRE LE
+Dialogue: 1,0:00:05.73,0:00:07.16,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx102\fscy102\t(0,90,\fscx91\fscy91)}BANC DU {\c&H14FF39&}POTAGER{\c&HFFFFFF&}
+Dialogue: 1,0:00:07.37,0:00:08.10,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}T'AS AUCUN
+Dialogue: 1,0:00:08.10,0:00:08.85,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}{\c&H14FF39&}TALENT{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.42,0:00:09.91,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TOI
+Dialogue: 1,0:00:09.91,0:00:11.19,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TU VAS {\c&H14FF39&}PAYER{\c&HFFFFFF&}
+Dialogue: 5,0:00:00.00,0:00:02.50,Horloge,,0,0,0,,{\an7\pos(80,240)\fad(100,0)}90'
+Dialogue: 5,0:00:04.50,0:00:07.10,Notif,,0,0,0,,{\an8\move(540,-140,540,300,0,220)\fad(0,150)\q2}Golden a publié une vidéo
+Dialogue: 5,0:00:09.50,0:00:12.50,Score,,0,0,0,,{\an8\pos(540,250)\fad(100,0)\fscx115\fscy115\t(0,120,\fscx100\fscy100)}2 - 2
+Dialogue: 9,0:00:13.10,0:00:14.30,Carte,,0,0,0,,{\an5\pos(540,960)\fad(60,0)\fscx125\fscy125\t(0,160,\fscx100\fscy100)}PARTIE 1

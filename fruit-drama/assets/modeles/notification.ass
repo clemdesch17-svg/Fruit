@@ -1,0 +1,3 @@
+; Notification de téléphone qui descend du haut. Variables : {DEBUT} {FIN} {TEXTE}
+Style: Notif,Anton,54,&H00202020,&H00202020,&H00F5F5F5,&H00F5F5F5,0,0,0,0,100,100,1,0,3,26,0,8,0,0,0,1
+Dialogue: 5,{DEBUT},{FIN},Notif,,0,0,0,,{\an8\move(540,-140,540,300,0,220)\fad(0,150)\q2}{TEXTE}

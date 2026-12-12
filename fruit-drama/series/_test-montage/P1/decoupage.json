@@ -1,0 +1,120 @@
+{
+  "histoire": "_test-montage",
+  "partie": 1,
+  "titre_carte": "PARTIE 1",
+  "fin": {
+    "noir": 0.6,
+    "carte": 1.2,
+    "sfx": "boom"
+  },
+  "musique": [
+    {
+      "de": 0.0,
+      "a": null,
+      "piste": "tension"
+    }
+  ],
+  "plans": [
+    {
+      "id": "P1-01",
+      "clip": "clips/P1-01.mp4",
+      "duree": 2.5,
+      "type": "ensemble",
+      "camera": "auto",
+      "transition_entree": "coupe",
+      "voix": [
+        {
+          "fichier": "voix/P1-V01.mp3",
+          "locuteur": "commentateur",
+          "texte": "Le CLASICO des jeunes !"
+        }
+      ],
+      "sfx": [
+        {
+          "categorie": "crowd",
+          "debut_dans_plan": 0.0,
+          "gain_db": -10
+        }
+      ],
+      "overlay": {
+        "modele": "horloge",
+        "texte": "90'"
+      }
+    },
+    {
+      "id": "P1-02",
+      "clip": "clips/P1-02.mp4",
+      "duree": 2.0,
+      "type": "gros_plan_extreme",
+      "transition_entree": "eclair",
+      "voix": [
+        {
+          "fichier": "voix/P1-V02.mp3",
+          "locuteur": "golden",
+          "texte": "Ce soir, c'est mon MATCH."
+        }
+      ]
+    },
+    {
+      "id": "P1-03",
+      "clip": "clips/P1-03.mp4",
+      "duree": 2.6,
+      "type": "insert",
+      "transition_entree": "coupe",
+      "vitesse": 0.5,
+      "voix": [
+        {
+          "fichier": "voix/P1-V03.mp3",
+          "locuteur": "commentateur",
+          "texte": "Golden chambre le banc du POTAGER !"
+        }
+      ],
+      "overlay": {
+        "modele": "notification",
+        "texte": "Golden a publié une vidéo"
+      }
+    },
+    {
+      "id": "P1-04",
+      "clip": "clips/P1-04.mp4",
+      "duree": 2.4,
+      "type": "face_a_face",
+      "transition_entree": "eclair",
+      "flashback": true,
+      "zoom_punch": {
+        "echelle": 1.6,
+        "centre": [
+          0.5,
+          0.35
+        ]
+      },
+      "voix": [
+        {
+          "fichier": "voix/P1-V04.mp3",
+          "locuteur": "celeri",
+          "texte": "T'as aucun TALENT…",
+          "echo": true
+        }
+      ]
+    },
+    {
+      "id": "P1-05",
+      "clip": "clips/P1-05.mp4",
+      "duree": 3.0,
+      "type": "contre_plongee",
+      "transition_entree": "flash_blanc",
+      "silence_avant": 0.5,
+      "voix": [
+        {
+          "fichier": "voix/P1-V05.mp3",
+          "locuteur": "golden",
+          "texte": "Toi… tu vas PAYER."
+        }
+      ],
+      "overlay": {
+        "modele": "score",
+        "texte": "2 - 2"
+      }
+    }
+  ]
+}

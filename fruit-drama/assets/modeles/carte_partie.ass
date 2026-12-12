@@ -1,0 +1,3 @@
+; Carte de fin « PARTIE N » sur fond noir, après 0,6 s de noir. Variables : {DEBUT} {FIN} {TEXTE}
+Style: Carte,Anton,190,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,0,0,0,1
+Dialogue: 9,{DEBUT},{FIN},Carte,,0,0,0,,{\an5\pos(540,960)\fad(60,0)\fscx125\fscy125\t(0,160,\fscx100\fscy100)}{TEXTE}

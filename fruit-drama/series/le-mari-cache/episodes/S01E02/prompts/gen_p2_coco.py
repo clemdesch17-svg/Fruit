@@ -63,8 +63,8 @@ clips=[
  "a slow push-in on Coco","Coco straightens Pino's collar for him with a subtle half-smile; Pino sweats, frozen.",
  ("COCO","on the left, the coconut man in the cream-white suit","Toi, tu dois être le cavalier. Profite bien du buffet... c'est ton dernier repas gratuit.","calm, ice cold, subtle half-smile")),
 ("C09","Coco au micro",["COCO_AFTER"],SCENE,
- "medium close-up: Coco on stage at the microphone (the microphone is low, below his chin, never covering his mouth), in the spotlight, looking down at someone in the crowd, calm and cold, his face and mouth clearly visible.",
- "a very slow push-in on his face","Coco holds the microphone stand and looks at Fraisia in the crowd, calm, never smiles.",
+ "medium close-up: Coco on stage in the spotlight, holding a handheld microphone in his right hand just in front of his chin, slightly to the side so his mouth stays fully visible, lips slightly parted as if about to speak, looking down at someone in the crowd, cold and serious, never smiles.",
+ "a very slow push-in on his face, his mouth always in frame","Coco speaks into the handheld microphone he already holds near his chin, looking at Fraisia in the crowd, cold, never smiles; he does not move the microphone away from his mouth.",
  ("COCO","the coconut man in the cream-white suit","Ce matin, ma femme m'a appelé gros tas. Ce soir... je suis son patron.","calm, cold, every word weighs")),
 ("C09b","Promotion annulée",["PRUNEAU"],SCENE,
  "medium close-up: Mr Pruneau at the microphone next to the stage, adjusting his glasses, cold polite smile, his face and mouth clearly visible.",
@@ -95,7 +95,7 @@ for cid,label,refs,dec,shot,cam,action,dia in clips:
     others=[r for r in refs if not r.startswith(k)]
     shut=" ".join(f"{NOM[r][0]} keeps {NOM[r][1]} mouth closed." for r in others)
     poss="her" if k=="FRAISIA" else "his"
-    mouth=f" {k} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time."+(" His lips move clearly through his short beard." if k=="COCO" else "")
+    mouth=f" {k} speaks out loud on screen (not a voice-over, not a thought): {poss} mouth opens and closes on every syllable, perfectly lip-synced, {poss} mouth stays visible in frame the whole time."+(" His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement." if k=="COCO" else "")
     w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}. No cuts.\nSame characters, no morphing, nobody looks at the camera.\nAction: {action}\nOnly {k} speaks ({pos}). {shut}\n{k}'s voice: {VS[k]}, {dl}, pronounces every word distinctly, the sentence lasts about 5 seconds.{mouth}\nAt the very first frame, {k} says once, in French: \"{l}\"\nThen silence, mouth closed, until the end. No other words.\nSound: voice only. No music, no sound effects, no background noise. No subtitles, no text.\n```\n")
 open("LISTE_PLANS.md","w").write("\n".join(o))
 print(len(clips),"clips")

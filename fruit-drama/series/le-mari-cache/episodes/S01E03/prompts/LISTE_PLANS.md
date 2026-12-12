@@ -18,7 +18,7 @@ Only PINO speaks (the pineapple man in the electric blue suit). Fraisia keeps he
 PINO's voice: nasal, drawling, smug and cocky, clear diction, greedy, cocky, excited, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Dans deux minutes, ma belle, tout l'argent de ton mari arrive sur mon compte."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C01b — Fraisia : le pigeon
@@ -37,7 +37,7 @@ Only FRAISIA speaks (the strawberry woman in the ivory blazer). Pino keeps his m
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, mean, smug, mocking, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Et il a signé sans lire. Une procuration, mon chéri. Le pigeon parfait."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C02 — Pruneau a le téléphone de Pino
@@ -56,7 +56,7 @@ Only PRUNEAU speaks (on the left, the old prune man). Coco keeps his mouth close
 PRUNEAU's voice: very old, thin, trembling, polite, serious, slow, a little worried, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Patron, Pino a rendu son téléphone hier soir. Il y a un vocal. Écoutez."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C03 — Le vocal de Fraisia (hier soir)
@@ -75,7 +75,7 @@ Only FRAISIA speaks (the strawberry woman in the gold gown).
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, evil, delighted, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "C'est bon, mon cœur, il a signé. Demain à midi, on prend tout son argent."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C04 — Coco comprend
@@ -94,7 +94,7 @@ Only COCO speaks (the coconut man in the cream-white suit).
 COCO's voice: deep, warm, calm and confident, clear, well articulated, hurt, cold, slow, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Hier soir, ma femme m'a pas pardonné. Elle a fait semblant... pour me voler."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C04b — 11 h 58
@@ -113,7 +113,7 @@ Only PRUNEAU speaks (the old prune man).
 PRUNEAU's voice: very old, thin, trembling, polite, worried, urgent but polite, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Il est onze heures cinquante-huit, patron. L'argent part dans deux minutes. On bloque ?"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C05 — Coco laisse faire
@@ -132,7 +132,7 @@ Only COCO speaks (the coconut man in the cream-white suit).
 COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Non. Laisse partir. Je veux voir leur tête quand ils verront le compte."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C06 — Midi
@@ -151,7 +151,7 @@ Only FRAISIA speaks (the strawberry woman in the ivory blazer). Pino keeps his m
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, excited, greedy, loud, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "C'est midi ! Vas-y, clique ! Ce soir, on dort dans une villa, mon chéri !"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C07 — 12 euros
@@ -170,7 +170,7 @@ Only PINO speaks (the pineapple man in the electric blue suit). Fraisia keeps he
 PINO's voice: nasal, drawling, smug and cocky, clear diction, panicked, shocked, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "Attends... douze euros ?! Il y a douze euros sur son compte ! C'est quoi ce délire ?!"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C08 — Coco entre
@@ -189,7 +189,7 @@ Only COCO speaks (the coconut man in the cream-white suit). Mr Pruneau keeps his
 COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, a small smile in the voice, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Rien n'est à mon nom, chou. Ni la boîte, ni la maison. Même pas le canapé."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C09 — La preuve
@@ -208,7 +208,7 @@ Only PRUNEAU speaks (the old prune man). Coco keeps his mouth closed.
 PRUNEAU's voice: very old, thin, trembling, polite, cold, polite, slow, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Tout appartient à la fondation. Et cette procuration, c'est une preuve. La police arrive."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C10 — Pino balance Fraisia
@@ -227,7 +227,7 @@ Only PINO speaks (the pineapple man in the electric blue suit). Fraisia keeps he
 PINO's voice: nasal, drawling, smug and cocky, clear diction, panicked, cowardly, high, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PINO says once, in French: "C'est elle ! C'est son idée à elle ! Moi, j'ai juste cliqué sur le bouton !"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C10b — Fraisia : espèce de lâche
@@ -246,7 +246,7 @@ Only FRAISIA speaks (the strawberry woman in the ivory blazer). Pino keeps his m
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, furious, shrill, disgusted, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Espèce de lâche ! Tu m'avais promis une villa, et t'as même pas de voiture !"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C11 — Fraisia supplie
@@ -265,7 +265,7 @@ Only FRAISIA speaks (the strawberry woman in the ivory blazer).
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, crying, begging, fake sweet, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Coco... c'est moi, ta femme ! Tu vas pas me laisser comme ça, quand même ?"
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C12 — Coco ramasse ses affaires
@@ -284,7 +284,7 @@ Only COCO speaks (the coconut man in the cream-white suit).
 COCO's voice: deep, warm, calm and confident, clear, well articulated, calm, cold, every word weighs, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Le premier jour, tu m'as dit de ramasser mes poils. Moi, je ramasse mes affaires."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C13 — Adieu
@@ -303,7 +303,7 @@ Only COCO speaks (the coconut man in the cream-white suit).
 COCO's voice: deep, warm, calm and confident, clear, well articulated, soft, sad, at peace, pronounces every word distinctly, the sentence lasts about 5 seconds. COCO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time. His beard is short so his lips are clearly visible: his mouth opens wide on every word, teeth visible, strong jaw movement.
 At the very first frame, COCO says once, in French: "Je voulais juste qu'on m'aime pour moi. Pas pour mon argent. Adieu, chou."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```
 
 ## C14 — FIN — Fraisia seule
@@ -322,5 +322,5 @@ Only FRAISIA speaks (the strawberry woman in the ivory blazer).
 FRAISIA's voice: high-pitched, nasal, clear diction, normal speed, broken, crying, bitter laugh, pronounces every word distinctly, the sentence lasts about 5 seconds. FRAISIA speaks out loud on screen (not a voice-over, not a thought): her mouth opens and closes on every syllable, perfectly lip-synced, her mouth stays visible in frame the whole time.
 At the very first frame, FRAISIA says once, in French: "Il est parti... Et il m'a laissé quoi ? Ses poils... et douze euros."
 Then silence, mouth closed, until the end. No other words.
-Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
+Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

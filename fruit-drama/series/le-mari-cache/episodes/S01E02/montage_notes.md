@@ -19,3 +19,4 @@
 | C09 v2 | 0-5,9 s | réplique complète 0-5,5 (« gros tas » un peu collé), micro à main devant le menton, bouche qui bouge bien, tête coco OK ; plan plus large que prévu |
 | C09b | 0-5,8 s | « Et monsieur Pino, votre promotion est annulée. » net (0-3,4) ; « Rendez votre badge à la sortie » : « sortie » mâché (« foirtie ») — gardé, le sous-titre écrit SORTIE ; bouche OK, mains sur la canne |
 | C10 | 0-6 s | réplique parfaite 0-5,6 ; larmes, bouche qui bouge, mains tendues vers la scène, couettes vertes |
+| C10b | 0-5,7 s | réplique parfaite 0-5,4, bouche qui bouge, micro devant le menton, tête coco OK (même cadre que le C09 : alterner avec le C10 au montage) |

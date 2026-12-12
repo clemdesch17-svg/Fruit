@@ -1,0 +1,225 @@
+{
+ "partie": 2,
+ "total": 4,
+ "accroche": null,
+ "accroche_duree": 2.8,
+ "debruiter": true,
+ "justification_duree": "répliques complètes de ~5-6 s (règle série, 1 perso par clip)",
+ "plans": [
+  {
+   "id": "01",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Quatre heures cinquante-neuf. T'as de la CHANCE, gamin. Une seconde de plus, et je partais."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.1,
+   "raison": "rendez-vous tenu, ton sec"
+  },
+  {
+   "id": "02",
+   "role": "contexte",
+   "clip": "C02.mp4",
+   "repliques": [],
+   "debut": 2.5,
+   "fin": 7.0,
+   "raison": "pneu dans les escaliers, chute"
+  },
+  {
+   "id": "03",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Relève-toi, MINABLE. Le sol, c'est pas ton ami. Encore dix fois, et sans pleurer."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.1,
+   "raison": "dureté du coach"
+  },
+  {
+   "id": "04",
+   "role": "escalade",
+   "clip": "C04.mp4",
+   "repliques": [
+    {
+     "perso": "GOLDEN",
+     "texte": "Regardez ce CLOWN qui s'écrase dans les escaliers. Deux millions de vues, ce RATÉ !"
+    }
+   ],
+   "debut": 0.5,
+   "fin": 5.55,
+   "raison": "humiliation publique (rires coupés, punch = cache crampons)",
+   "punch": 1.06
+  },
+  {
+   "id": "05",
+   "role": "escalade",
+   "clip": "C05.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Rigolez bien, bande de BOUFFONS. Dans six mois, c'est vous qui allez PLEURER."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.6,
+   "raison": "promesse"
+  },
+  {
+   "id": "06",
+   "role": "relance",
+   "clip": "C06.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "Trois buts ? Le numéro dix d'en face en a mis QUATRE. Tu me fais HONTE."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.0,
+   "raison": "Golden humilié par son père"
+  },
+  {
+   "id": "07",
+   "role": "escalade",
+   "clip": "C07.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Le TALENT gagne des matchs, gamin. Le TRAVAIL, lui, il gagne des carrières."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.6,
+   "raison": "montage d'entraînement"
+  },
+  {
+   "id": "08",
+   "role": "escalade",
+   "clip": "C08.mp4",
+   "repliques": [
+    {
+     "perso": "MAMAN",
+     "texte": "Il est MINUIT, mon chéri. Repose-toi un peu, tu vas finir par te tuer."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "six mois plus tard"
+  },
+  {
+   "id": "09",
+   "role": "escalade",
+   "clip": "C09.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Je m'arrêterai quand ce vieux CON dira mon nom avec RESPECT. Pas avant."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.7,
+   "raison": "détermination"
+  },
+  {
+   "id": "10",
+   "role": "climax",
+   "clip": "C10_muet.mp4",
+   "repliques": [],
+   "debut": 2.8,
+   "fin": 6.0,
+   "raison": "contrôle parfait (muet)"
+  },
+  {
+   "id": "11",
+   "role": "climax",
+   "clip": "C11.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "T'es PRÊT, gamin. Six mois que j'attendais de voir ça."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.9,
+   "raison": "premier sourire"
+  },
+  {
+   "id": "12",
+   "role": "climax",
+   "clip": "C12.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Six mois. Plus personne va RIRE de moi. Plus JAMAIS."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.7,
+   "raison": "transformation"
+  },
+  {
+   "id": "13",
+   "role": "cliffhanger",
+   "clip": "C13.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Leur attaquant s'est cassé la jambe. Le club du quartier te veut pour la FINALE. Samedi, quinze heures."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.1,
+   "raison": "l'appel"
+  },
+  {
+   "id": "14",
+   "role": "cliffhanger",
+   "clip": "C14.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "La finale ? Contre QUI ? Dis-moi que c'est eux. Dis-moi que c'est ces BOUFFONS en blanc et or."
+    }
+   ],
+   "debut": 0.4,
+   "fin": 5.8,
+   "raison": "il veut sa revanche"
+  },
+  {
+   "id": "15",
+   "role": "cliffhanger",
+   "clip": "C15.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Contre le REAL. Golden sera sur le terrain. Et son PÈRE sera en tribune, à te regarder."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.4,
+   "raison": "l'enjeu"
+  },
+  {
+   "id": "16",
+   "role": "cliffhanger",
+   "clip": "C16.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "PARFAIT. Qu'ils viennent tous. Samedi, je vais les DÉTRUIRE devant tout le stade."
+    }
+   ],
+   "debut": 0,
+   "fin": 7.5,
+   "raison": "sourire froid = fin"
+  }
+ ]
+}

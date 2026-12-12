@@ -18,3 +18,4 @@
 | C13 | 0-6.1 | OK, texte exact, 17 mots en 6 s (test débit vif réussi). Fond -29.5 dB. |
 | C14 | 0.4-5.8 | OK, texte exact (19 mots). Pato se retourne vers Céleri, gros plan furieux. Fond -32.5 dB. |
 | C15 | 0-6.4 | Passable : « Golden » ≈ « Goldman », « terrain » un peu mâché (« ternin ») ; le reste net. Lisible avec sous-titres. Céleri dur, plan serré final. Fond -27.6 dB. |
+| C16 | 0-7.5 | OK, texte exact (« stade » un peu « sade »). Lancé de l'image de C13 : Pato se tourne, finit sur un sourire froid (cliffhanger). Petit écusson sur le maillot en fin (accepté). Fond -21 dB → débruiteur. |

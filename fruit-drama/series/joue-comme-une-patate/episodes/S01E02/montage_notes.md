@@ -11,3 +11,4 @@
 | C08 | 0-5.5 | OK, texte exact, Maman épuisée/inquiète, Pato « après » fait ses pompes. Fond -35.7 dB. |
 | C09 v1 | REJETÉ (utilisateur) | « reposerai » → « repèserai », Pato tourné vers la caméra dos à sa mère (regard incohérent), visage trop humain. Refait : 3/4 profil face à Maman, « Je m'arrêterai ». |
 | C09 v2 | 0-5.7 | OK, texte exact (« vieux con » ≈ « vieil con »). Lancé depuis l'image de C08 : Pato regarde en l'air, pas vers sa mère (passe comme une promesse). Fond -42.8 dB. |
+| C10 v1 | REJETÉ (utilisateur) | « slow motion » → ballon qui flotte, trop mou, pas naturel ; bruits de fond (-18 dB, impacts/ambiance). Refait vitesse réelle, cadrage plus serré, plan muet = son coupé au montage. |

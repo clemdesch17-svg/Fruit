@@ -24,6 +24,7 @@ from commun import (DUREE_MAX, DUREE_MAX_FINAL, FINAL_LUFS, FINAL_TP, MOYENNE_MA
 
 DUREE_EPISODE = (85.0, 95.0)
 MIN_INSERTS, MIN_REACTIONS, MIN_ECLAIRS = 6, 4, 3
+BOUCHE_MAX = 1.5          # secondes de parole max sur le gros plan du locuteur (règle bouche)
 SILENCE_MAX = 0.6
 SEUIL_MOUVEMENT_OUVERTURE = 0.3
 
@@ -142,6 +143,28 @@ def controler(histoire: str, partie: str) -> int:
           f"{len(tl['voix']) - len(secours)}/{len(tl['voix'])} voix", secours)
     verif(not ecarts, "Chaque voix a ses sous-titres (et inversement)",
           f"{len(tl['voix'])} voix, {len(tl['sous_titres'])} sous-titres ; synchro : {', '.join(methodes)}", ecarts)
+
+    # 5 bis. règle bouche : une bouche visible ne dit pas plus de 1,5 s (le reste hors champ, L-cut)
+    parole: dict[str, list[tuple[float, float]]] = {}
+    for e in tl["sous_titres"]:
+        parole.setdefault(e["voix"], []).append((e["debut"], e["fin"]))
+    bouches = []
+    for p in plans:
+        if p["type"] not in ("gros_plan", "gros_plan_extreme"):
+            continue
+        for v in tl["voix"]:
+            # locuteur à l'écran : listé dans « personnages », ou plan qui porte la voix s'il n'y a pas de liste
+            visible = (v["locuteur"] in p["personnages"]) if p.get("personnages") else v["plan"] == p["id"]
+            if not visible:
+                continue
+            dedans = sum(max(0.0, min(b, p["fin"]) - max(a, p["debut"]))
+                         for a, b in parole.get(v["fichier"], [(v["debut"], v["fin"])]))
+            if dedans > BOUCHE_MAX + 0.05:
+                bouches.append(f"**{p['id']}** — {p['type']} de {v['locuteur']} : {dedans:.1f} s de "
+                               f"{Path(v['fichier']).name} sur sa bouche → couper le plan à ~1,5 s et "
+                               f"finir la réplique hors champ (réaction, insert ou plan de dos)")
+    verif(not bouches, f"Règle bouche : pas plus de {BOUCHE_MAX} s de voix sur le gros plan du locuteur",
+          f"{len(bouches)} plan(s)", bouches)
 
     # 6. mouvement dès la première seconde
     im = lire_images(final, 90, 160, gris=True, filtre="trim=0:1").astype(np.float32)

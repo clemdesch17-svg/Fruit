@@ -545,7 +545,7 @@ class Monteur:
                                             "silence_avant", "camera")},
                        "clip": p.get("clip"), "debut": t["debut"], "fin": t["fin"], "duree": t["fin"] - t["debut"],
                        "overlay": p["overlay"], "decision": j["decisions"][p["id"]],
-                       "nb_voix": len(p["voix"])}
+                       "nb_voix": len(p["voix"]), "personnages": p.get("personnages")}
                       for p, t in zip(self.plans, self.tl)],
             "voix": voix, "sous_titres": evts, "sfx": getattr(self, "sfx_poses", []),
             "musique": getattr(self, "musiques", []),

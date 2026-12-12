@@ -171,12 +171,27 @@ class Rangeur:
             raise SystemExit("Pas de decoupage.json : dépose-le dans fruit-drama/inbox/ puis relance.")
         return json.loads(f.read_text(encoding="utf-8"))["plans"]
 
+    @staticmethod
+    def reutilise(p: dict) -> str | None:
+        """None si le plan attend son propre clip ; sinon ce qu'il réutilise (id d'un autre plan
+        de la partie — règle « un clip, plusieurs plans » — ou chemin d'un clip de flashback)."""
+        clip = p.get("clip")
+        if not clip:
+            return None
+        c = Path(clip)
+        if c.parent.name == "clips" and len(c.parts) == 2:
+            return None if c.stem == p["id"] else c.stem
+        return clip
+
+    def a_tourner(self) -> list[str]:
+        return [p["id"] for p in self.plans() if not self.reutilise(p)]
+
     def _signature(self, nom: str) -> np.ndarray:
         im = lire_images(self.dossier / "bruts" / nom, 48, 85, gris=True, filtre="trim=0:0.2")
         return im[0].astype(np.float32) if len(im) else np.zeros((85, 48), np.float32)
 
     def attribuer(self, nouveaux: list[str], pour: str | None):
-        ids = [p["id"] for p in self.plans()]
+        ids = self.a_tourner()
         nouveaux = sorted(nouveaux, key=lambda n: (self.etat["clips"][n]["date"], n))
         if not nouveaux:
             return
@@ -290,7 +305,9 @@ class Rangeur:
 
     # ------------------------------------------------------- ajustements
     def decaler(self, depuis: str, de: int):
-        ids = [p["id"] for p in self.plans()]
+        ids = self.a_tourner()
+        if depuis not in ids:
+            raise SystemExit(f"{depuis} réutilise le clip d'un autre plan : décale à partir d'un plan qui a son propre clip")
         k0 = ids.index(depuis)
         for c in self.etat["clips"].values():
             if c["plan"] in ids and ids.index(c["plan"]) >= k0:
@@ -303,8 +320,8 @@ class Rangeur:
     def placer(self, brut: str, plan: str):
         if brut not in self.etat["clips"]:
             raise SystemExit(f"Clip inconnu : {brut} (voir bruts/)")
-        if plan not in [p["id"] for p in self.plans()]:
-            raise SystemExit(f"Plan inconnu : {plan}")
+        if plan not in self.a_tourner():
+            raise SystemExit(f"Plan inconnu ou qui réutilise le clip d'un autre plan : {plan}")
         self._ajouter_version(brut, plan)
         self.notes.append(f"{brut} placé sur {plan}")
 
@@ -415,6 +432,15 @@ class Rangeur:
             versions = sorted(par_plan.get(p["id"], []), key=lambda x: x[1]["version"])
             persos = p.get("personnages") or sorted({v.get("locuteur", "") for v in p.get("voix", [])} - {""})
             desc = f"{p.get('type', '?')} · {', '.join(persos) if persos else '—'}"
+            src_autre = self.reutilise(p)
+            if src_autre:
+                f = self.dossier / p["clip"]          # / d'un chemin absolu = le chemin absolu
+                im = lire_images(f, cw, ih, filtre="trim=0:0.1") if f.is_file() else []
+                quoi = "flashback" if p.get("flashback") else "même clip"
+                cellules.append((p["id"], desc, p.get("description", ""), im[0] if len(im) else None,
+                                 f"{quoi} que {src_autre[:26]}" + ("" if f.is_file() else " (PAS ENCORE LÀ)") + "\n"
+                                 + voix_txt(p).strip(" ·"), False))
+                continue
             if not versions:
                 cellules.append((p["id"], desc, p.get("description", ""), None, "PAS DE CLIP" + voix_txt(p), False))
             for nom, c in versions:
@@ -464,7 +490,12 @@ class Rangeur:
     def bilan(self) -> tuple[Path, bool]:
         plans = self.plans()
         avec = {c["plan"] for c in self.etat["clips"].values() if c["plan"]}
-        sans_clip = [p["id"] for p in plans if p["id"] not in avec]
+        sans_clip = [p["id"] for p in plans if not self.reutilise(p) and p["id"] not in avec]
+        for p in plans:   # plans qui réutilisent un clip : la source doit exister (flashback)
+            src = self.reutilise(p)
+            if src and src not in {q["id"] for q in plans}:
+                if not (self.dossier / p["clip"]).is_file():
+                    sans_clip.append(f"{p['id']} (flashback introuvable : {p['clip']})")
         voix_dispo = {f.name for f in (self.dossier / "voix").iterdir()}
         voix_manq = [f"{f} ({next(p['id'] for p in plans for v in p.get('voix', []) if Path(v['fichier']).name == f)})"
                      for f, _ in self.textes_voix() if f not in voix_dispo]
@@ -486,7 +517,9 @@ class Rangeur:
             for n, c in sorted(par_plan.get(p["id"], []), key=lambda x: x[1]["version"]):
                 tag = f"v{c['version']}" + (" ★ gardée" if c.get("choisi") and len(par_plan[p['id']]) > 1 else "")
                 L.append(f"| {p['id']} | {p.get('type', '')} | {n} | {horodatage(c['date'])} | {tag} |")
-            if p["id"] not in par_plan:
+            if self.reutilise(p):
+                L.append(f"| {p['id']} | {p.get('type', '')} | réutilise {self.reutilise(p)} | | |")
+            elif p["id"] not in par_plan:
                 L.append(f"| {p['id']} | {p.get('type', '')} | **MANQUANT** | | |")
         L += ["", "## Voix déposées", ""]
         for n, v in self.etat["voix"].items():

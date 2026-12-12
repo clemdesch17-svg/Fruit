@@ -244,7 +244,7 @@ def assembler(dossier_serie, bib, partie, clips, sortie, couper=True, fin=4.0, r
     # sous-titres calés sur le moment où chaque mot est prononcé
     ecrire_ass(ass, bib, plans, durees, mots_par_plan, decalage=rappel_dur)
     n, tot = partie["partie"], partie["total"]
-    suite = f"PARTIE {n + 1} ?" if n < tot else "SAISON 2 ?"
+    suite = partie.get("fin_texte") or (f"PARTIE {n + 1} ?" if n < tot else "SAISON 2 ?")
     police = FICHIER_POLICE
     vf = ("eq=contrast=1.07:saturation=1.15:gamma=0.98,unsharp=5:5:0.7:5:5:0.0,"
           f"ass='{ass}':fontsdir='{DOSSIER_POLICES}'")

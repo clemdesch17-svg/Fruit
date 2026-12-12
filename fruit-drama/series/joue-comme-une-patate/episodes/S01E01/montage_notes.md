@@ -8,5 +8,6 @@
 - C06 : OK. Réplique complète et juste, Maman en larmes qui relève la tête, bouche animée. Blanc 0.8 s entre les 2 phrases (OK). Fond -32.7 dB. Garder 0-5.95.
 - C07 : OK. « Ferme-la, la bonniche. Demain, sept heures, chez moi. Et tu nettoies mes chiottes. » net (« chiottes » passe). Lancé depuis le plan large (pas depart_C07), raccord OK. Blanc 1.1 s après « bonniche » → 2 plans : 0-1.6 + 2.3-6.1 punch. Fond -24 dB → débruiteur.
 - C08 : OK. « Non » à peine audible (sanglot) puis « retenu. Six ans à me tuer à l'entraînement, et ils m'ont jeté comme un déchet. » net. Pato en larmes, bouche animée. Fond -34 dB. Garder 0-5.5.
-- C09 v1 : REJET. Texte juste, mais écussons FC Barcelone sur les maillots accrochés + bannière au mur, virgule Nike sur le crampon de Golden ; Golden sourit gentiment au lieu d'être cruel. À refaire (décor sans maillots ni bannière).
+- C09 : GARDÉ (décision utilisateur : logo Barça accepté). Texte juste, mais écussons FC Barcelone sur les maillots accrochés + bannière au mur, virgule Nike sur le crampon de Golden ; Golden sourit gentiment au lieu d'être cruel. À refaire (décor sans maillots ni bannière).
 - C08 : ⚠ petite virgule sur le crampon droit de Pato (1re seconde, plan large) → punch/zoom au montage si visible.
+  → Garder 0-5.5.

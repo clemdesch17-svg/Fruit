@@ -12,3 +12,4 @@
 | C05 | 0-5,7 s | réplique 0-5,5 (« compte » un peu « conte », OK) ; demi-sourire froid. ⚠ bourdonnement grave de fond (-24 dB) → débruitage auto au montage (pipeline/debruiter.py, « debruiter »: true) |
 | C06 v1 | REJET | « Vas-y, clique » → « Rajirplique », phrase étirée à 7 s ; elle pointe vers la caméra |
 | C06 v2 | 2,3-5,6 s | « midi » → « bisi » (3e échec sur « midi ») → on garde « Ce soir, on dort dans une villa avec piscine ! » ; fond très propre (-52 dB) |
+| C07 | 0,3-5,5 s | réplique complète 0,6-5,2 ; gros plan choc, sueur ; fond propre |

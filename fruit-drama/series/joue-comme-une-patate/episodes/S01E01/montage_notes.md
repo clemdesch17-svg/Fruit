@@ -15,3 +15,4 @@
 | C11 | 4.5-7.5 | muet OK : larmes → rage, push-in sur le visage (fin = meilleur moment). Golden plutôt « inquiet » que moqueur, peu visible à la fin. Écussons Barça au fond (accepté). Pas de voix (whisper : rien). |
 | C12 | 0.8-5.8 | OK, texte exact (whisper ≥0.76), nuit pluie, aucun logo. Voix 1.0→5.4 s. |
 | C13 | 0-5.6 | OK, texte exact, pas de cure-dent, Céleri très dur. Voix 0→5.3 s. |
+| C14 | 0-5.6 | OK, texte exact (re-vérifié). Lancé depuis l'image de C13 : Pato se retourne, Céleri derrière bouche fermée. Plan final serré sur Pato déterminé. |

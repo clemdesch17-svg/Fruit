@@ -26,7 +26,7 @@ clips=[
  "a quick push-in on Golden","Golden laughs and points down at Pato with one hand at chest height; Pato stays in the mud.",
  ("GOLDEN","Regardez-moi ce bouffon par terre. T'es vraiment le joueur le plus nul du terrain.","mocking, laughing, loud and clear")),
 ("C02","Golden : t'es fait pour la boue",["GOLDEN","PATO_BEFORE"],TERRAIN,
- "medium close-up: Golden looking down with contempt, the ball under his foot, Pato getting up behind him, his face covered in mud, mouth closed; Golden's lips slightly parted.",
+ "medium close-up: Golden looking down with contempt, the ball under his foot, Pato getting up on his knees behind him, his face covered in mud, sad and humiliated, never smiling, mouth closed; Golden's lips slightly parted.",
  "a slow push-in on Golden's face","Golden looks down at Pato with contempt, his foot on the ball; Pato keeps his mouth closed.",
  ("GOLDEN","Relève-toi, minable. Ici, c'est du foot, pas un club pour les ratés comme toi.","contemptuous, cold, loud and clear")),
 ("C03","M. Golden : la chose qui tombe",["MR_GOLDEN","MAMAN"],TRIBUNE,
@@ -88,11 +88,11 @@ clips=[
 ]
 o=[]; w=o.append
 w("# JOUE COMME UNE PATATE — Partie 1 « Tu réussiras jamais » — prompts Grok\n")
-w("**Joins à chaque image :** la planche casting (image1). Image → tu me l'envoies → vidéo Grok Imagine 6 s. Voix seule, un seul perso parle par clip.\n")
+w("**Joins à chaque image :** la planche casting (image1) + references/ref_style_visuel.png (image2, style seulement). Image → tu me l'envoies → vidéo Grok Imagine 6 s. Voix seule, un seul perso parle par clip.\n")
 for cid,label,refs,dec,shot,cam,action,dia in clips:
     use=", ".join(POS[k] for k in refs)
     chars=" ".join(f"{POS[k].split(',')[0]}: {PERSO}, {C[k]}." for k in refs)
-    w(f"## {cid} — {label}\n**IMAGE (Grok Image, 9:16) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (six characters in a row). Use only: {use} on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet. This scene belongs to the same story as the previous scenes. {STYLE}. {chars} {NOLOGO} SHOT: {shot} Setting: {dec}. Nobody looks at the camera. {NOTXT}\n```\n")
+    w(f"## {cid} — {label}\n**IMAGE (Grok Image, 9:16) :**\n```\nCreate one single vertical 9:16 image, no comment. Use the attached reference image: image1 = the CASTING SHEET (six characters in a row). image2 = STYLE REFERENCE ONLY: copy its lighting, colors and rendering look, never its character, clothes or room. Use only: {use} on the sheet. Do not show the other characters of the sheet. Keep every character exactly as on the sheet. This scene belongs to the same story as the previous scenes. {STYLE}. {chars} {NOLOGO} SHOT: {shot} Setting: {dec}. Nobody looks at the camera. {NOTXT}\n```\n")
     if dia is None:
         w(f"**VIDÉO (Grok Imagine, 6 s) :**\n```\nPixar-style 3D animation, vertical 9:16, sharp, high detail.\nStart exactly on the start image. Camera: {cam}. No cuts.\nSame character, no morphing, nobody looks at the camera.\nAction: {action}\nNobody speaks. Total silence: no voice, no music, no sound effects. No subtitles, no text.\n```\n"); continue
     k,l,dl=dia

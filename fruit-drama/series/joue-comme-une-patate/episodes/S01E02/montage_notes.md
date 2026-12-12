@@ -3,3 +3,4 @@
 |---|---|---|
 | C01 | 0-6.1 | OK, texte exact. Aube, projecteurs, Céleri + chrono. Pato a les cheveux courts façon « après » (léger écart, peu visible, accepté). Fond -33.8 dB. |
 | C02 | 2.5-7.0 | muet OK : il pousse le pneu (au lieu de le tirer) puis s'effondre ~6 s ; le pneu glisse hors champ vers 5 s (bref). Bruit d'impact à 6 s (-0.5 dB crête) = chute, à garder. |
+| C03 | 0-6.1 | OK, texte exact (re-vérifié avec prompt). Céleri plus triste/las que dur, Pato effondré (on dirait qu'il dort). Acceptable. |

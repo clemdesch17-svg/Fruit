@@ -46,7 +46,7 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 
 ## Nouvelle série « Joue comme une patate » (2026-12-12) — fruit-drama/series/joue-comme-une-patate/
 Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties). Choix utilisateur : planche gardée mais SANS logos (v2 à régénérer), voix Grok seule (pas d'ElevenLabs, pas de bruitages/musique), 1 perso parle par clip.
-- [ ] Planche casting v2 sans logos (prompt : references/prompt_planche_casting_v2.txt) → valider
-- [ ] P1 « Tu réussiras jamais » : 16 clips (S01E01/prompts/LISTE_PLANS.md) — tournage
+- [x] Planche casting v2 (swooshes restants acceptés par l'utilisateur)
+- [x] P1 « Tu réussiras jamais » : 16 clips tournés et vérifiés (C16 gardé malgré « retard »→« redire », choix utilisateur)
 - [ ] P1 montage + QA + publish
-- [ ] P2, P3, P4
+- [ ] P2, P3, P4 (P3/P4 = scènes de match : 1 action par clip, ralentis, gros plans pied/ballon, clips d'action muets)

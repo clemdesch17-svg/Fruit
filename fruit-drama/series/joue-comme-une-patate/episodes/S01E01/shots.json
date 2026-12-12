@@ -1,0 +1,260 @@
+{
+ "partie": 1,
+ "total": 4,
+ "accroche": null,
+ "accroche_duree": 2.8,
+ "debruiter": true,
+ "justification_duree": "répliques complètes de ~5 s (règle série, 1 perso par clip)",
+ "plans": [
+  {
+   "id": "01",
+   "role": "hook",
+   "clip": "C01.mp4",
+   "repliques": [
+    {
+     "perso": "GOLDEN",
+     "texte": "Regardez-moi ce BOUFFON par terre. T'es vraiment le joueur le plus NUL du terrain."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "humiliation dès la 1re seconde"
+  },
+  {
+   "id": "02",
+   "role": "hook",
+   "clip": "C02.mp4",
+   "repliques": [
+    {
+     "perso": "GOLDEN",
+     "texte": "Relève-toi, minable. Ici, c'est du foot, pas un club pour les RATÉS comme toi."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "Golden enfonce"
+  },
+  {
+   "id": "03",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "C'est votre FILS ?"
+    }
+   ],
+   "debut": 0,
+   "fin": 1.6,
+   "raison": "le père entre (« boue » raté coupé)"
+  },
+  {
+   "id": "04",
+   "role": "contexte",
+   "clip": "C03.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "Quelle HONTE, franchement."
+    }
+   ],
+   "debut": 3.85,
+   "fin": 5.75,
+   "raison": "jump cut",
+   "punch": 1.08
+  },
+  {
+   "id": "05",
+   "role": "contexte",
+   "clip": "C04.mp4",
+   "repliques": [
+    {
+     "perso": "MAMAN",
+     "texte": "Il s'appelle PATO. Et lui, il a pas besoin de son papa pour jouer."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "Maman répond"
+  },
+  {
+   "id": "06",
+   "role": "escalade",
+   "clip": "C05.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "Votre fils est un DÉCHET, madame. Il réussira JAMAIS dans le foot. Jamais."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.1,
+   "raison": "la phrase-titre"
+  },
+  {
+   "id": "07",
+   "role": "escalade",
+   "clip": "C06.mp4",
+   "repliques": [
+    {
+     "perso": "MAMAN",
+     "texte": "Vous êtes un homme méchant et tout PETIT. Mon fils a plus de CŒUR que vous."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.95,
+   "raison": "Maman tient tête"
+  },
+  {
+   "id": "08",
+   "role": "escalade",
+   "clip": "C07.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "Ferme-la, la BONNICHE."
+    }
+   ],
+   "debut": 0,
+   "fin": 1.6,
+   "raison": "insulte"
+  },
+  {
+   "id": "09",
+   "role": "escalade",
+   "clip": "C07.mp4",
+   "repliques": [
+    {
+     "perso": "MR_GOLDEN",
+     "texte": "Demain, sept heures, chez moi. Et tu nettoies mes CHIOTTES."
+    }
+   ],
+   "debut": 2.3,
+   "fin": 6.1,
+   "raison": "jump cut (blanc coupé)",
+   "punch": 1.08
+  },
+  {
+   "id": "10",
+   "role": "relance",
+   "clip": "C08.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Non retenu... Six ans à me tuer à l'entraînement, et ils m'ont jeté comme un DÉCHET."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "chute de Pato (punch = cache la virgule)",
+   "punch": 1.06
+  },
+  {
+   "id": "11",
+   "role": "escalade",
+   "clip": "C09.mp4",
+   "repliques": [
+    {
+     "perso": "GOLDEN",
+     "texte": "Même ton club veut plus de toi, sale RATÉ. Dégage de mon vestiaire."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.5,
+   "raison": "Golden achève"
+  },
+  {
+   "id": "12",
+   "role": "escalade",
+   "clip": "C10.mp4",
+   "repliques": [
+    {
+     "perso": "GOLDEN",
+     "texte": "Et dis à ta mère de bien frotter mes CHIOTTES demain. C'est son métier, non ?"
+    }
+   ],
+   "debut": 0,
+   "fin": 6.0,
+   "raison": "coup bas"
+  },
+  {
+   "id": "13",
+   "role": "climax",
+   "clip": "C11.mp4",
+   "repliques": [],
+   "debut": 4.5,
+   "fin": 7.5,
+   "raison": "larmes → rage (muet)"
+  },
+  {
+   "id": "14",
+   "role": "climax",
+   "clip": "C12.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Jamais ? Ils ont dit JAMAIS ? Je vais tous leur faire fermer leur GUEULE."
+    }
+   ],
+   "debut": 0.8,
+   "fin": 5.8,
+   "raison": "bascule"
+  },
+  {
+   "id": "15",
+   "role": "climax",
+   "clip": "C13.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "T'as aucun TALENT, gamin. Je te regarde depuis une heure. T'es nul à CHIER."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.6,
+   "raison": "le coach apparaît"
+  },
+  {
+   "id": "16",
+   "role": "climax",
+   "clip": "C14.mp4",
+   "repliques": [
+    {
+     "perso": "PATO",
+     "texte": "Je sais que je suis nul. Mais je lâcherai JAMAIS. Même si je crève sur ce parking."
+    }
+   ],
+   "debut": 0,
+   "fin": 5.6,
+   "raison": "détermination"
+  },
+  {
+   "id": "17",
+   "role": "climax",
+   "clip": "C15.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Nul à chier... mais t'as la RAGE. Et la rage, ça se travaille, gamin."
+    }
+   ],
+   "debut": 0,
+   "fin": 6.2,
+   "raison": "respect"
+  },
+  {
+   "id": "18",
+   "role": "cliffhanger",
+   "clip": "C16.mp4",
+   "repliques": [
+    {
+     "perso": "CELERI",
+     "texte": "Demain, cinq heures du matin, au vieux stade. Une minute de RETARD, et tu dégages."
+    }
+   ],
+   "debut": 0,
+   "fin": 7.0,
+   "raison": "chrono tendu = rendez-vous"
+  }
+ ]
+}

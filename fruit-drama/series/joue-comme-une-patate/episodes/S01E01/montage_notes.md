@@ -16,3 +16,5 @@
 | C12 | 0.8-5.8 | OK, texte exact (whisper ≥0.76), nuit pluie, aucun logo. Voix 1.0→5.4 s. |
 | C13 | 0-5.6 | OK, texte exact, pas de cure-dent, Céleri très dur. Voix 0→5.3 s. |
 | C14 | 0-5.6 | OK, texte exact (re-vérifié). Lancé depuis l'image de C13 : Pato se retourne, Céleri derrière bouche fermée. Plan final serré sur Pato déterminé. |
+| C15 | 0-6.2 | OK, texte exact. Push-in jusqu'au demi-sourire de Céleri (fin parfaite). |
+| C16 v1 | secours : 0-3.1 | « retard » → « redire » (0.99). Visuel très bon (chrono tendu dès 4.5 s). À refaire avec « Si t'es pas là, tu dégages. » |

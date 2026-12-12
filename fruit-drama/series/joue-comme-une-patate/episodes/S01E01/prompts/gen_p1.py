@@ -84,7 +84,7 @@ clips=[
 ("C16","Céleri : demain, cinq heures",["CELERI","PATO_BEFORE"],PARKING,
  "medium shot: Coach Celeri holding out his silver stopwatch at chest height towards Pato, hard look, lips slightly parted; Pato blurred, mouth closed.",
  "a slow push-in on Coach Celeri","Coach Celeri holds out the stopwatch at chest height, far from his mouth; Pato keeps his mouth closed.",
- ("CELERI","Demain, cinq heures du matin, au vieux stade. Une minute de retard, et tu dégages.","dry, firm, raspy, loud and clear")),
+ ("CELERI","Demain, cinq heures du matin, au vieux stade. Si t'es pas là, tu dégages.","dry, firm, raspy, loud and clear")),
 ]
 o=[]; w=o.append
 w("# JOUE COMME UNE PATATE — Partie 1 « Tu réussiras jamais » — prompts Grok\n")

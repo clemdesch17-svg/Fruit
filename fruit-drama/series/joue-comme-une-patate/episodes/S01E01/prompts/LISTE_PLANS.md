@@ -297,7 +297,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Coach Celeri holds out the stopwatch at chest height, far from his mouth; Pato keeps his mouth closed.
 Only CELERI speaks (the old celery man in the navy tracksuit). Pato keeps his mouth closed.
 CELERI's voice: raspy, slow, old man of 65, dry, firm, raspy, loud and clear, pronounces every word distinctly, the sentence lasts about 5 seconds. CELERI speaks out loud on screen (not a voice-over, not a thought): his mouth opens wide and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time, nothing in front of his mouth.
-At the very first frame, CELERI says once, in French: "Demain, cinq heures du matin, au vieux stade. Une minute de retard, et tu dégages."
+At the very first frame, CELERI says once, in French: "Demain, cinq heures du matin, au vieux stade. Si t'es pas là, tu dégages."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only, recorded dry in a silent studio. Total silence behind the voice: no music, no hum, no drone, no room tone, no ambience, no sound effects. No subtitles, no text.
 ```

@@ -5,3 +5,4 @@
 | C02 | 2.5-7.0 | muet OK : il pousse le pneu (au lieu de le tirer) puis s'effondre ~6 s ; le pneu glisse hors champ vers 5 s (bref). Bruit d'impact à 6 s (-0.5 dB crête) = chute, à garder. |
 | C03 | 0-6.1 | OK, texte exact (re-vérifié avec prompt). Céleri plus triste/las que dur, Pato effondré (on dirait qu'il dort). Acceptable. |
 | C04 | 0.5-5.55 | Texte OK sauf « clown » → « clou » (sous-titre CLOWN). Rires des coéquipiers partout (-15 dB) : COUPER les rires (demande utilisateur) = garder seulement 0.5-5.55 ; rires sous la voix impossibles à retirer. Virgule Nike sur crampons dorés (1re seconde, bas du cadre) → recadrage/punch si visible. |
+| C05 | 0-5.6 | OK, texte exact, colère nette, pose le téléphone face cachée. Fond -35 dB. |

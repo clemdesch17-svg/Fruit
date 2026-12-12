@@ -13,3 +13,4 @@
   → Garder 0-5.5.
 - C10 : OK. « Et dis à ta mère de bien frotter mes chiottes demain. C'est son métier, non ? » (« frotter » un peu « frouter », OK). Golden cruel penché sur Pato. Lancé du plan large du C09. Fond -34.8 dB. Garder 0-6.0.
 | C11 | 4.5-7.5 | muet OK : larmes → rage, push-in sur le visage (fin = meilleur moment). Golden plutôt « inquiet » que moqueur, peu visible à la fin. Écussons Barça au fond (accepté). Pas de voix (whisper : rien). |
+| C12 | 0.8-5.8 | OK, texte exact (whisper ≥0.76), nuit pluie, aucun logo. Voix 1.0→5.4 s. |

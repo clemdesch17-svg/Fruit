@@ -66,7 +66,7 @@ clips=[
 ("C09","Pato : quand ce vieux con…",["PATO_AFTER","MAMAN"],SALON,
  "close-up: Pato kneeling on the floor after his push-ups, sweaty, muscular now, looking up at his mother with fire in his eyes, lips slightly parted; Maman Patate blurred in the doorway, mouth closed.",
  "a slow push-in on Pato's face","Pato stays on his knees, breathing hard, looking up; Maman Patate keeps her mouth closed.",
- ("PATO","Je me reposerai quand ce vieux con dira mon nom avec respect. Pas avant.","determined, intense, loud and clear")),
+ ("PATO","Je m'arrêterai quand ce vieux con dira mon nom avec respect. Pas avant.","determined, intense, loud and clear")),
 ("C10","Contrôle parfait de la poitrine (muet)",["PATO_AFTER"],AUBE,
  "medium shot: Pato standing on the old pitch at sunrise, focused, chest out, a ball flying fast towards his chest, mouth closed.",
  "slow motion, static camera","In slow motion, the ball hits Pato's chest, he cushions it perfectly, the ball drops dead at his feet and he stops it under his boot. Same single ball the whole time.",

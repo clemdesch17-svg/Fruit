@@ -53,3 +53,10 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] P2 montage + QA + publish (final.mp4 90,4 s)
 - [ ] P3 « Le Clasico » : 22 clips écrits (S01E03/prompts/LISTE_PLANS.md, DECOUPAGE.md) — tournage. DEMANDE UTILISATEUR = plus fluide, plus de plans, meilleure qualité → ~28-32 plans de 1,5-3 s (au lieu de 16 × 5,5 s), clips d'action muets coupés en 2-3 plans, contrechamps/réactions, enchaînement image de fin → image de départ, plans foot vitesse réelle, netteté au montage
 - [ ] P4 (P3/P4 = scènes de match : 1 action par clip, ralentis, gros plans pied/ballon, clips d'action muets)
+
+## Chaîne de montage automatique (brief utilisateur 2026-12-12)
+- [ ] 1. Proposer arborescence + format decoupage.json définitifs → ATTENDRE OK
+- [ ] 2. monte_episode.py + test sur 5 clips factices (captures éclair 3 images, sous-titre mot vert, planche, rapport)
+- [ ] 3. controle_episode.py
+- [ ] 4. Skills montage-episode + controle-episode + commande « monte <histoire> P<n> »
+- [ ] 5. README (script → découpage → prompts → génération → voix → montage → contrôle)

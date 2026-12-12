@@ -3,3 +3,4 @@
 |---|---|---|
 | C01 v1 | REJET | « virement » → « vir ne », « gros tas » → « gros tate » ; image bonne (depart_C01.jpg) |
 | C01 v2 | 0-5,6 s | réplique parfaite 0-5,4 ; Pino se frotte les mains, finit en gros plan sourire mauvais |
+| C01b | 0-4,35 s | « Et il a signé sans lire. Une procuration, mon chéri. » net ; « le pigeon parfait » mâché (« poyant ») → coupé à 4,35 s |

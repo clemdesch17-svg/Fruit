@@ -79,8 +79,8 @@ clips=[
  "a very slow push-in on his face","Coco looks down at her, cold and calm, he never smiles.",
  ("COCO","the coconut man in the cream-white suit","Toi, tu bouges pas d'ici. Et ramasse tes paillettes avant que je rentre.","calm, cold, every word weighs")),
 ("C11","CLIFFHANGER — Pino chuchote",["PINO","FRAISIA_GALA"],COIN,
- "close-up: Pino on the left leaning to Fraisia's ear, sly smile; Fraisia on the right, mascara running, her tears stopping, an evil smile appearing.",
- "a very slow push-in on both faces","Pino leans to her ear and speaks low; Fraisia stops crying and slowly smiles, evil.",
+ "two-shot close-up: Fraisia in the foreground on the right, mascara running, her tears stopping, an evil smile appearing; Pino just behind her left shoulder, leaning close to her, his face turned three-quarters toward the viewer so his whole face and mouth stay clearly visible, sly smile, lips slightly parted.",
+ "a very slow push-in on both faces","Pino, close behind her shoulder, speaks low to her, his face and mouth always visible; Fraisia stops crying and slowly smiles, evil.",
  ("PINO","on the left, the pineapple man","Sèche tes larmes, ma belle. Il a signé ce matin. Son argent... il est à nous.","low, sly, close to her ear")),
 ]
 o=[]; w=o.append

@@ -1,0 +1,76 @@
+{
+  "histoire": "_test-range",
+  "partie": 3,
+  "titre_carte": "PARTIE 3",
+  "plans": [
+    {
+      "id": "P3-01",
+      "clip": "clips/P3-01.mp4",
+      "duree": 2.5,
+      "type": "gros_plan",
+      "personnages": [
+        "celeri"
+      ],
+      "description": "Céleri, leçon sur le talent",
+      "voix": [
+        {
+          "fichier": "voix/P3-V01.mp3",
+          "locuteur": "celeri",
+          "texte": "Le TALENT gagne des matchs, gamin. Le travail, lui, il gagne des carrières."
+        }
+      ]
+    },
+    {
+      "id": "P3-02",
+      "clip": "clips/P3-02.mp4",
+      "duree": 2.5,
+      "type": "face_a_face",
+      "personnages": [
+        "pato",
+        "maman"
+      ],
+      "description": "Pato refuse de s'arrêter",
+      "voix": [
+        {
+          "fichier": "voix/P3-V02.mp3",
+          "locuteur": "pato",
+          "texte": "Je m'arrêterai quand ce vieux CON dira mon nom avec respect. Pas avant."
+        }
+      ]
+    },
+    {
+      "id": "P3-03",
+      "clip": "clips/P3-03.mp4",
+      "duree": 2.5,
+      "type": "plan_moyen",
+      "personnages": [
+        "celeri"
+      ],
+      "description": "Céleri : t'es prêt",
+      "voix": [
+        {
+          "fichier": "voix/P3-V03.mp3",
+          "locuteur": "celeri",
+          "texte": "T'es PRÊT, gamin. Six mois que j'attendais de voir ça."
+        }
+      ]
+    },
+    {
+      "id": "P3-04",
+      "clip": "clips/P3-04.mp4",
+      "duree": 3.0,
+      "type": "gros_plan_extreme",
+      "personnages": [
+        "pato"
+      ],
+      "description": "Pato, déterminé",
+      "voix": [
+        {
+          "fichier": "voix/P3-V04.mp3",
+          "locuteur": "pato",
+          "texte": "Six mois. Plus personne va rire de MOI. Plus jamais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"titre": "Test range", "police": "Anton",
+ "personnages": {"pato": {"nom": "Pato", "voix_elevenlabs": "voix_test_pato", "stabilite": 0.5},
+                 "celeri": {"nom": "Céleri", "voix_elevenlabs": "voix_test_celeri", "stabilite": 0.4}}}

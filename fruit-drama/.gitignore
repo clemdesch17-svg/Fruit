@@ -5,3 +5,10 @@ series/_test-manquant/
 __pycache__/
 series/_test-reel/P1/clips/
 series/_test-reel/P1/voix/
+# rangement : dépôt en vrac et originaux
+inbox/
+series/*/P*/bruts/
+series/*/P*/voix_brutes/
+series/_test-range/P3/clips/
+series/_test-range/P3/voix/
+.env

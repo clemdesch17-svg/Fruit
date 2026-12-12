@@ -62,3 +62,12 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] 5. README montage/README.md
 - [x] Vérifs sur vrai matériel : synchro whisper au mot (series/_test-reel, 3 captures) ; Real-ESRGAN refusé (1,7-5,1 s/image CPU → 1-3 h/partie)
 - [ ] 6. Premier vrai montage : joue-comme-une-patate P3 (attend decoupage.json + clips + voix P3-V01..V24) — voix P3-V01.mp3 ElevenLabs pas encore reçue pour la vérif synchro
+
+## Commande /range <histoire> P<n> (demande 2026-12-12)
+- [x] montage/range_episode.py : inbox (zip décompressés) → decoupage.json + CSV voix + clips (ordre de date → ordre des id, versions v1/v2 détectées par 1re image, meilleure = mouvement + netteté) + voix option B (whisper vs CSV, < 80 % = à confirmer) ; ajustements --decaler / --echanger / --version / --voix ; planche de vérification ; liste des manquants
+- [x] montage/voix_elevenlabs.py : option A, eleven_v3, voix fixe par perso (bible.json), --estimer (caractères) / --generer, timestamps ElevenLabs ; testé contre un faux serveur ; clé via formulaire sécurisé ou .env non commité
+- [x] montage/sons_cc0.py : banques vides → previews Freesound CC0 + CREDITS
+- [x] skill range-episode + commande /range ; README
+- [x] Test : faux inbox (5 clips noms aléatoires, 3 voix, 1 zip) → planche de vérification montrée
+- [x] Banques de sons remplies : 42 sons CC0 Freesound (assets/CREDITS_sons.csv)
+- [ ] Clé ElevenLabs (formulaire sécurisé) + voice_id par personnage dans series/joue-comme-une-patate/bible.json → générer P3 (24 voix, 1 037 caractères)

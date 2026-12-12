@@ -13,6 +13,7 @@ des inserts, des transitions éclair et des sous-titres karaoké avec un mot ver
 | 3. Prompts | le créatif | prompts Grok Image + Grok Imagine par plan, textes ElevenLabs |
 | 4. Génération | toi | `clips/P3-01.mp4 …` (Grok, 3 à 6 s, muets) |
 | 5. Voix | toi | `voix/P3-V01.mp3 …` (ElevenLabs v3) |
+| 5b. Rangement | moi : `/range <histoire> P<n>` | fichiers renommés + planche de vérification |
 | 6. Montage | moi : `monte <histoire> P<n>` | `export/P<n>_final.mp4` |
 | 7. Contrôle | moi, automatique | `export/P<n>_rapport.md` + `P<n>_planche.jpg` |
 
@@ -24,6 +25,30 @@ python3 montage/monte_episode.py joue-comme-une-patate P3        # monte puis co
 python3 montage/monte_episode.py joue-comme-une-patate P3 --forcer   # malgré les erreurs de grammaire
 python3 montage/controle_episode.py joue-comme-une-patate P3     # contrôle seul
 ```
+
+## Rangement automatique : `/range <histoire> P<n>`
+Dépose tout en vrac dans `fruit-drama/inbox/` (ou joins les fichiers au message) : clips Grok,
+voix, `decoupage.json`, `P<n>_voix_a_generer.csv`, zips (les dates d'origine y sont gardées).
+```bash
+python3 montage/range_episode.py <histoire> P<n>                       # range + planche de vérification
+python3 montage/range_episode.py <histoire> P<n> --decaler P3-12 --de 1  # un plan n'a pas de clip
+python3 montage/range_episode.py <histoire> P<n> --echanger P3-05 P3-06
+python3 montage/range_episode.py <histoire> P<n> --version P3-05 v1     # impose la version gardée
+python3 montage/range_episode.py <histoire> P<n> --pour P3-05           # clip refait = nouvelle version
+python3 montage/range_episode.py <histoire> P<n> --placer "<clip>" P3-09
+python3 montage/range_episode.py <histoire> P<n> --voix "<voix>" P3-V07.mp3
+python3 montage/voix_elevenlabs.py <histoire> P<n> --estimer | --generer  # option A, eleven_v3
+python3 montage/sons_cc0.py                                             # banques vides → Freesound CC0
+```
+- **Clips** : triés par date, associés dans l'ordre des id aux plans sans clip. Plus de clips que
+  de plans → les clips consécutifs à la 1re image presque identique sont des versions
+  (`P3-05_v1`, `_v2`) ; la meilleure (mouvement + netteté) devient `P3-05.mp4`.
+- **Voix déposées** : transcrites et comparées aux textes du découpage ; ≥ 80 % → renommées.
+- **Voix générées** (option A) : une voix fixe par personnage (`bible.json` →
+  `personnages.<id>.voix_elevenlabs`, `stabilite` 0 / 0.5 / 1), timestamps ElevenLabs gardés
+  pour les sous-titres. Clé via le formulaire sécurisé ou `fruit-drama/.env` (jamais commité).
+- Les originaux restent dans `P<n>/bruts/` et `P<n>/voix_brutes/` ; l'état est dans `P<n>/rangement.json`.
+- Sons : `assets/CREDITS_sons.csv` liste la source et la licence CC0 de chaque son téléchargé.
 
 ## Arborescence
 ```
@@ -110,5 +135,7 @@ aucun fichier manquant. Chaque écart donne l'id du plan et la correction propos
 ## Choix techniques testés
 - **Upscale** : Lanczos. Real-ESRGAN (animevideov3, x4) est plus net mais lisse la peau et prend
   1,7 à 5,1 s par image sur ce processeur (1 à 3 h par partie) : non retenu.
-- **Tests** : `python3 montage/tests/fabrique_test.py` puis `monte_episode.py _test-montage P1`
+- **Tests** : `python3 montage/tests/fabrique_inbox.py` puis `range_episode.py _test-range P3` (faux inbox) ;
+  `montage/tests/faux_elevenlabs.py` = faux serveur pour tester la génération sans clé ;
+  `python3 montage/tests/fabrique_test.py` puis `monte_episode.py _test-montage P1`
   (5 clips factices) ; `series/_test-reel/` = synchro sur une vraie voix.

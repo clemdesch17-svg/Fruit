@@ -181,11 +181,21 @@ def _depuis_elevenlabs(data: dict, mots: list[str]):
     fin = al.get("character_end_times_seconds")
     if not (car and deb and fin):
         return None
+    # les balises d'émotion [excited] sont dans les caractères : on les masque, et on cherche
+    # sans tenir compte de la casse (« BUT » dans la voix, « But » dans les sous-titres)
+    texte, dedans = [], False
+    for c in car:
+        if c == "[":
+            dedans = True
+        texte.append(" " if dedans else c.lower())
+        if c == "]":
+            dedans = False
+    texte = "".join(texte)
     temps, i = [], 0
-    texte = "".join(car)
     for m in mots:
+        m = m.lower().strip(".,!?…;:")
         k = texte.find(m, i)
-        if k < 0:
+        if k < 0 or not m:
             return None
         temps.append((deb[k], fin[k + len(m) - 1]))
         i = k + len(m)

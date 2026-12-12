@@ -4,3 +4,4 @@
 - C03 : image/bouche OK, mais « dans la boue » prononcé « dans la bouche » → 2 plans : 0-1.6 (« C'est votre fils ») + 3.85-5.75 punch (« Quelle honte, franchement »). Option : refaire avec « ...qui se roule par terre ? ». Fond -26 dB → débruiteur.
 - C04 : OK. Réplique complète et juste, Maman blessée et fière, bouche bien animée, raccord tribune parfait. Fond -31.5 dB → débruiteur. Garder 0-5.5.
 - C05 v1 : image et jeu très bons, mais « une merde » prononcé « une mère de » → à refaire avec « un déchet » (même image de départ : assets/depart_C05.jpg). Secours : garder 2.3-5.9 (« Il réussira jamais dans le foot. Jamais. »). Fond -22 dB → débruiteur.
+- C05 v2 : OK. « Votre fils est un déchet, madame. Il réussira jamais dans le foot. Jamais. » net. M. Golden furieux, bouche animée. Fond -27.5 dB → débruiteur. Garder 0-6.1.

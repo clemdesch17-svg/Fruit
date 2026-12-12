@@ -16,3 +16,4 @@
 - C08 : OK. Texte complet et juste (« boîte », « canapé » nets), bouche de Coco bien visible, Pruneau bouche fermée. Fond -32 dB → débruiteur. Garder 0-6.0.
 - C09 : OK. Texte complet et juste (« signature » net), bouche de Pruneau visible, téléphone loin du visage. Coco a la veste sans manches (accepté, il est flou derrière). Fond -38 dB. Garder 0-5.5.
 - C10 : OK. Texte juste (un petit « Mais » à peine audible au début → partir à 0.2). Zoom rapide sur Pino, bouche bien animée. Fond -45.8 dB. Garder 0.2-5.8.
+- C10b : OK. Texte complet et juste, Fraisia furieuse, bouche bien animée, doigt loin de la bouche. Fond -48 dB. Parole dès 0.86 → garder 0.55-5.7.

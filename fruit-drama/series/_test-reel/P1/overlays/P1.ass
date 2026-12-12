@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SousTitre,Anton,134,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,9,4,5,90,170,0,1
+Style: Carte,Anton,190,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.11,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SIX MOIS
+Dialogue: 1,0:00:01.90,0:00:02.78,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx97\fscy97\t(0,90,\fscx87\fscy87)}PLUS PERSONNE VA
+Dialogue: 1,0:00:02.78,0:00:03.69,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}RIRE DE {\c&H14FF39&}MOI{\c&HFFFFFF&}
+Dialogue: 1,0:00:04.68,0:00:05.37,SousTitre,,0,0,0,,{\an5\pos(540,1280)\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PLUS JAMAIS
+Dialogue: 9,0:00:06.20,0:00:07.40,Carte,,0,0,0,,{\an5\pos(540,960)\fad(60,0)\fscx125\fscy125\t(0,160,\fscx100\fscy100)}PARTIE 1

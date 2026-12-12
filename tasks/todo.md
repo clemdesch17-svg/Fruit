@@ -58,5 +58,7 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] 1. Arborescence + format decoupage.json validés par l'utilisateur (9 types, mot vert dans texte, L-cut libre, musique par dossier, flashback, Anton)
 - [x] 2. monte_episode.py + test 5 clips factices (series/_test-montage/P1/export : captures, planche, rapport) + test MANQUANT
 - [x] 3. controle_episode.py (fait en même temps : nécessaire pour le rapport du test) — ATTENDRE OK utilisateur pour 4-5
-- [ ] 4. Skills montage-episode + controle-episode + commande « monte <histoire> P<n> »
-- [ ] 5. README (script → découpage → prompts → génération → voix → montage → contrôle)
+- [x] 4. Skills montage-episode + controle-episode + commande /monte (fruit-drama/.claude/)
+- [x] 5. README montage/README.md
+- [x] Vérifs sur vrai matériel : synchro whisper au mot (series/_test-reel, 3 captures) ; Real-ESRGAN refusé (1,7-5,1 s/image CPU → 1-3 h/partie)
+- [ ] 6. Premier vrai montage : joue-comme-une-patate P3 (attend decoupage.json + clips + voix P3-V01..V24) — voix P3-V01.mp3 ElevenLabs pas encore reçue pour la vérif synchro

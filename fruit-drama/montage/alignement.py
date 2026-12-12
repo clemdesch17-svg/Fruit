@@ -11,6 +11,7 @@ from __future__ import annotations
 import difflib
 import hashlib
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -26,6 +27,10 @@ def _whisper():
         from faster_whisper import WhisperModel
         _MODELE = WhisperModel("medium", device="cpu", compute_type="int8")
     return _MODELE
+
+
+def _parts(mot: str) -> list[str]:
+    return [n for n in (normaliser_mot(x) for x in re.split(r"[-'’]", mot)) if n]
 
 
 def mots_du_texte(texte: str) -> list[str]:
@@ -58,28 +63,55 @@ def zone_active(sig: np.ndarray, sr: int, seuil_db: float = -35) -> list[tuple[f
     return segs
 
 
+def _recaler(temps, sig, sr, seuil_db=-35):
+    """whisper étire les mots sur les silences (début à 0, fin pendant la pause qui suit) :
+    on rogne chaque mot sur le son réellement actif (fenêtres de 10 ms), sans le réduire sous 60 ms."""
+    pas = sr // 100
+    n = len(sig) // pas
+    if n == 0:
+        return temps
+    rms = np.sqrt((sig[: n * pas].reshape(n, pas) ** 2).mean(axis=1) + 1e-12)
+    db = 20 * np.log10(rms / (rms.max() + 1e-12))
+    # seuil adaptatif : 10 dB au-dessus du bruit de fond (pauses), jamais sous seuil_db
+    actif = db > max(seuil_db, float(np.percentile(db, 10)) + 10)
+    res = []
+    for d, f in temps:
+        a, b = int(d * 100), min(n, int(np.ceil(f * 100)))
+        while a < b - 6 and not actif[a]:
+            a += 1
+        while b > a + 6 and not actif[b - 1]:
+            b -= 1
+        res.append((a / 100, b / 100))
+    return res
+
+
 def _par_whisper(chemin: Path, mots: list[str]) -> tuple[list[tuple[float, float]] | None, float]:
     sig = lire_audio(chemin, 16000)
     # Pas d'initial_prompt : sur un son sans parole, whisper recopierait le texte attendu
     # et inventerait des temps (constaté sur les bips du test).
     segs, _ = _whisper().transcribe(sig, language="fr", beam_size=5, vad_filter=False,
                                     word_timestamps=True, condition_on_previous_text=False)
-    reconnus = [(w.word, w.start, w.end) for s in segs for w in (s.words or [])]
-    a = [normaliser_mot(m) for m in mots]
-    b = [normaliser_mot(w[0]) for w in reconnus]
+    # appariement sur des sous-mots : « Un-ZÉRO » ↔ « un zéro », « Deux-deux » ↔ « deux deux »
+    reconnus = [(m, w.start, w.end) for s in segs for w in (s.words or []) for m in _parts(w.word)]
+    parts = [(k, m) for k, mot in enumerate(mots) for m in _parts(mot)]
+    a = [m for _, m in parts]
+    b = [m for m, _, _ in reconnus]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
-    temps: list[tuple[float, float] | None] = [None] * len(mots)
+    t_parts: list[tuple[float, float] | None] = [None] * len(parts)
     for bloc in sm.get_matching_blocks():
         for k in range(bloc.size):
-            _, d, f = reconnus[bloc.b + k]
-            temps[bloc.a + k] = (d, f)
+            t_parts[bloc.a + k] = reconnus[bloc.b + k][1:]
     # mots mal reconnus mais proches (ex. « clou » pour « clown ») : appariés seulement
     # s'ils se ressemblent vraiment, sinon n'importe quel bruit (« bip bip ») passerait
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "replace" and i2 - i1 == j2 - j1:
             for k in range(i2 - i1):
                 if difflib.SequenceMatcher(a=a[i1 + k], b=b[j1 + k]).ratio() >= 0.6:
-                    temps[i1 + k] = (reconnus[j1 + k][1], reconnus[j1 + k][2])
+                    t_parts[i1 + k] = reconnus[j1 + k][1:]
+    temps: list[tuple[float, float] | None] = [None] * len(mots)
+    for (k, _), t in zip(parts, t_parts):
+        if t is not None:
+            temps[k] = t if temps[k] is None else (min(temps[k][0], t[0]), max(temps[k][1], t[1]))
     ratio = sum(t is not None for t in temps) / max(1, len(mots))
     if ratio < 0.7:
         return None, ratio
@@ -124,10 +156,7 @@ def aligner(chemin: Path, texte: str, cache: dict) -> dict:
     if res is None:
         temps, ratio = _par_whisper(chemin, mots)
         if temps:
-            # whisper fait souvent démarrer le 1er mot à 0 : on le recale sur l'attaque réelle de la voix
-            segs = zone_active(lire_audio(chemin, 16000), 16000)
-            if segs and temps[0][0] < segs[0][0] < temps[0][1]:
-                temps[0] = (segs[0][0], temps[0][1])
+            temps = _recaler(temps, lire_audio(chemin, 16000), 16000)
             res = {"methode": f"whisper ({ratio:.0%} des mots reconnus)", "temps": temps}
     if res is None:
         sig = lire_audio(chemin, 16000)

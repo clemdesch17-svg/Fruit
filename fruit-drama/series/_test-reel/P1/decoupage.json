@@ -1,0 +1,10 @@
+{
+  "histoire": "_test-reel", "partie": 1, "titre_carte": "PARTIE 1",
+  "plans": [
+    {"id": "P1-01", "clip": "clips/P1-01.mp4", "duree": 2.8, "type": "gros_plan", "in": 0.3,
+     "voix": [{"fichier": "voix/P1-V01.wav", "locuteur": "pato", "debut_dans_plan": 0.0,
+               "texte": "Six mois, plus personne va rire de MOI, plus jamais."}]},
+    {"id": "P1-02", "clip": "clips/P1-01.mp4", "duree": 2.8, "type": "gros_plan_extreme", "in": 3.1,
+     "zoom_punch": {"echelle": 1.5, "centre": [0.5, 0.32]}}
+  ]
+}

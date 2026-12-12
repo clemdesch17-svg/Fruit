@@ -129,13 +129,17 @@ def controler(histoire: str, partie: str) -> int:
     for v in tl["voix"]:
         if v["fichier"] not in voix_st:
             ecarts.append(f"**{v['plan']}** — la voix {v['fichier']} n'a pas de sous-titre → vérifier son texte")
-        if "APPROX" in v.get("methode_synchro", ""):
-            ecarts.append(f"**{v['plan']}** — synchro approximative pour {v['fichier']} → vérifier le texte "
-                          f"ou fournir les timestamps ElevenLabs")
     for e in tl["sous_titres"]:
         if e["voix"] not in fichiers:
             ecarts.append(f"**?** — sous-titre « {' '.join(e['mots'])} » sans voix")
     methodes = sorted({v.get("methode_synchro", "?") for v in tl["voix"]})
+    secours = [f"**{v['plan']}** — {v['fichier']} synchronisée par « {v.get('methode_synchro')} » "
+               f"(whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, "
+               f"ou fournir les timestamps ElevenLabs"
+               for v in tl["voix"]
+               if not v.get("methode_synchro", "").startswith(("whisper", "timestamps ElevenLabs"))]
+    verif(not secours, "Synchro au mot par whisper ou ElevenLabs (pas de secours)",
+          f"{len(tl['voix']) - len(secours)}/{len(tl['voix'])} voix", secours)
     verif(not ecarts, "Chaque voix a ses sous-titres (et inversement)",
           f"{len(tl['voix'])} voix, {len(tl['sous_titres'])} sous-titres ; synchro : {', '.join(methodes)}", ecarts)
 

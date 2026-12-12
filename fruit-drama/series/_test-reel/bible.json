@@ -1,0 +1,17 @@
+{
+  "titre": "Test montage",
+  "police": "Anton",
+  "taille_sous_titres": 134,
+  "couleur_mot_vert": "#39FF14",
+  "personnages": {
+    "commentateur": {
+      "nom": "Commentateur"
+    },
+    "golden": {
+      "nom": "Golden"
+    },
+    "celeri": {
+      "nom": "Céleri"
+    }
+  }
+}

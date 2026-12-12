@@ -2,7 +2,7 @@
 
 Vidéo : `export/P1_final.mp4` · 14.3 s · 5 plans · planche : `export/P1_planche.jpg`
 
-**Résultat : 5 KO** (7 OK)
+**Résultat : 6 KO** (7 OK)
 
 ## Vérifications
 
@@ -13,6 +13,7 @@ Vidéo : `export/P1_final.mp4` · 14.3 s · 5 plans · planche : `export/P1_plan
 | ❌ | Au moins 4 gros plans de réaction | 1 (gros_plan + gros_plan_extreme) |
 | ❌ | Au moins 3 transitions éclair | 2 |
 | ❌ | Pas de silence non voulu de plus de 0.6 s | 1 trouvé(s) |
+| ❌ | Synchro au mot par whisper ou ElevenLabs (pas de secours) | 0/5 voix |
 | ✅ | Durée moyenne des plans | 2.50 s (visée 2.0–2.5 s), 5 plans |
 | ✅ | Durée maximale des plans | max 3.00 s |
 | ✅ | Pas deux types identiques à la suite | 0 répétition(s) |
@@ -28,6 +29,11 @@ Vidéo : `export/P1_final.mp4` · 14.3 s · 5 plans · planche : `export/P1_plan
 - **découpage** — ajouter 3 gros plan(s) de réaction
 - **découpage** — passer 1 changement(s) de lieu en « eclair »
 - **P1-05** — silence de 1.51 s à 10.99 s → rapprocher la voix suivante, ajouter musique/SFX, ou marquer silence_avant
+- **P1-01** — voix/P1-V01.mp3 synchronisée par « energie (1 segment par mot) » (whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, ou fournir les timestamps ElevenLabs
+- **P1-02** — voix/P1-V02.mp3 synchronisée par « energie (1 segment par mot) » (whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, ou fournir les timestamps ElevenLabs
+- **P1-03** — voix/P1-V03.mp3 synchronisée par « energie (1 segment par mot) » (whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, ou fournir les timestamps ElevenLabs
+- **P1-04** — voix/P1-V04.mp3 synchronisée par « energie (1 segment par mot) » (whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, ou fournir les timestamps ElevenLabs
+- **P1-05** — voix/P1-V05.mp3 synchronisée par « energie (1 segment par mot) » (whisper n'a pas reconnu assez de mots) → vérifier que le texte correspond à la voix, ou fournir les timestamps ElevenLabs
 
 ## Sons
 

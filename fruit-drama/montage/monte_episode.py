@@ -28,7 +28,7 @@ from commun import (AVANCE_VOIX, ECLAIR_DEMI, ECLAIR_IMAGES, ECLAIR_POST, FINAL_
                     MUSIQUE, MUSIQUE_REMONTEE_DB, MUSIQUE_SOUS_VOIX_DB, POLICES, PUSH_IN,
                     SEUIL_IMMOBILE, SERIES, SFX, SILENCE_MAX_REPLIQUES, SR, VOIX_LUFS, W, courbe_mouvement, duree_media,
                     ecrire_wav, ffmpeg_vers_x264, gain_db, lire_audio, lire_images, mesure_lufs,
-                    mot_est_vert, run, tirer_fichier)
+                    mot_est_vert, parties_vertes, run, tirer_fichier)
 from grammaire import charger, ligne_de_temps, valider  # noqa: E402
 
 SFX_GAIN_DEFAUT = {"whoosh": -8.0, "boom": -2.0, "heartbeat": -6.0, "crowd": -10.0,
@@ -464,8 +464,9 @@ class Monteur:
             largeur = pil.getlength(" ".join(mots)) * 1.0 + 20
             s = min(1.0, 820 / largeur)
             morceaux = []
-            for brut, aff in zip(e["mots"], mots):
-                morceaux.append(f"{{\\c{vert}}}{aff}{{\\c&HFFFFFF&}}" if mot_est_vert(brut) else aff)
+            for brut in e["mots"]:
+                morceaux.append("".join(f"{{\\c{vert}}}{x.upper()}{{\\c&HFFFFFF&}}" if v else x.upper()
+                                        for x, v in parties_vertes(aff_brut(brut))))
             a, b = round(112 * s), round(100 * s)
             dialogues.append(f"Dialogue: 1,{ass_temps(e['debut'])},{ass_temps(e['fin'])},SousTitre,,0,0,0,,"
                              f"{{\\an5\\pos(540,1280)\\fscx{a}\\fscy{a}\\t(0,90,\\fscx{b}\\fscy{b})}}"
@@ -552,6 +553,12 @@ class Monteur:
             "erreurs_grammaire": j["erreurs_grammaire"], "banques_vides": sorted(j["banques_vides"]),
         }
         (self.build / "timeline.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def aff_brut(mot: str) -> str:
+    """Mot tel qu'affiché (ponctuation de fin retirée) mais avec sa casse d'origine,
+    pour savoir quelles parties sont vertes ; l'affichage est mis en MAJUSCULES ensuite."""
+    return re.sub(r"[.,;:…]+$", "", mot)
 
 
 def _flou_horizontal(img: np.ndarray, largeur: int) -> np.ndarray:

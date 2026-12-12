@@ -3,3 +3,5 @@ series/*/P*/build/
 series/_test-*/P*/export/*.mp4
 series/_test-manquant/
 __pycache__/
+series/_test-reel/P1/clips/
+series/_test-reel/P1/voix/

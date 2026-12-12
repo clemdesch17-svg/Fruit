@@ -147,10 +147,21 @@ def normaliser_mot(m: str) -> str:
     return re.sub(r"[^a-z0-9]", "", m)
 
 
+def parties_vertes(mot: str) -> list[tuple[str, bool]]:
+    """Découpe un mot sur - et ' et dit quelles parties sont en MAJUSCULES
+    (« Un-ZÉRO » → [("Un", False), ("-", False), ("ZÉRO", True)]). Les lettres seules ne comptent pas."""
+    res = []
+    for x in re.split(r"([-'’])", mot):
+        if not x:
+            continue
+        lettres = [c for c in x if c.isalpha()]
+        res.append((x, len(lettres) >= 2 and all(c.isupper() for c in lettres)))
+    return res
+
+
 def mot_est_vert(mot: str) -> bool:
-    """Mot écrit en MAJUSCULES par le créatif (les lettres seules ne comptent pas)."""
-    lettres = [c for c in mot if c.isalpha()]
-    return len(lettres) >= 2 and all(c.isupper() for c in lettres)
+    """Mot (ou partie de mot composé) écrit en MAJUSCULES par le créatif."""
+    return any(v for _, v in parties_vertes(mot))
 
 
 def tirer_fichier(dossier: Path, graine: str, exclus: set[str] | None = None) -> Path | None:

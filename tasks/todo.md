@@ -43,3 +43,10 @@ Dossier : series/le-mari-cache (bible.md pointe vers references/doc_utilisateur_
 
 - [x] P2 « Le fondateur » montée : final.mp4 99 s, 17 plans, QA = mêmes KO acceptés que P1 + alerte durée (justifiée) ; publish.md prêt
 - [x] P3 FINALE « Les 12 euros » montée (2026-12-12) : final.mp4 91,2 s, 20 plans, débruitage (fond -49 dB), « FIN », -15 LUFS ; QA : durée/format/temps morts/relance/ouverture/fin/saturation OK, KO acceptés = plans longs (règle 12-15 mots) + silence 1 s sous « FIN » ; planches regardées ; publish.md prêt
+
+## Nouvelle série « Joue comme une patate » (2026-12-12) — fruit-drama/series/joue-comme-une-patate/
+Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties). Choix utilisateur : planche gardée mais SANS logos (v2 à régénérer), voix Grok seule (pas d'ElevenLabs, pas de bruitages/musique), 1 perso parle par clip.
+- [ ] Planche casting v2 sans logos (prompt : references/prompt_planche_casting_v2.txt) → valider
+- [ ] P1 « Tu réussiras jamais » : 16 clips (S01E01/prompts/LISTE_PLANS.md) — tournage
+- [ ] P1 montage + QA + publish
+- [ ] P2, P3, P4

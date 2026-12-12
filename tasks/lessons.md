@@ -35,3 +35,4 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 [2026-12-12] | P3 C06 : « Vas-y, clique ! » → « Rajirplique » ; action compliquée (se lever + applaudir + pointer) | phrases faites de mots simples et longs (pas d'impératifs courts collés) ; une seule action simple, perso assis.
 [2026-12-12] | « midi » raté 3 fois (vigni, tuy, bisi) | mot banni : dire « l'heure », « maintenant ».
 [2026-12-12] | P3 C11 : « quand même » en fin de phrase prononcé « quand t'aimes » | Ne pas finir une réplique sur une locution molle (« quand même ») : finir sur un mot fort et net, ou prévoir de couper avant.
+[2026-12-12] | Planche « Joue comme une patate » reçue avec des virgules Nike sur maillots/crampons/survêt, et Céleri avec un cure-dent dans la bouche | toujours vérifier les logos réels sur une planche AVANT de lancer les plans (« plain, no logos, no swoosh, no crests ») ; rien dans la bouche d'un perso qui parle.

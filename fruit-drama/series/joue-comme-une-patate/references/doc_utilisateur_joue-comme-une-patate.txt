@@ -1,0 +1,445 @@
+Joue comme une patate — bible et épisodes
+ · 
+Bible
+Logline : Pato, une petite patate de 17 ans, se fait virer du centre de formation parce que tout le monde dit qu'il « joue comme une patate ». Son rival Golden, le fils préféré du club ennemi, gagne tout. Le père de Golden jure que Pato ne réussira jamais. Six mois d'entraînement à 5 h du matin plus tard, ils se retrouvent en finale du Clasico des jeunes.
+Mécanique : humiliation, défi lancé par l'ennemi (« tu réussiras jamais »), entraînement qui transforme, revanche devant tout le stade. Le spectateur suit la montée du nul et la chute du prodige.
+Les deux clubs
+Club
+ | Couleurs
+ | Identité
+ | Stade
+ | 
+Real Pépins
+ | Blanc et or
+ | Le club riche et royal. On achète les meilleurs, on méprise les autres.
+ | Le Palais d'Or, immense et brillant
+ | 
+FC Potager
+ | Bleu et rouge
+ | Le club du peuple, qui forme ses joueurs à la dure.
+ | La Terre Battue, vieux stade bouillant
+ | 
+Leur match s'appelle le Clasico. Les deux villes se détestent depuis toujours.
+Personnages
+Personnage
+ | Fruit / légume
+ | Rôle
+ | Personnalité
+ | Secret
+ | Voix ElevenLabs
+ | 
+Pato
+ | Pomme de terre
+ | Le héros, qu'on dit nul
+ | Maladroit, têtu, ne lâche jamais
+ | Joue en cachette chaque nuit contre le mur du parking depuis ses 8 ans
+ | Garçon 17 ans, voix jeune, déterminée
+ | 
+Golden
+ | Pomme Golden
+ | Le prodige du Real Pépins, rival de Pato
+ | Brillant, arrogant, écrasé par son père
+ | Il a peur de perdre plus que tout, parce que son père ne lui parle que quand il gagne
+ | Garçon 17 ans, voix claire et moqueuse
+ | 
+M. Golden
+ | Grosse pomme rouge
+ | Le père de Golden, président du Real Pépins
+ | Riche, cruel, obsédé par la victoire
+ | La mère de Pato fait le ménage chez lui
+ | Homme 55 ans, voix grave et méprisante
+ | 
+Maman Patate
+ | Pomme de terre
+ | La mère de Pato, femme de ménage chez les Golden
+ | Douce, fière, épuisée
+ | Elle cache à Pato qu'elle se fait humilier au travail
+ | Femme 45 ans, voix douce et fatiguée
+ | 
+Coach Céleri
+ | Céleri
+ | Vieux coach de quartier qui entraîne Pato
+ | Dur, sèche, peu de mots
+ | Ancienne légende du FC Potager, cassé par M. Golden quand ils jouaient ensemble
+ | Homme 65 ans, voix rauque et lente
+ | 
+Le commentateur
+ | Voix seule
+ | Commente le Clasico
+ | Explose sur chaque action
+ | —
+ | Homme, commentateur sportif français très énergique
+ | 
+Arc
+Partie 1 — « Tu réussiras jamais » : au match de détection, Golden humilie Pato. M. Golden lance à Maman Patate, devant tout le monde : « Ton fils réussira jamais dans le foot. » Pato est viré du centre. La nuit, sous la pluie, il frappe contre un mur. Coach Céleri le regarde : « Demain. 5 h. »
+
+Partie 2 — Six mois : entraînements à la dure (pneu, escaliers, pluie, chutes). Golden poste une vidéo de Pato qui tombe, elle fait le buzz. Pendant ce temps, Golden gagne tout, mais son père ne lui dit jamais bravo. Pato change, son corps aussi. Cliffhanger : le FC Potager l'appelle pour la finale du Clasico des jeunes contre le Real Pépins.
+
+Partie 3 — Le Clasico : 0-2 à la mi-temps, M. Golden se moque dans la tribune. En deuxième mi-temps, Pato entre et détruit tout : 2-2. Golden craque, son père lui hurle dessus. Dernier plan : Golden fauche Pato par derrière, la civière arrive.
+
+Partie 4 — La dernière minute : Pato refuse la civière et marque le coup franc de la victoire à la 90e. M. Golden quitte la tribune sans un regard pour son fils. Pato tend la main à Golden qui pleure. Ouverture saison 2 : M. Golden au téléphone. « Je veux la patate dans MON club. Et je sais comment l'avoir : sa mère travaille pour moi. »
+
+Planche casting
+Six personnages sur une seule planche, dans le style validé pour Coco. À coller dans Grok Image, en 16:9.
+Les 4 épisodes
+12 clips de 6 s par épisode, soit environ 72 s. Le mot en MAJUSCULES s'affiche en vert dans les sous-titres.
+Partie 1 — « Tu réussiras jamais »
+Clip
+ | À l'écran
+ | Répliques
+ | Son
+ | 
+1
+ | Terrain boueux du match de détection. Golden fait un petit pont à Pato, qui tombe face contre la boue.
+ | Golden : « T'as vu ? Il joue comme une PATATE. »
+ | Rires des joueurs
+ | 
+2
+ | Pato se relève, le visage plein de boue. Golden lui envoie le ballon dans le ventre.
+ | Golden : « Ramasse. T'es fait que pour ÇA. »
+ | Ballon qui frappe
+ | 
+3
+ | Tribune. M. Golden applaudit son fils. À côté, Maman Patate en uniforme de ménage.
+ | M. Golden : « C'est votre fils, la chose qui TOMBE ? » · Maman : « Il s'appelle Pato, MONSIEUR. »
+ | —
+ | 
+4
+ | M. Golden parle fort, toute la tribune entend.
+ | M. Golden : « Votre fils réussira JAMAIS dans le foot. Jamais. »
+ | Rires de la tribune
+ | 
+5
+ | Maman Patate se lève, l'écharpe serrée contre elle.
+ | Maman : « Il a plus de cœur que le VÔTRE. » · M. Golden : « Et vous, du ménage demain. 7 HEURES. »
+ | Silence
+ | 
+6
+ | Vestiaire. Liste au mur. Pato lit son nom, barré. Golden passe derrière lui.
+ | Pato : « Pato… non RETENU. » · Golden : « Même ton club veut pas de TOI. »
+ | Note grave
+ | 
+7
+ | Golden se penche à son oreille.
+ | Golden : « Rentre chez toi. Ta mère a mes sols à LAVER. »
+ | Silence
+ | 
+8
+ | Gros plan : Pato, les larmes aux yeux qui se transforment en rage.
+ | —
+ | Battement de cœur
+ | 
+9
+ | Nuit, pluie, parking. Pato frappe le ballon contre un mur, encore et encore.
+ | Pato : « Jamais ? On va VOIR. »
+ | Pluie, ballon contre le mur
+ | 
+10
+ | Il glisse et tombe dans une flaque. Sous un lampadaire, une silhouette : Coach Céleri.
+ | Céleri : « T'as aucun TALENT, petit. »
+ | Pluie
+ | 
+11
+ | Pato se relève face à lui, trempé.
+ | Pato : « Je sais. » · Céleri : « Mais t'as de la RAGE. Ça, ça s'entraîne. »
+ | Musique qui monte
+ | 
+12
+ | Céleri lui lance un chronomètre et s'éloigne. Noir. « PARTIE 1 ».
+ | Céleri : « Demain, 5 h. En retard, tu me revois PLUS. »
+ | Boom
+ | 
+Partie 2 — Six mois
+Clip
+ | À l'écran
+ | Répliques
+ | Son
+ | 
+1
+ | 4 h 59, nuit noire. Pato arrive en courant au stade vide. Céleri regarde son chrono.
+ | Céleri : « 4 h 59. T'as de la CHANCE. »
+ | Souffle, pas qui courent
+ | 
+2
+ | Pato tire un pneu dans les escaliers du stade et s'effondre.
+ | Céleri : « Relève-toi. Le sol, c'est pas ton AMI. »
+ | Pneu qui racle
+ | 
+3
+ | Vestiaire du Real Pépins. Golden montre à ses coéquipiers une vidéo de Pato qui tombe.
+ | Golden : « Regardez la patate qui se prend pour un JOUEUR ! »
+ | Rires
+ | 
+4
+ | Pato voit la vidéo sur son téléphone (millions de vues incrustés au montage). Il retourne le téléphone et repart courir.
+ | Pato : « Rigolez. Je vais tous vous FAIRE TAIRE. »
+ | —
+ | 
+5
+ | Golden soulève un trophée. Il cherche son père du regard.
+ | M. Golden : « Trois buts ? Le fils Ananas en a mis QUATRE. »
+ | Le sourire de Golden meurt
+ | 
+6
+ | Montage : jongles sous la pluie, sprints, pompes. Le corps de Pato change.
+ | Céleri : « Le talent gagne des matchs. Le travail gagne des CARRIÈRES. »
+ | Musique d'entraînement
+ | 
+7
+ | Minuit. Maman Patate rentre épuisée et voit Pato faire des pompes.
+ | Maman : « Repose-toi, mon CHÉRI… » · Pato : « Quand il dira mon nom avec RESPECT. »
+ | —
+ | 
+8
+ | Céleri frappe une balle très fort. Pato la contrôle parfaitement de la poitrine. Céleri sourit pour la première fois.
+ | Céleri : « Là… t'es PRÊT. »
+ | Contrôle parfait, silence
+ | 
+9
+ | Pato devant un miroir : il est transformé.
+ | Pato : « Six mois. Plus personne va RIRE. »
+ | Beat
+ | 
+10
+ | Son téléphone sonne. Voix du FC Potager.
+ | Voix : « Pato ? Notre numéro 9 est blessé. On a besoin de toi pour la FINALE. »
+ | Sonnerie
+ | 
+11
+ | Pato, le téléphone à l'oreille.
+ | Pato : « Contre qui ? » · Voix : « Le Real Pépins. Golden sera LÀ. »
+ | Musique coupe
+ | 
+12
+ | Gros plan sur ses yeux. Noir. « PARTIE 2 ».
+ | Pato : « Parfait. »
+ | Boom
+ | 
+Partie 3 — Le Clasico
+Clip
+ | À l'écran
+ | Répliques
+ | Son
+ | 
+1
+ | La Terre Battue pleine à craquer, fumigènes bleus et rouges contre blanc et or.
+ | Commentateur : « Le CLASICO des jeunes ! Real Pépins contre FC Potager ! »
+ | Stade qui gronde
+ | 
+2
+ | Golden dribble trois joueurs et marque.
+ | Commentateur : « Golden ! Encore LUI ! 1-0 ! »
+ | Filet + foule
+ | 
+3
+ | Deuxième but de Golden. Il célèbre devant le banc où Pato est assis.
+ | Golden : « Tu regardes, la PATATE ? »
+ | Sifflets
+ | 
+4
+ | Tribune VIP : M. Golden rigole. Plus bas, Maman Patate serre son écharpe.
+ | M. Golden : « 2-0. Et leur patate est sur le BANC. Normal. »
+ | —
+ | 
+5
+ | Mi-temps, dans le tunnel. Céleri attrape Pato par le maillot.
+ | Céleri : « Six mois à 5 h du matin. Montre-leur POURQUOI. »
+ | Silence
+ | 
+6
+ | Pato entre sur le terrain. Les supporters adverses chantent « Patate ! ».
+ | Commentateur : « Entrée de Pato… le garçon de la vidéo qui TOMBE ! »
+ | Chants moqueurs
+ | 
+7
+ | Pato récupère le ballon et laisse Golden sur place.
+ | Commentateur : « Quelle VITESSE ! Golden est dans le vent ! »
+ | Foule qui se lève
+ | 
+8
+ | Frappe en pleine lucarne, 2-1.
+ | Commentateur : « BUT ! La patate a MARQUÉ ! »
+ | Explosion du stade
+ | 
+9
+ | Tête plongeante, 2-2. Silence dans la tribune VIP.
+ | Commentateur : « 2-2 ! La Terre Battue EXPLOSE ! »
+ | Stade en délire
+ | 
+10
+ | M. Golden debout, il hurle sur son fils.
+ | M. Golden : « Tu te fais humilier par le fils de ma femme de MÉNAGE ?! »
+ | —
+ | 
+11
+ | Gros plan : Golden, des larmes de rage, fixe Pato.
+ | Golden (entre ses dents) : « Toi… tu vas PAYER. »
+ | Battement de cœur
+ | 
+12
+ | Golden fauche Pato par derrière. Pato au sol, se tient la cheville. La civière arrive. Noir. « PARTIE 3 ».
+ | Commentateur : « Oh non… c'est TERRIBLE. »
+ | Sifflet + boom
+ | 
+Partie 4 — La dernière minute
+Clip
+ | À l'écran
+ | Répliques
+ | Son
+ | 
+1
+ | Pato au sol, le médecin penché sur lui, la civière à côté.
+ | Médecin : « C'est fini pour toi, PETIT. »
+ | Stade silencieux
+ | 
+2
+ | Au bord du terrain, Céleri hurle.
+ | Céleri : « Le sol, c'est pas ton AMI ! »
+ | —
+ | 
+3
+ | Pato repousse la civière et se relève en boitant.
+ | Commentateur : « Il refuse la civière ! Pato se RELÈVE ! »
+ | Stade qui rugit
+ | 
+4
+ | Carton rouge pour Golden.
+ | Golden : « Il le méritait, ce NUL ! » · Pato : « Le nul, il est encore DEBOUT. »
+ | Sifflet
+ | 
+5
+ | 90e minute, coup franc à 25 mètres. Un coéquipier tend le ballon à Pato.
+ | Coéquipier : « Celui-là, il est pour TOI. »
+ | Foule qui scande
+ | 
+6
+ | Pato pose le ballon et regarde sa mère dans la tribune. Au-dessus, M. Golden ricane.
+ | M. Golden : « Il va le mettre dans les NUAGES. »
+ | Battement de cœur
+ | 
+7
+ | Frappe au ralenti, lucarne.
+ | Commentateur : « BUUUT ! 3-2 ! PATO ! »
+ | Explosion du stade
+ | 
+8
+ | Coup de sifflet final. Les coéquipiers portent Pato. Maman Patate pleure.
+ | Maman : « C'est MON fils ! »
+ | Musique victoire
+ | 
+9
+ | M. Golden quitte la tribune sans un regard pour son fils. Golden, seul sur la pelouse, le cherche.
+ | Golden : « Papa… ? »
+ | Musique coupe
+ | 
+10
+ | Pato s'approche et tend la main à Golden, qui pleure.
+ | Pato : « Ton père avait raison : j'ai pas de talent. J'ai MIEUX. »
+ | Beat épique doux
+ | 
+11
+ | Parking. M. Golden dans sa voiture blanche, au téléphone.
+ | M. Golden : « Je veux la patate dans MON club. »
+ | Moteur
+ | 
+12
+ | Gros plan sur son sourire froid. Noir. « SAISON 2 ? »
+ | M. Golden : « Et je sais comment l'avoir. Sa mère travaille pour MOI. »
+ | Boom
+ | 
+Partie 1 : prompts et voix
+Pour chaque image, colle dans Grok Image l'EN-TÊTE ci-dessous, puis le SHOT du clip. Remplace [PERSOS] par les personnages indiqués. Joins la planche validée en image1. Positions sur la planche : PATO BEFORE 1er, PATO AFTER 2e, GOLDEN 3e, MR GOLDEN 4e, MAMAN PATATE 5e, COACH CELERI 6e.
+Voix ElevenLabs de la Partie 1 (modèle v3)
+Clip
+ | Personnage
+ | Texte à coller
+ | 
+1
+ | Golden
+ | [laughing] [mocking] T'as vu ? Il joue comme une patate.
+ | 
+2
+ | Golden
+ | [contemptuous] Ramasse. T'es fait que pour ça.
+ | 
+3
+ | M. Golden
+ | [disdainful] [slowly] C'est votre fils, la chose qui tombe ?
+ | 
+3
+ | Maman
+ | [hurt] [proud] Il s'appelle Pato, monsieur.
+ | 
+4
+ | M. Golden
+ | [loud] [cruel] Votre fils réussira jamais dans le foot. [pause] Jamais.
+ | 
+5
+ | Maman
+ | [trembling] [firm] Il a plus de cœur que le vôtre.
+ | 
+5
+ | M. Golden
+ | [bored] [cold] Et vous, du ménage demain. Sept heures.
+ | 
+6
+ | Pato
+ | [broken] [whispers] Pato… non retenu.
+ | 
+6
+ | Golden
+ | [mocking] Même ton club veut pas de toi.
+ | 
+7
+ | Golden
+ | [whispers] [cruel] Rentre chez toi. Ta mère a mes sols à laver.
+ | 
+9
+ | Pato
+ | [angry] [out of breath] Jamais ? On va voir.
+ | 
+10
+ | Céleri
+ | [dry] [raspy] T'as aucun talent, petit.
+ | 
+11
+ | Pato
+ | [softly] Je sais.
+ | 
+11
+ | Céleri
+ | [intense] [slowly] Mais t'as de la rage. Ça, ça s'entraîne.
+ | 
+12
+ | Céleri
+ | [dry] Demain, cinq heures. En retard, tu me revois plus.
+ | 
+Publication
+Titre de chaque vidéo : « Joue comme une patate — Partie N ». Miniature : Pato à gauche, Golden à droite, séparés par un éclair, avec « PARTIE N » en grosses lettres blanches.
+Partie
+ | Texte miniature
+ | Légende
+ | Commentaire à épingler
+ | 
+1
+ | « IL RÉUSSIRA JAMAIS »
+ | Ils ont dit qu'il jouait comme une patate. Team Pato ou Team Golden ?
+ | « Partie 2 demain. Abonne-toi pour voir la revanche 🥔🔥 »
+ | 
+2
+ | 6 MOIS À 5 H DU MATIN
+ | Le talent ou le travail : qui gagne à la fin ?
+ | « “Le sol, c'est pas ton ami.” 💪 si ça t'a motivé »
+ | 
+3
+ | LE CLASICO
+ | La patate contre le prodige. Golden mérite un rouge ?
+ | « Il va se relever ? 👇 »
+ | 
+4
+ | LA DERNIÈRE MINUTE
+ | Il n'avait pas de talent. Il avait mieux.
+ | « M. Golden veut Pato… Saison 2 ? »
+ | 
+Hashtags : #fruitstory #football #clasico #histoireia #motivation
+Le côté « Team Pato ou Team Golden » fait débattre en commentaires dès la Partie 1. Le hashtag #motivation ouvre aussi la série aux comptes de motivation sportive, au-delà du public fruit drama.

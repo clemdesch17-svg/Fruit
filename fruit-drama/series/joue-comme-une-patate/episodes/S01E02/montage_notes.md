@@ -16,3 +16,4 @@
 | C11 | 0-5.9 | OK, « Là... » avalé → sous-titre « T'es PRÊT, gamin. Six mois que j'attendais de voir ça. ». Céleri sourit vraiment, très bon. Fond -24.8 dB → débruiteur. |
 | C12 | 0-5.7 | OK, texte exact. Regard presque caméra (= effet miroir, OK). Fond -27.6 dB → débruiteur. |
 | C13 | 0-6.1 | OK, texte exact, 17 mots en 6 s (test débit vif réussi). Fond -29.5 dB. |
+| C14 | 0.4-5.8 | OK, texte exact (19 mots). Pato se retourne vers Céleri, gros plan furieux. Fond -32.5 dB. |

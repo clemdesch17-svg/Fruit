@@ -16,7 +16,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Pino rubs his hands together, greedy grin, eyes on the laptop; Fraisia smiles, mouth closed.
 Only PINO speaks (the pineapple man in the electric blue suit). Fraisia keeps her mouth closed.
 PINO's voice: nasal, drawling, smug and cocky, clear diction, greedy, cocky, excited, pronounces every word distinctly, the sentence lasts about 5 seconds. PINO speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
-At the very first frame, PINO says once, in French: "Midi pile, le virement part. Tout l'argent du gros tas... direct sur mon compte."
+At the very first frame, PINO says once, in French: "Dans deux minutes, ma belle, tout l'argent de ton mari arrive sur mon compte."
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```
@@ -111,7 +111,7 @@ Same characters, no morphing, nobody looks at the camera.
 Action: Mr Pruneau looks at his pocket watch, then up at Coco, worried.
 Only PRUNEAU speaks (the old prune man). 
 PRUNEAU's voice: very old, thin, trembling, polite, worried, urgent but polite, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
-At the very first frame, PRUNEAU says once, in French: "Il est onze heures cinquante-huit, patron. Le virement part dans deux minutes. On bloque ?"
+At the very first frame, PRUNEAU says once, in French: "Il est onze heures cinquante-huit, patron. L'argent part dans deux minutes. On bloque ?"
 Then silence, mouth closed, until the end. No other words.
 Sound: voice only. No music, no sound effects, no background noise. No subtitles, no text.
 ```

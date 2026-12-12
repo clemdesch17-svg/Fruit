@@ -21,7 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from alignement import _whisper  # noqa: E402
 from commun import SERIES, lire_audio, normaliser_mot  # noqa: E402
-from da import charger_da  # noqa: E402
+from da import charger_da, sfx_signature_plan  # noqa: E402
 
 
 def candidats(dossier: Path) -> list[Path]:
@@ -92,15 +92,20 @@ def main():
                     for k, m in enumerate(mots)).strip()
     plans = [
         {"id": "P1-01", "clip": "clips/P1-01.mp4", "duree": d(), "type": "ensemble"},
-        {"id": "P1-02", "clip": "clips/P1-02.mp4", "duree": 1.5, "type": "gros_plan",
+        # la réplique Grok dure ~3-5 s : le plan qui la porte la montre presque en entier
+        {"id": "P1-02", "clip": "clips/P1-02.mp4", "duree": round(min(3.5, max(1.5, mots[-1]["fin"] - mots[0]["debut"] + 0.3)), 2),
+         "type": "gros_plan",
          "voix": [{"fichier": "voix/P1-V01.wav", "locuteur": "", "texte": texte}]},
-        {"id": "P1-03", "clip": "clips/P1-03.mp4", "duree": d(), "type": "insert",
-         "zoom_punch": {"echelle": 1.4, "centre": [0.5, 0.45]}},
+        {"id": "P1-03", "clip": "clips/P1-03.mp4", "duree": d(), "type": "insert"},
         {"id": "P1-04", "clip": "clips/P1-04.mp4", "duree": d(), "type": "plan_moyen",
          "transition_entree": eclair},
         {"id": "P1-05", "clip": "clips/P1-05.mp4", "duree": d(1.2), "type": "contre_plongee",
          "transition_entree": flash, "silence_avant": 0.5},
     ]
+    for k, p in enumerate(plans):            # bruitages signature, comme /ecris les écrit
+        p["sfx"] = sfx_signature_plan(da, p, k == 0)
+        if not p.get("voix"):                # ces rushes contiennent d'autres répliques : son coupé
+            p["flashback"] = True
     tmp = SERIES / f"_da-{a.histoire}-{da_f.stem}"
     shutil.rmtree(tmp, ignore_errors=True)
     (tmp / "P1" / "clips").mkdir(parents=True)

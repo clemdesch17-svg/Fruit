@@ -17,7 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from commun import SERIES  # noqa: E402
-from da import charger_da  # noqa: E402
+from da import charger_da, sfx_signature_plan  # noqa: E402
 from grammaire import charger, ligne_de_temps, valider  # noqa: E402
 
 PLANS = (35, 45)
@@ -79,8 +79,22 @@ def main():
                 err.append(f"**{p['id']}** — règle bouche : {p['type']} du locuteur de {p['duree']} s "
                            f"→ 1,5 s maximum, la réplique continue hors champ")
             fin_prec, id_prec = debut + d, p["id"]
-    reutilises = sum(1 for p in plans if Path(p.get("clip") or "").stem not in ("", p["id"])
-                     and not p.get("flashback"))
+    # 1 plan = 1 clip généré dans l'ordre des prompts ; le montage ne touche jamais l'image
+    reutilises = 0
+    for i, p in enumerate(plans):
+        if Path(p.get("clip") or "").stem not in ("", p["id"]) and not p.get("flashback"):
+            reutilises += 1
+            err.append(f"**{p['id']}** — réutilise le clip {p['clip']} → 1 plan = 1 clip ({p['id']}.mp4)")
+        for k, neutre in (("zoom_punch", None), ("vitesse", 1.0)):
+            if p.get(k, neutre) != neutre:
+                err.append(f"**{p['id']}** — « {k} » : le montage ne modifie pas l'image → le retirer, "
+                           f"et l'écrire dans le prompt vidéo si c'est un effet voulu")
+        if p.get("camera", "auto") == "push_in":
+            err.append(f"**{p['id']}** — camera push_in : le mouvement se demande à Grok dans le prompt vidéo")
+        voulus = {s["categorie"] for s in sfx_signature_plan(da, p, i == 0)}
+        manquants = voulus - {s.get("categorie") for s in p.get("sfx", [])}
+        if manquants:
+            av.append(f"**{p['id']}** — son signature de la DA absent des sfx : {', '.join(sorted(manquants))}")
     print(f"# Vérification du découpage — {histoire} P{n} (DA « {da['nom']} »)\n")
     print(f"{len(plans)} plans · {total:.1f} s · moyenne {total / max(1, len(plans)):.2f} s · {ins} inserts · "
           f"{rea} gros plans · {ecl} éclairs · {fl} flash · {reutilises} plans qui réutilisent un clip\n")

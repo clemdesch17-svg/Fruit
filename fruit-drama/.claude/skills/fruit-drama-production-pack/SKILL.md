@@ -1,6 +1,6 @@
 ---
 name: "fruit-drama-production-pack"
-description: "Transformer une partie de fruit drama en découpage cinéma (decoupage.json, 35-45 plans, 85-95 s) et en prompts Grok Image + Grok Imagine prêts à coller (prompts.md), voix comprises (Grok), dans la direction artistique de la série (da.json). Utilisé par /ecris et /refais."
+description: "Transformer une partie de fruit drama en découpage cinéma (decoupage.json, 35-45 plans, 85-95 s) et en liste de prompts Grok Image + Grok Imagine numérotés dans l'ordre de génération (prompts.md), voix comprises (Grok), dans la direction artistique de la série (da.json). Utilisé par /ecris et /refais."
 ---
 
 # Fruit Drama Production Pack
@@ -10,40 +10,56 @@ description: "Transformer une partie de fruit drama en découpage cinéma (decou
 Ces adaptations viennent des décisions de l'utilisateur. Là où le texte d'origine (plus bas) dit
 autre chose, c'est cette section qui s'applique. Le reste des règles d'origine reste valable tel quel.
 
+**Comment l'utilisateur travaille** : il génère les clips **un par un dans Grok, dans l'ordre
+exact de la liste de prompts**. Le montage ne fait que : mettre les clips dans cet ordre, couper
+chacun à sa durée, ajouter les éclairs prévus, les sous-titres, la musique, les bruitages et la
+carte de fin. **Le montage ne modifie jamais l'image** (pas de couleur, pas de zoom, pas de
+recadrage, pas de ralenti, pas de push-in) : tout ce qu'on veut voir — lumière, couleur,
+cadrage, mouvement de caméra, vitesse — s'écrit dans les prompts.
+
 **Entrées** (toutes dans `fruit-drama/series/<histoire>/`) :
 - `bible.json` : personnages (visuel EN copié mot pour mot, `positions` sur la planche, `jeu`,
   `voix_grok`), décors, règles d'image, arc, parties publiées ;
 - `casting.png` : la planche casting validée (image1 de chaque prompt qui part de la planche) ;
-- `da.json` : la direction artistique de la série (voir le skill `direction-artistique`). Si elle
-  manque : `/da <histoire>` d'abord ;
+- `da.json` : la direction artistique (skill `direction-artistique`). Elle sert aux prompts
+  (style, palette, lumière, cadrages) et aux sous-titres. Si elle manque : `/da <histoire>` d'abord ;
 - le script de la partie (doc utilisateur, `references/`, ou `episodes/S01E0n/shots.json` pour une
   partie déjà publiée).
 
 **Sorties** dans `series/<histoire>/P<n>/` :
 1. `decoupage.json` : le contrat du monteur (format plus bas). Les anciens fichiers deviennent
    `*.ancien` avant d'être remplacés.
-2. `prompts.md` : un bloc par plan dans l'ordre des id, puis une section « Clips voix ». Chaque
-   bloc se copie d'un geste depuis un téléphone : titre court, puis l'image et la vidéo dans deux
-   blocs de code séparés (pas de tableau, pas de texte entre les lignes d'un prompt).
+2. `prompts.md` : **la liste de génération**, numérotée `#1, #2, …` dans l'ordre exact où
+   l'utilisateur génère les clips = l'ordre des plans ; le **clip voix** d'une réplique hors champ
+   est inséré **juste après le plan qui la porte**, avec son propre numéro. `/range` range les
+   clips déposés par date de génération dans cet ordre (whisper ne sert qu'à vérifier).
+   Chaque bloc se copie d'un geste depuis un téléphone : `#k — P<n>-xx (durée, type)` ou
+   `#k — CLIP VOIX P<n>-Vxx`, puis l'image et la vidéo dans deux blocs de code séparés (pas de
+   tableau, pas de texte entre les lignes d'un prompt). En tête du fichier : la liste des images
+   maîtres à faire d'abord (Règle d'or 3).
+
+**1 plan = 1 clip** : chaque plan a son clip `clips/<id>.mp4` et son prompt. Jamais de clip
+réutilisé par un autre plan, jamais de `zoom_punch`, `vitesse` ou `camera` dans le JSON
+(`verifie_decoupage.py` les refuse). Un plan plus serré = un autre prompt.
 
 **Voix : 100 % Grok** (décision de l'utilisateur, remplace l'agent VOIX ElevenLabs et la règle
 « on ne lui fait jamais dire de texte ») :
 - réplique **à l'écran** : elle est écrite dans le prompt vidéo du plan qui la porte, entre
   guillemets, avec la voix verrouillée du personnage (`voix_grok` de la bible) :
-  `He says in French, <voix>: "…"`. Le monteur garde le son du clip, calé sur l'image ;
-- réplique **hors champ** (narrateur, commentateur, voix sur un plan de réaction ou de dos,
-  flashback) : un **clip voix** Grok `P<n>-Vxx`, dont on ne garde que le son. Dans le découpage :
-  `"hors_champ": true`. Dans prompts.md : section « Clips voix », un prompt par clip (le personnage
-  de face en plan serré, fond neutre du décor, la réplique, la voix, « clear voice, no music »).
-- une réplique Grok dure ~3 à 5 s : prévoir au moins 5 s de plans entre deux répliques natives
-  successives (sinon le son du clip suivant arrive avant la fin de la phrase) ; `verifie_decoupage.py`
-  le contrôle ;
+  `He says in French, <voix>: "…"`. Le monteur garde le son du clip, calé sur l'image ; le plan
+  démarre juste avant la phrase ;
+- réplique **hors champ** (narrateur, commentateur, voix sur un plan de réaction ou de dos) : un
+  **clip voix** Grok `P<n>-Vxx`, dont on ne garde que le son. Dans le découpage :
+  `"hors_champ": true`. Dans prompts.md : juste après le plan qui la porte (le personnage de face
+  en plan serré, fond neutre du décor, la réplique, la voix, « clear voice, no music ») ;
+- une réplique Grok dure ~3 à 5 s : prévoir au moins 5 s de plans entre deux répliques à l'écran
+  successives (sinon le son du clip suivant arrive avant la fin de la phrase) ;
 - `texte` de chaque voix = la réplique exacte, avec **un seul mot en MAJUSCULES** (le mot clé,
   affiché dans la couleur de la DA) ; `fichier: "voix/P<n>-Vxx.wav"` ; ids des voix dans l'ordre.
 
 **Durées** : une partie fait **85 à 95 s**, **35 à 45 plans**, durée moyenne = `da.rythme.duree_moyenne`
 (± `tolerance`), chaque plan entre 1,5 et 3,5 s (4 s pour le dernier). Ces chiffres remplacent
-« 25 à 35 plans, 60 à 75 s ».
+« 25 à 35 plans, 60 à 75 s ». Chaque clip Grok doit durer au moins la durée du plan + 0,6 s.
 
 **Les 9 types de plans** (`type` dans le JSON ; les 6 d'origine + 3) : `ensemble`,
 `gros_plan_extreme`, `gros_plan`, `insert`, `plongee_pov`, `face_a_face`, `contre_plongee`,
@@ -51,17 +67,17 @@ autre chose, c'est cette section qui s'applique. Le reste des règles d'origine 
 4 gros plans de réaction.
 
 **Direction artistique** (`da.json`, lue à chaque fois) :
-- `image.bloc_prompt` est collé tel quel dans CHAQUE prompt image, après le rappel de la planche
-  (il remplace le bloc de style de la bible quand les deux existent) ; la palette et la lumière
-  dominante de la DA s'imposent à tous les décors ;
-- mouvements de caméra : uniquement dans `camera.favoris` en priorité, jamais `camera.interdits`
-  (ni dans les prompts vidéo, ni en `camera`/`zoom_punch` dans le JSON) ;
+- `image.bloc_prompt` (ou style + palette + lumière, voir `montage/da.py`) est collé tel quel dans
+  CHAQUE prompt image, après le rappel de la planche ; la palette et la lumière de la DA
+  s'imposent à tous les décors (c'est Grok qui fait la couleur, pas le montage) ;
+- mouvements de caméra : dans les prompts vidéo, `camera.favoris` en priorité, jamais
+  `camera.interdits` ;
 - transitions : seulement `transitions.autorisees`, selon `transitions.regles` (ex. éclair = changement
   de lieu), au moins `min_eclairs`, au plus `max_flash_blanc` ;
-- son : pistes de musique prises dans `son.musique`, sons signature de `son.sfx_signature` dans les
-  `sfx` des plans ;
-- `signature` : appliquer chaque élément récurrent (ex. « ouverture » = un plan d'ouverture qui
-  bouge avant la première réplique).
+- son : `musique` du découpage prise dans `son.musique` (`musique_par_defaut` sinon) ; sons
+  signature de la DA écrits dans les `sfx` des plans (`sfx_signature_plan()` de `montage/da.py`) ;
+- `signature` : appliquer chaque élément récurrent (ex. « ouverture » = le 1er prompt est un plan
+  qui bouge avant la première réplique).
 
 **Format de `decoupage.json`** (lu par `montage/grammaire.py`, ne pas inventer de champ) :
 ```json
@@ -70,47 +86,48 @@ autre chose, c'est cette section qui s'applique. Le reste des règles d'origine 
  "plans": [
   {"id": "P2-01", "clip": "clips/P2-01.mp4", "duree": 2.2, "type": "ensemble",
    "personnages": ["pato"], "decor": "terrain", "description": "ce qu'on voit, en français",
-   "camera": "auto", "transition_entree": "coupe",
-   "depart": "planche", "voix": [], "sfx": [{"categorie": "crowd", "debut_dans_plan": 0.0, "gain_db": -6}]},
+   "transition_entree": "coupe", "depart": "planche", "voix": [],
+   "sfx": [{"categorie": "crowd", "debut_dans_plan": 0.0, "gain_db": -6}]},
   {"id": "P2-02", "clip": "clips/P2-02.mp4", "duree": 1.5, "type": "gros_plan",
    "personnages": ["celeri"], "decor": "terrain", "depart": "maitre SC1",
    "voix": [{"fichier": "voix/P2-V01.wav", "locuteur": "celeri",
              "texte": "Le TALENT gagne des matchs, gamin."}]},
-  {"id": "P2-03", "clip": "clips/P2-01.mp4", "in": 2.4, "duree": 2.0, "type": "insert",
-   "zoom_punch": {"echelle": 1.5, "centre": [0.5, 0.45]}, "personnages": [],
+  {"id": "P2-03", "clip": "clips/P2-03.mp4", "duree": 2.0, "type": "insert",
+   "personnages": [], "decor": "terrain", "depart": "maitre SC1",
    "voix": [{"fichier": "voix/P2-V02.wav", "locuteur": "commentateur", "hors_champ": true,
              "texte": "Et il TOMBE !"}]}
  ]}
 ```
-Champs optionnels connus : `in`, `out`, `camera` (auto / push_in / fixe), `transition_entree`
-(coupe / eclair / flash_blanc), `zoom_punch`, `vitesse`, `flashback`, `silence_avant`, `overlay`
-(`{"modele": "score"|"notification"|"horloge", …}`), `sfx` (catégorie = dossier de la banque de sons, `debut_dans_plan`, `gain_db`), et dans une voix `debut_dans_plan`, `echo`, `hors_champ`.
-`depart` et `decor` sont lus par prompts.md et ignorés du monteur. Un plan qui réutilise le clip
-d'un autre plan met le chemin de cet autre clip (`clips/P2-01.mp4`) : `/range` n'attend alors pas
-de clip pour lui.
+Ici, l'ordre de génération est : #1 P2-01, #2 P2-02, #3 P2-03, #4 clip voix P2-V02.
+Champs optionnels connus : `in` (à éviter : le monteur coupe seul), `transition_entree`
+(coupe / eclair / flash_blanc), `flashback` (le son du clip est coupé), `silence_avant`,
+`overlay` (`{"modele": "score"|"notification"|"horloge", …}`), `sfx` (catégorie = dossier de la
+banque de sons, `debut_dans_plan`, `gain_db`), et dans une voix `debut_dans_plan`, `echo`,
+`hors_champ`. `depart` et `decor` sont lus par prompts.md et ignorés du monteur.
 
 **Vérification obligatoire avant de livrer** :
 ```bash
 cd fruit-drama && python3 montage/verifie_decoupage.py <histoire> P<n>
 ```
 Zéro erreur exigée (types, durées, comptes, transitions et rythme de la DA, règle bouche, temps
-entre répliques natives). Le sous-agent de contrôle (étape 3) lit aussi ce rapport.
+entre répliques à l'écran, 1 plan = 1 clip, rien qui modifie l'image). Le sous-agent de contrôle
+(étape 3) lit aussi ce rapport.
 
-## Règle d'or 3 : la bouche, les plans maîtres, un clip pour plusieurs plans
+## Règle d'or 3 : la bouche et les plans maîtres
 
 1. **Règle bouche.** Une bouche visible dit au plus 4 à 5 mots (1,5 s) dans un même plan. Une
    réplique plus longue continue hors champ (L-cut) sur un plan de réaction, un insert ou un plan
-   de dos : le plan suivant ne montre pas la bouche du locuteur. Dans le JSON, la voix reste sur le
-   plan où elle commence ; le monteur laisse le son courir sur les plans suivants.
+   de dos : le plan suivant ne montre pas la bouche du locuteur ni une autre bouche qui bouge. Dans
+   le JSON, la voix reste sur le plan où elle commence ; le monteur laisse le son courir sur les
+   plans suivants.
 2. **Plans maîtres.** Pour chaque scène (SC1, SC2… = un lieu continu), on génère et on valide
-   d'abord un plan large (l'image maître), puis les gros plans de la scène sont faits en
-   modifiant cette image dans Grok (« same scene, same lighting, closer on … »). Dans prompts.md,
-   chaque plan dit d'où il part : **« Part de : planche casting »** ou **« Part de : image maître
-   SCn (plan P<n>-xx) »**, et l'ordre de génération conseillé liste les images maîtres en premier.
-3. **Un clip, plusieurs plans.** Un même clip Grok de 6 s peut servir 2 ou 3 plans : même `clip`,
-   `in`/`out` différents, et un `zoom_punch` pour changer de valeur de plan. On l'indique dans le
-   bloc du plan (« même clip que P<n>-xx, 2,4 → 4,4 s, zoom 1,5 ») et on ne fait pas de prompt
-   pour lui.
+   d'abord une image large (l'image maître), puis les images des gros plans de la scène sont faites
+   en modifiant cette image dans Grok (« same scene, same lighting, closer on … »). Dans prompts.md,
+   chaque plan dit d'où part son image : **« Part de : planche casting »** ou **« Part de : image
+   maître SCn (#k) »**. Les images maîtres sont listées en tête ; les CLIPS, eux, se génèrent dans
+   l'ordre des numéros.
+3. ~~Un clip, plusieurs plans~~ : remplacé par **1 plan = 1 clip** (décision de l'utilisateur :
+   clips générés dans l'ordre, montage sans zoom ni recadrage).
 
 ---
 

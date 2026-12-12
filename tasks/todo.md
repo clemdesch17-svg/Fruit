@@ -91,3 +91,10 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] skills : fruit-drama-production-pack et fruit-drama-showrunner (versions Grok de l'utilisateur + section « Dans ce projet » + Règle d'or 3), direction-artistique ; commandes /da /serie /ecris /refais ; README
 - [ ] À confirmer par l'utilisateur : couleur or #FFD24A de « PARTIE N », battement de cœur avant les révélations
 - [ ] /refais joue-comme-une-patate P2 — attendre la demande de l'utilisateur
+
+## Simplification du montage (demande 2026-12-12) — clips dans l'ordre des prompts, image intacte
+- [x] monte : plus d'étalonnage, de push-in, de zoom_punch, de ralenti, de filtre flashback ; chaque clip coupé à sa durée (0,3 s après le début, ou 0,15 s avant la réplique à l'écran) ; éclairs, sous-titres, musique, bruitages, carte de fin — mesuré : couleur moyenne montage = clip d'origine (écart < 1/255)
+- [x] DA : n'agit au montage que sur les sous-titres et la carte ; etalonnage retiré du schéma et des da.json ; son / signature → écrits dans le découpage (sfx_signature_plan)
+- [x] range : clips rangés dans l'ordre des prompts (date), clips voix compris ; whisper vérifie (test --desordre : alerte « ordre décalé ? », corrigée par --echanger)
+- [x] prompts.md numéroté dans l'ordre de génération, clip voix après son plan ; 1 plan = 1 clip (verifie_decoupage refuse clip réutilisé, zoom_punch, vitesse, push_in)
+- [x] extrait_da (son des rushes coupé hors réplique : whisper n'entend que la réplique), skills, README, commandes ; test _test-grok P2 range + monte OK

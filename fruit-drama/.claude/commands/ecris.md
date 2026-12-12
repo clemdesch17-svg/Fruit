@@ -10,10 +10,12 @@ et Règle d'or 3 d'abord, puis les étapes d'origine).
    et le script de la partie (`P<n>/script.md`, doc utilisateur ou `references/`). Script absent →
    l'écrire avec le skill fruit-drama-showrunner (étapes 3 et 4) et le faire valider.
 2. Découpage : 35-45 plans, 85-95 s, rythme / caméra / transitions / signature de la DA, règle bouche,
-   plans maîtres par scène, clips réutilisés → `series/<histoire>/P<n>/decoupage.json`.
+   plans maîtres par scène, 1 plan = 1 clip → `series/<histoire>/P<n>/decoupage.json`.
 3. `python3 montage/verifie_decoupage.py $ARGUMENTS` : zéro erreur, sinon corriger.
-4. Prompts (sous-agents IMAGE et VIDÉO en parallèle) → `P<n>/prompts.md` : un bloc par plan dans
-   l'ordre des id (« Part de : planche casting / image maître SCn »), images maîtres listées en
-   premier dans l'ordre de génération, section « Clips voix » pour les répliques hors champ.
+4. Prompts (sous-agents IMAGE et VIDÉO en parallèle) → `P<n>/prompts.md` : la liste numérotée
+   #1, #2… dans l'ordre exact où l'utilisateur génèrera les clips (chaque plan, puis le clip voix de
+   sa réplique hors champ juste après), « Part de : planche casting / image maître SCn », images
+   maîtres listées en tête. Lumière, couleur, cadrage et mouvement sont dans les prompts : le
+   montage ne modifie pas l'image.
 5. Contrôle à froid (sous-agent), corrections, puis montrer `decoupage.json` (tableau court) et les
    5 premiers blocs de prompts. Commit + push.

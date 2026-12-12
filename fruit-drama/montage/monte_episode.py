@@ -23,16 +23,17 @@ from PIL import ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from alignement import aligner  # noqa: E402
-from da import (charger_da, couleur_mot_cle, filtre_etalonnage, interdit,  # noqa: E402
-                signatures_son, valider_da)
+from da import (charger_da, couleur_mot_cle,  # noqa: E402  (au montage, la DA ne règle que les textes)
+                valider_da)
 from commun import (AVANCE_VOIX, ECLAIR_DEMI, ECLAIR_IMAGES, ECLAIR_POST, FINAL_LUFS,  # noqa: E402
                     FINAL_TP, FLASH_IMAGES, FPS, H, J_CUT, JETER_DEBUT, JETER_FIN, MODELES,
-                    MUSIQUE, MUSIQUE_REMONTEE_DB, POLICES, PUSH_IN,
-                    SEUIL_IMMOBILE, SERIES, SFX, SILENCE_MAX_REPLIQUES, SR, VOIX_LUFS, W, courbe_mouvement, duree_media,
+                    MUSIQUE, MUSIQUE_REMONTEE_DB, POLICES, SERIES, SFX, SILENCE_MAX_REPLIQUES, SR, VOIX_LUFS, W, duree_media,
                     ecrire_wav, ffmpeg_vers_x264, gain_db, lire_audio, lire_images, mesure_lufs,
                     parties_vertes, run, tirer_fichier)
 from grammaire import charger, ligne_de_temps, valider  # noqa: E402
 
+MUSIQUE_SOUS_VOIX_DB = -18.0          # musique sous les voix
+AMBIANCE_DB = -12.0                   # ambiance des clips Grok sous la musique
 AMBIANCE_REMONTEE_MAX_DB = 24.0       # ambiance très calme : remontée plafonnée (souffle)
 SFX_GAIN_DEFAUT = {"whoosh": -8.0, "boom": -2.0, "heartbeat": -6.0, "crowd": -10.0,
                    "impact": -4.0, "notification": -6.0}
@@ -86,8 +87,13 @@ class Monteur:
     def monter(self) -> Path:
         self.dec = charger(self.dossier / "decoupage.json")
         self.dec.setdefault("titre_carte", self.da["habillage"]["carte_fin"].format(n=self.n))
-        if not self.dec["musique"] and self.da["son"]["musique_par_defaut"]:
-            self.dec["musique"] = [{"de": 0.0, "a": None, "piste": self.da["son"]["musique_par_defaut"]}]
+        # le montage ne touche jamais l'image : ces champs d'anciens découpages sont ignorés
+        for p in self.dec["plans"]:
+            ignores = [k for k, neutre in (("zoom_punch", None), ("vitesse", 1.0), ("camera", "auto"))
+                       if p.get(k) not in (neutre, "fixe")]
+            if ignores:
+                self.avert(p["id"], f"{', '.join(ignores)} ignoré(s) : le montage garde l'image du clip telle quelle")
+                p.update(zoom_punch=None, vitesse=1.0, camera="auto")
         for e in valider_da(self.da):
             self.journal["avertissements"].append(f"**da.json** — {e}")
         self.log(f"DA : {self.da['nom']}" + ("" if self.da["_fichier"] else " (pas de da.json : DA par défaut)"))
@@ -161,12 +167,10 @@ class Monteur:
         n = len(self.plans)
         for i, p in enumerate(self.plans):
             tl = self.tl[i]
-            v = float(p["vitesse"])
             N = tl["f1"] - tl["f0"]
             pre = ECLAIR_DEMI if p["transition_entree"] == "eclair" else 0
             post = ECLAIR_POST if i + 1 < n and self.plans[i + 1]["transition_entree"] == "eclair" else 0
-            dec = {"N": N, "pre": pre, "post": post, "manquant": False, "push_in": False,
-                   "mouvement": None, "in": None, "out": None}
+            dec = {"N": N, "pre": pre, "post": post, "manquant": False, "in": None, "out": None}
             clip = self.chemin(p["clip"]) if p.get("clip") else None
             if clip is None or not clip.exists():
                 dec["manquant"] = True
@@ -174,44 +178,24 @@ class Monteur:
                 self.journal["decisions"][p["id"]] = dec
                 continue
             D = duree_media(clip)
-            L = N / FPS * v
-            courbe, pas = courbe_mouvement(clip)
+            L = N / FPS
             lo, hi = JETER_DEBUT, D - JETER_FIN
             nat = self.native(p)
-            if nat and p["in"] is None:          # voix à l'écran : l'image démarre juste avant la phrase
-                t_in = max(0.0, nat["_native"]["debut"] - AVANCE_VOIX)
-            elif p["in"] is not None:
+            if p["in"] is not None:
                 t_in = float(p["in"])
                 if nat and t_in > nat["_native"]["debut"] - 0.05:
                     self.avert(p["id"], f"in = {t_in:.2f} s coupe le début de la réplique {nat['_id']} "
                                         f"(elle commence à {nat['_native']['debut']:.2f} s dans le clip)",
                                "mettre in à null")
-            elif p["voix"]:
+            elif nat:                            # voix à l'écran : l'image démarre juste avant la phrase
+                t_in = max(0.0, nat["_native"]["debut"] - AVANCE_VOIX)
+            else:                                # sinon : le clip depuis son début
                 t_in = lo
-            else:  # plan sans voix : la portion où ça bouge le plus
-                meilleurs, t_in = -1.0, lo
-                for s in np.arange(lo, max(lo, hi - L) + 1e-6, pas):
-                    a, b = int(s / pas), max(int(s / pas) + 1, int((s + L) / pas))
-                    m = float(courbe[a:b].mean()) if b <= len(courbe) else -1
-                    if m > meilleurs:
-                        meilleurs, t_in = m, float(s)
             if t_in + L > hi + 1e-3:
-                self.avert(p["id"], f"clip trop court ({D:.2f} s) pour {N / FPS:.2f} s à vitesse {v} "
+                self.avert(p["id"], f"clip trop court ({D:.2f} s) pour {N / FPS:.2f} s "
                                     f"en évitant les {JETER_FIN} s de fin : dernière image figée",
                            "allonger le clip ou raccourcir le plan")
-            a, b = int(t_in / pas), max(int(t_in / pas) + 1, int((t_in + L) / pas))
-            mouv = float(courbe[a:b].mean()) if a < len(courbe) else 0.0
-            dec.update({"in": round(t_in, 3), "out": round(t_in + L, 3), "duree_clip": round(D, 3),
-                        "mouvement": round(mouv, 2)})
-            if p["camera"] == "push_in" or (p["camera"] == "auto" and mouv < SEUIL_IMMOBILE
-                                            and not interdit(self.da, "push_in")):
-                dec["push_in"] = True
-            if p["camera"] == "push_in" and interdit(self.da, "push_in"):
-                self.avert(p["id"], "push-in demandé alors que la DA l'interdit", "camera: fixe")
-            if p["zoom_punch"] and interdit(self.da, "zoom_punch"):
-                self.avert(p["id"], "zoom_punch alors que la DA l'interdit")
-            if v < 1 and interdit(self.da, "ralenti"):
-                self.avert(p["id"], f"ralenti (vitesse {v}) alors que la DA l'interdit")
+            dec.update({"in": round(t_in, 3), "out": round(t_in + L, 3), "duree_clip": round(D, 3)})
             self.journal["decisions"][p["id"]] = dec
 
     # ----------------------------------------------------------- segments
@@ -232,44 +216,20 @@ class Monteur:
                             f"x=(w-text_w)/2:y=(h-text_h)/2-300:line_spacing=24",
                      "-frames:v", str(total)] + ffmpeg_vers_x264(sortie))
                 continue
-            v = float(p["vitesse"])
-            pre_s = dec["pre"] / FPS * v
-            post_s = dec["post"] / FPS * v
-            a = dec["in"] - pre_s
+            # coupe seule : aucune couleur, aucun recadrage autre que la mise au format 1080x1920
+            a = dec["in"] - dec["pre"] / FPS
             ss = max(0.0, a)
-            pad_debut = (ss - a) / v               # secondes de sortie à combler au début
-            longueur = dec["out"] + post_s - ss + 0.5
-            f = ["setpts=PTS-STARTPTS"]
-            if abs(v - 1) > 1e-3:
-                f.append(f"setpts=PTS/{v}")
-            if v < 0.999:
-                f.append(f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
-            else:
-                f.append(f"fps={FPS}")
-            zp = p["zoom_punch"]
-            if zp:
-                e, (cx, cy) = float(zp["echelle"]), zp["centre"]
-                f.append(f"crop=w=iw/{e}:h=ih/{e}:x='clip({cx}*iw-ow/2,0,iw-ow)':y='clip({cy}*ih-oh/2,0,ih-oh)'")
-            if p["flashback"]:  # grain posé avant l'agrandissement : plus fin à l'œil, bien moins lourd à encoder
-                f.append("hue=s=0,eq=contrast=1.08:brightness=-0.02,noise=alls=8:allf=t")
-            elif filtre_etalonnage(self.da):    # étalonnage de la DA, même règle pour le grain
-                f.append(filtre_etalonnage(self.da))
-            f.append(f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1")
+            pad_debut = ss - a                     # secondes à combler au début (éclair en tête de clip)
+            longueur = dec["out"] + dec["post"] / FPS - ss + 0.5
+            f = ["setpts=PTS-STARTPTS", f"fps={FPS}",
+                 f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1"]
             if pad_debut > 0:
                 f.append(f"tpad=start_mode=clone:start_duration={pad_debut:.4f}")
             f.append("tpad=stop_mode=clone:stop_duration=3")
-            if dec["push_in"]:
-                pre, N = dec["pre"], dec["N"]
-                z = f"1+{PUSH_IN}*min(max((on-{pre})/{N},0),1)"
-                f.append(f"scale={2 * W}:{2 * H}:flags=lanczos,"
-                         f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS}")
-            if p["flashback"]:
-                f.append("vignette=angle=PI/4.2")
             if p["transition_entree"] == "flash_blanc":
                 f.append(f"fade=t=in:st={dec['pre'] / FPS:.4f}:d={FLASH_IMAGES / FPS:.4f}:color=white")
             f.append(f"trim=end_frame={total},setpts=PTS-STARTPTS,format=yuv420p")
-            self.log(f"segment {p['id']} ({total} images{', ralenti' if v < 1 else ''}"
-                     f"{', push-in' if dec['push_in'] else ''})")
+            self.log(f"segment {p['id']} ({total} images, {dec['in']:.2f} → {dec['out']:.2f} s du clip)")
             run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ss:.4f}", "-t", f"{longueur:.4f}",
                  "-i", str(self.chemin(p["clip"])), "-vf", ",".join(f)] + ffmpeg_vers_x264(sortie))
 
@@ -335,9 +295,6 @@ class Monteur:
                     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(clip),
                          "-vn", "-af", "afade=t=out:st={:.3f}:d=0.05".format(max(0, b - a - 0.05)),
                          "-ar", str(SR), "-ac", "1", str(dest)])
-                    if abs(float(p["vitesse"]) - 1) > 1e-3:
-                        self.avert(p["id"], f"voix à l'écran {v['_id']} sur un plan à vitesse {p['vitesse']} : "
-                                            f"le son reste à vitesse normale (désynchro)", "vitesse 1.0")
                     parole = (t0 + nat["debut"] - a, t0 + nat["fin"] - a)
                     if parole[0] < fin_prec - 0.01:
                         self.avert(p["id"], f"la réplique {v['_id']} (à l'écran, synchro fixe) chevauche la "
@@ -461,13 +418,6 @@ class Monteur:
             demandes = list(p["sfx"])
             if p["transition_entree"] == "eclair":
                 demandes.append({"categorie": "whoosh", "debut_abs": t0 - 0.12})
-            # signature sonore de la série (da.json → signature, type « son »)
-            quand = (["ouverture"] if i == 0 else []) + (["silence_avant"] if p["silence_avant"] else []) \
-                + (["eclair"] if p["transition_entree"] == "eclair" else [])
-            for q in quand:
-                for sg in signatures_son(self.da, q):
-                    demandes.append({"categorie": sg["sfx"], "gain_db": sg.get("gain_db", -6.0),
-                                     "debut_abs": t0 + float(sg.get("decalage", 0.0))})
             for s in demandes:
                 if s.get("fichier"):
                     f = (SFX / s["fichier"]) if not s["fichier"].startswith(("sfx/", "/")) else self.chemin(s["fichier"])
@@ -485,9 +435,6 @@ class Monteur:
                 poser(bus_s, gain_db(lire_audio(f), gdb), t)
                 self.sfx_poses.append({"plan": p["id"], "fichier": str(f.relative_to(SFX.parent)), "t": round(t, 3)})
         fs = self.dec["fin"].get("sfx")
-        fin_sig = signatures_son(self.da, "fin")
-        if fin_sig:
-            fs = fin_sig[0]["sfx"]
         if fs:
             f = self._banque(fs, "fin", deja)
             if f is not None:
@@ -516,12 +463,12 @@ class Monteur:
             poser(bus_m, sig, de)
             self.musiques.append({"fichier": str(f.relative_to(MUSIQUE.parent)), "de": de, "a": a})
         env = _activite_voix(bus_v)
-        g_musique = 10 ** ((float(self.da["son"]["musique_sous_voix_db"]) + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
+        g_musique = 10 ** ((MUSIQUE_SOUS_VOIX_DB + MUSIQUE_REMONTEE_DB * (1 - env)) / 20)
         if self.musiques:
             bus_m *= g_musique
         bus_m[coupe:] = 0.0
 
-        # Ambiance des clips Grok : da.son.ambiance_db sous la musique (suit son ducking).
+        # Ambiance des clips Grok : AMBIANCE_DB sous la musique (suit son ducking).
         # Les plans à voix à l'écran ont déjà le son entier de leur clip sur le bus voix ;
         # les flashbacks restent muets (leurs clips contiennent les anciennes répliques).
         bus_a = np.zeros(n, np.float32)
@@ -531,12 +478,10 @@ class Monteur:
             if dec["manquant"] or p["flashback"] or self.native(p):
                 continue
             clip = self.chemin(p["clip"])
-            vit = float(p["vitesse"])
-            tempo = f"atempo=0.5,atempo={vit / 0.5:.4f}" if vit < 0.5 else f"atempo={vit:.4f}"
             tmp = self.build / "ambiance.wav"
             try:
                 run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dec['in']:.3f}", "-t", f"{dec['out'] - dec['in']:.3f}",
-                     "-i", str(clip), "-vn", "-af", tempo, "-ar", str(SR), "-ac", "1", str(tmp)])
+                     "-i", str(clip), "-vn", "-ar", str(SR), "-ac", "1", str(tmp)])
                 niveau = mesure_lufs(tmp)["input_i"]
             except Exception:
                 continue                      # clip sans son
@@ -551,7 +496,7 @@ class Monteur:
                 sig[-r:] *= np.linspace(1, 0, r)
             poser(bus_a, sig, t0)
             self.ambiances.append({"plan": p["id"], "niveau_clip_lufs": round(niveau, 1)})
-        bus_a *= g_musique * 10 ** (float(self.da["son"]["ambiance_db"]) / 20)
+        bus_a *= g_musique * 10 ** (AMBIANCE_DB / 20)
         bus_a[coupe:] = 0.0
 
         mix = bus_v + bus_m + bus_s + bus_a
@@ -694,7 +639,7 @@ class Monteur:
             "duree_totale": self.duree_totale, "fin_plans": self.fin_plans,
             "fin": self.dec["fin"], "da": self.da["nom"],
             "da_controle": {"rythme": self.da["rythme"], "transitions": self.da["transitions"]},
-            "plans": [{**{k: p[k] for k in ("id", "type", "transition_entree", "flashback", "vitesse",
+            "plans": [{**{k: p[k] for k in ("id", "type", "transition_entree", "flashback",
                                             "silence_avant", "camera")},
                        "clip": p.get("clip"), "debut": t["debut"], "fin": t["fin"], "duree": t["fin"] - t["debut"],
                        "overlay": p["overlay"], "decision": j["decisions"][p["id"]],

@@ -6,7 +6,7 @@
     python3 montage/range_episode.py <histoire> P<n> --decaler P3-12 [--de 1]   # décale les clips à partir de P3-12
     python3 montage/range_episode.py <histoire> P<n> --echanger P3-05 P3-06
     python3 montage/range_episode.py <histoire> P<n> --version P3-05 v2  # impose la version gardée
-    python3 montage/range_episode.py <histoire> P<n> --placer "<clip brut>" P3-05
+    python3 montage/range_episode.py <histoire> P<n> --placer "<clip brut>" P3-05   # ou un clip voix P3-V07
     python3 montage/range_episode.py <histoire> P<n> --voix <son_déposé> P3-V05
 
 Toutes les voix viennent du son des clips Grok (pas d'ElevenLabs).
@@ -14,15 +14,13 @@ Toutes les voix viennent du son des clips Grok (pas d'ElevenLabs).
 Règles :
 - zips décompressés (dates d'origine conservées) ; le .json qui contient "plans" devient
   decoupage.json ;
-- le son de chaque clip déposé est transcrit (faster-whisper, gardé en cache) et comparé aux
-  répliques du découpage :
-    · réplique à l'écran reconnue → le clip va sur le plan qui porte cette réplique ;
-    · réplique hors champ reconnue → c'est un « clip voix » (quel que soit son nom) : on n'en
-      garde que le son ;
-    · rien de reconnu → clip muet : rangé par date (date de modification, ou date dans le zip)
-      sur les plans encore libres, dans l'ordre des id ; s'il y a plus de clips que de plans
-      libres, les clips consécutifs dont la 1re image se ressemble le plus sont des versions
-      du même plan (même image de départ Grok) ;
+- les clips sont rangés dans l'ORDRE DE GÉNÉRATION (date de modification, ou date dans le zip),
+  qui est l'ordre de la liste des prompts (prompts.md) : chaque plan qui a son propre clip,
+  suivi des clips voix de ses répliques hors champ. Le n-ième clip va au n-ième prompt encore
+  sans clip ; s'il y a plus de clips que de prompts libres, les clips consécutifs dont la
+  1re image se ressemble le plus sont des versions du même plan ;
+- le son de chaque clip est transcrit (faster-whisper, gardé en cache) pour VÉRIFIER : réplique
+  prévue reconnue (taux), ou réplique d'un autre prompt entendue → alerte « ordre décalé ? » ;
 - version gardée = taux de mots reconnus de la réplique, puis mouvement + netteté ;
 - voix.json : pour chaque réplique, sa source —
     · « clip » : le son du clip du plan, avec le début et la fin de la phrase dans le clip
@@ -242,24 +240,38 @@ class Rangeur:
                 best = (taux, r)
         return best
 
-    def identifier_clips(self, nouveaux: list[str]) -> list[str]:
-        """Rattache chaque nouveau clip à la réplique qu'il contient ; renvoie les clips muets."""
+    def ordre_prompts(self) -> list[tuple[str, str]]:
+        """La liste des prompts dans l'ordre où l'utilisateur génère les clips (= prompts.md) :
+        chaque plan qui a son propre clip, suivi des clips voix de ses répliques hors champ."""
+        hc = {r["id"]: r["hors_champ"] for r in self.repliques()}
+        res = []
+        for p in self.plans():
+            if not self.reutilise(p):
+                res.append(("plan", p["id"]))
+            for v in p.get("voix", []):
+                vid = v.get("id") or Path(v["fichier"]).stem
+                if hc.get(vid) and Path(str(p.get("clip", ""))).parent.name in ("clips", ""):
+                    res.append(("voix", vid))
+        return res
+
+    def verifier_ordre(self, nom: str, attendu: tuple[str, str]):
+        """Whisper ne range plus rien : il vérifie que le clip contient bien la réplique prévue."""
+        c = self.etat["clips"][nom]
         reps = self.repliques()
-        muets = []
-        for n in nouveaux:
-            c = self.etat["clips"][n]
-            taux, r = self.meilleure_replique(self.ecouter(self.dossier / "bruts" / n, c), reps)
-            if r is None or taux < SEUIL_ID:
-                muets.append(n)
-                continue
-            c.update(replique=r["id"], taux=round(taux, 3))
-            if r["hors_champ"]:
-                c["clip_voix"] = r["id"]
-                self.notes.append(f"{n} : clip voix de {r['id']} (hors champ, {pourcent(taux)} des mots reconnus)")
-            else:
-                self._ajouter_version(n, r["porteur"])
-                self.notes.append(f"{n} : contient {r['id']} ({pourcent(taux)} des mots reconnus) → {r['porteur']}")
-        return muets
+        prevues = [r for r in reps if (attendu[0] == "voix" and r["id"] == attendu[1])
+                   or (attendu[0] == "plan" and not r["hors_champ"] and r["porteur"] == attendu[1])]
+        taux, r = self.meilleure_replique(self.ecouter(self.dossier / "bruts" / nom, c), reps)
+        if prevues:
+            t = max(self.trouver(c["entendu"], x["texte"])[0] for x in prevues)
+            c.update(replique=prevues[0]["id"], taux=round(t, 3))
+        if r is not None and taux >= SEUIL_ID and r not in prevues:
+            ou = r["id"] if r["hors_champ"] else r["porteur"]
+            self.notes.append(f"⚠ {nom} rangé sur {attendu[1]} mais on y entend {r['id']} "
+                              f"(« {r['texte'][:40]}… », prévu sur {ou}) : ordre de génération décalé ? "
+                              f"→ --decaler / --echanger / --placer")
+        elif prevues and c.get("taux", 0) < SEUIL_ID:
+            self.notes.append(f"⚠ {nom} rangé sur {attendu[1]} : la réplique {prevues[0]['id']} n'y est pas "
+                              f"reconnue ({pourcent(c.get('taux', 0))})")
 
     def _signature(self, nom: str) -> np.ndarray:
         im = lire_images(self.dossier / "bruts" / nom, 48, 85, gris=True, filtre="trim=0:0.2")
@@ -279,11 +291,11 @@ class Rangeur:
                 self._ajouter_version(c, pour)
             self.notes.append(f"{len(nouveaux)} clip(s) ajouté(s) comme versions de {pour}")
             return
-        nouveaux = self.identifier_clips(nouveaux)
-        if not nouveaux:
-            return
-        occupes = {c["plan"] for c in self.etat["clips"].values() if c["plan"]}
-        libres = [i for i in ids if i not in occupes]
+        # rangement = ordre de génération : le n-ième clip est le n-ième prompt encore sans clip
+        occ_p = {c["plan"] for c in self.etat["clips"].values() if c["plan"]}
+        occ_v = {c.get("clip_voix") for c in self.etat["clips"].values() if c.get("clip_voix")}
+        libres = [it for it in self.ordre_prompts()
+                  if it[1] not in (occ_p if it[0] == "plan" else occ_v)]
         # groupes de versions : les clips consécutifs à la 1re image la plus proche
         groupes = [[c] for c in nouveaux]
         extra = len(nouveaux) - len(libres)
@@ -300,12 +312,18 @@ class Rangeur:
                     groupes.append([c])
             for c in nouveaux:
                 self.etat["clips"][c].pop("_avec_precedent", None)
-        for plan, groupe in zip(libres, groupes):
+        for it, groupe in zip(libres, groupes):
             for c in groupe:
-                self._ajouter_version(c, plan)
+                if it[0] == "plan":
+                    self._ajouter_version(c, it[1])
+                else:
+                    self.etat["clips"][c].update(clip_voix=it[1], plan=None)
+                self.verifier_ordre(c, it)
+            if it[0] == "voix":
+                self.notes.append(f"{', '.join(groupe)} : clip voix de {it[1]} (son seul)")
         for groupe in groupes[len(libres):]:
             for c in groupe:
-                self.notes.append(f"⚠ clip non attribué (plus de clips que de plans libres) : {c}")
+                self.notes.append(f"⚠ clip non attribué (plus de clips que de prompts) : {c}")
 
     def _ajouter_version(self, clip: str, plan: str):
         deja = [c["version"] for c in self.etat["clips"].values() if c["plan"] == plan and c["version"]]
@@ -394,33 +412,46 @@ class Rangeur:
         self.etat["_fichiers_generes"] = generes
 
     # ------------------------------------------------------- ajustements
-    def decaler(self, depuis: str, de: int):
-        ids = self.a_tourner()
-        if depuis not in ids:
-            raise SystemExit(f"{depuis} réutilise le clip d'un autre plan : décale à partir d'un plan qui a son propre clip")
-        k0 = ids.index(depuis)
-        for c in self.etat["clips"].values():
-            if c["plan"] in ids and ids.index(c["plan"]) >= k0:
-                k = ids.index(c["plan"]) + de
-                c["plan"] = ids[k] if 0 <= k < len(ids) else None
-                if c["plan"] is None:
-                    c["version"] = None
-        self.notes.append(f"clips décalés de {de:+d} à partir de {depuis}")
+    @staticmethod
+    def _poste(c: dict) -> str | None:
+        return c["plan"] or c.get("clip_voix")
 
-    def placer(self, brut: str, plan: str):
+    def _poser(self, nom: str, poste: str | None):
+        """Met un clip sur un poste de la liste des prompts (plan ou clip voix), ou nulle part."""
+        c = self.etat["clips"][nom]
+        voix = {i for t, i in self.ordre_prompts() if t == "voix"}
+        c.pop("clip_voix", None)
+        c.update(plan=None, version=None)
+        if poste in voix:
+            c["clip_voix"] = poste
+        elif poste:
+            self._ajouter_version(nom, poste)
+
+    def decaler(self, depuis: str, de: int):
+        postes = [i for _, i in self.ordre_prompts()]
+        if depuis not in postes:
+            raise SystemExit(f"{depuis} n'est pas dans la liste des prompts (plan qui réutilise un clip ?)")
+        k0 = postes.index(depuis)
+        a_bouger = [(n, postes.index(self._poste(c))) for n, c in self.etat["clips"].items()
+                    if self._poste(c) in postes and postes.index(self._poste(c)) >= k0]
+        for n, k in sorted(a_bouger, key=lambda x: x[1], reverse=de > 0):
+            k += de
+            self._poser(n, postes[k] if 0 <= k < len(postes) else None)
+        self.notes.append(f"clips décalés de {de:+d} à partir de {depuis} (dans l'ordre des prompts)")
+
+    def placer(self, brut: str, poste: str):
         if brut not in self.etat["clips"]:
             raise SystemExit(f"Clip inconnu : {brut} (voir bruts/)")
-        if plan not in self.a_tourner():
-            raise SystemExit(f"Plan inconnu ou qui réutilise le clip d'un autre plan : {plan}")
-        self._ajouter_version(brut, plan)
-        self.notes.append(f"{brut} placé sur {plan}")
+        if poste not in [i for _, i in self.ordre_prompts()]:
+            raise SystemExit(f"Poste inconnu ou plan qui réutilise le clip d'un autre plan : {poste}")
+        self._poser(brut, poste)
+        self.notes.append(f"{brut} placé sur {poste}")
 
     def echanger(self, a: str, b: str):
-        for c in self.etat["clips"].values():
-            if c["plan"] == a:
-                c["plan"] = b
-            elif c["plan"] == b:
-                c["plan"] = a
+        for n, c in list(self.etat["clips"].items()):
+            p = self._poste(c)
+            if p in (a, b):
+                self._poser(n, b if p == a else a)
         self.notes.append(f"clips de {a} et {b} échangés")
 
     def imposer_version(self, plan: str, version: str):

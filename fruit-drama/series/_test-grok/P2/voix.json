@@ -14,7 +14,7 @@
  },
  "P2-V02": {
   "source": "clip",
-  "clip": "clips/P2-05.mp4",
+  "clip": "clips/P2-04.mp4",
   "debut": 0.42,
   "fin": 5.35,
   "taux": 0.923,
@@ -22,18 +22,18 @@
    "vieux"
   ],
   "origine": "grok_video_91aa.mp4",
-  "plan": "P2-05",
+  "plan": "P2-04",
   "locuteur": "pato"
  },
  "P2-V03": {
   "source": "clip",
-  "clip": "clips/P2-08.mp4",
+  "clip": "clips/P2-06.mp4",
   "debut": 0.0,
   "fin": 5.49,
   "taux": 1.0,
   "non_reconnus": [],
   "origine": "grok_video_8f3a.mp4",
-  "plan": "P2-08",
+  "plan": "P2-06",
   "locuteur": "celeri"
  },
  "P2-V04": {
@@ -42,18 +42,18 @@
   "taux": 1.0,
   "non_reconnus": [],
   "origine": "video (7).mp4",
-  "plan": "P2-10",
+  "plan": "P2-07",
   "locuteur": "celeri"
  },
  "P2-V05": {
   "source": "clip",
-  "clip": "clips/P2-12.mp4",
+  "clip": "clips/P2-08.mp4",
   "debut": 0.0,
   "fin": 5.47,
   "taux": 1.0,
   "non_reconnus": [],
   "origine": "video (9).mp4",
-  "plan": "P2-12",
+  "plan": "P2-08",
   "locuteur": "pato"
  }
 }

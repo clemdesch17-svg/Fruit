@@ -191,7 +191,7 @@ def controler(histoire: str, partie: str) -> int:
     verif(mv >= SEUIL_MOUVEMENT_OUVERTURE, "Mouvement dès la première seconde",
           f"mouvement moyen {mv:.2f} (seuil {SEUIL_MOUVEMENT_OUVERTURE})",
           [] if mv >= SEUIL_MOUVEMENT_OUVERTURE else
-          [f"**{plans[0]['id']}** — ouverture immobile → choisir un clip d'action ou forcer camera: push_in"])
+          [f"**{plans[0]['id']}** — ouverture immobile → régénérer le 1er clip avec une action dès la 1re seconde"])
 
     # 7. éléments manquants et banques
     verif(not tl["manquants"], "Tous les clips et voix présents", f"{len(tl['manquants'])} manquant(s)",
@@ -227,13 +227,12 @@ def controler(histoire: str, partie: str) -> int:
               "Dépose des fichiers dedans et relance le montage pour avoir musique et bruitages."]
     if tl["avertissements"]:
         L += ["", "## Avertissements", ""] + [f"- {a}" for a in tl["avertissements"]]
-    L += ["", "## Plans", "", "| Plan | Type | Entrée | Début | Durée | in → out | Caméra | Voix |",
+    L += ["", "## Plans", "", "| Plan | Type | Entrée | Début | Durée | in → out | Note | Voix |",
           "|---|---|---|---|---|---|---|---|"]
     for p in plans:
         dc = p["decision"]
         io = "MANQUANT" if dc["manquant"] else f"{dc['in']:.2f} → {dc['out']:.2f}"
-        cam = ("push-in" if dc["push_in"] else "—") + (f" · ×{p['vitesse']}" if p["vitesse"] != 1 else "") \
-            + (" · flashback" if p["flashback"] else "")
+        cam = "flashback" if p["flashback"] else "—"
         L.append(f"| {p['id']} | {p['type']} | {p['transition_entree']} | {p['debut']:.2f} | {p['duree']:.2f} | "
                  f"{io} | {cam} | {p['nb_voix']} |")
     L += ["", "## Voix", "", "| Voix | Plan | Début | Fin | Synchro |", "|---|---|---|---|---|"]

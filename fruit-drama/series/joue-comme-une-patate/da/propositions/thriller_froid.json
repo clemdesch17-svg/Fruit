@@ -9,23 +9,6 @@
   ],
   "lumiere": "cold moonlight and harsh sodium streetlights, heavy shadows"
  },
- "etalonnage": {
-  "contraste": 1.18,
-  "saturation": 0.72,
-  "gamma": 0.95,
-  "ombres": {
-   "r": -0.06,
-   "g": 0.02,
-   "b": 0.12
-  },
-  "hautes_lumieres": {
-   "r": -0.02,
-   "g": 0.04,
-   "b": 0.06
-  },
-  "grain": 6,
-  "vignette": true
- },
  "camera": {
   "favoris": [
    "plans fixes tendus",
@@ -57,8 +40,7 @@
   "musique": [
    "tension"
   ],
-  "musique_par_defaut": "tension",
-  "ambiance_db": -8
+  "musique_par_defaut": "tension"
  },
  "habillage": {
   "carte_fin": "ÉPISODE {n}",

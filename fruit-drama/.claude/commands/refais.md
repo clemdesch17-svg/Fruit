@@ -12,8 +12,9 @@ Refais la partie `$ARGUMENTS` avec le skill **fruit-drama-production-pack**, com
    clé en MAJUSCULES, mais pas réécrite. Signaler toute réplique qu'il faudrait changer, sans la changer.
 2. Les fichiers existants de `P<n>/` deviennent `decoupage.json.ancien`, `prompts.md.ancien`.
 3. Appliquer la grammaire actuelle : 35-45 plans, 85-95 s, 9 types, règle bouche, plans maîtres,
-   un clip pour plusieurs plans, voix Grok (à l'écran dans le prompt vidéo, hors champ en clips voix),
-   et la DA de `da.json` (bloc image dans chaque prompt, caméra, rythme, transitions, signature).
+   1 plan = 1 clip, liste de prompts numérotée dans l'ordre de génération, voix Grok (à l'écran dans
+   le prompt vidéo, hors champ en clips voix insérés après leur plan), et la DA de `da.json` (bloc
+   image dans chaque prompt, caméra, rythme, transitions, sous-titres, signature).
 4. `python3 montage/verifie_decoupage.py $ARGUMENTS` : zéro erreur.
 5. **Montrer `decoupage.json` (tableau court) et les 5 premiers prompts, avec ce qui change par
    rapport à la version publiée (nombre de plans, durée, répliques coupées, DA), puis attendre

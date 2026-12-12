@@ -12,24 +12,6 @@
   "lumiere": "warm golden-hour sunset light with a glowing golden rim light, or powerful stadium floodlights at night with lens flare and light haze, deep warm shadows, cinematic contrast",
   "bloc_prompt": null
  },
- "etalonnage": {
-  "contraste": 1.08,
-  "saturation": 1.12,
-  "luminosite": 0.0,
-  "gamma": 1.0,
-  "ombres": {
-   "r": -0.03,
-   "g": 0.0,
-   "b": 0.06
-  },
-  "hautes_lumieres": {
-   "r": 0.07,
-   "g": 0.03,
-   "b": -0.05
-  },
-  "grain": 3,
-  "vignette": true
- },
  "camera": {
   "favoris": [
    "contre-plongée héroïque (entrées, joueurs, projecteurs)",
@@ -79,8 +61,6 @@
    "triste"
   ],
   "musique_par_defaut": "epique",
-  "musique_sous_voix_db": -18.0,
-  "ambiance_db": -12.0,
   "sfx_signature": [
    "crowd",
    "whoosh",

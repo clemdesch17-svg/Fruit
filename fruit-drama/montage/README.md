@@ -41,14 +41,15 @@ python3 montage/range_episode.py <histoire> P<n> --placer "<clip>" P3-09
 python3 montage/range_episode.py <histoire> P<n> --voix "<son déposé>" P3-V07   # son audio à rattacher
 python3 montage/sons_cc0.py                                             # banques vides → Freesound CC0
 ```
-- **Écoute** : le son de chaque clip déposé est transcrit (faster-whisper, gardé en cache dans
-  `rangement.json`) et comparé aux répliques du découpage :
-  - réplique **à l'écran** reconnue (≥ 60 % des mots) → le clip va sur le plan qui la porte ;
-  - réplique **hors champ** reconnue → c'est un **clip voix**, quel que soit son nom : on n'en
-    garde que le son ;
-  - rien de reconnu → clip muet, rangé **par date** sur les plans encore libres, dans l'ordre
-    des id. Plus de clips que de plans libres → les clips consécutifs à la 1re image presque
-    identique sont des versions (`P3-05_v1`, `_v2`).
+- **Ordre de génération** : tu génères les clips un par un dans l'ordre de `prompts.md`
+  (chaque plan, puis le clip voix de sa réplique hors champ). Les clips sont rangés par date
+  dans cet ordre : le n-ième clip va au n-ième prompt encore sans clip. Plus de clips que de
+  prompts libres → les clips consécutifs à la 1re image presque identique sont des versions
+  (`P3-05_v1`, `_v2`).
+- **Vérification à l'écoute** : le son de chaque clip est transcrit (faster-whisper, en cache dans
+  `rangement.json`). Réplique prévue reconnue → son taux ; réplique d'un AUTRE prompt entendue →
+  « ⚠ ordre de génération décalé ? » avec la commande pour corriger (`--echanger`, `--decaler`,
+  `--placer`, qui marchent aussi sur les clips voix `P3-V07`).
 - **Version gardée** : d'abord la réplique la mieux dite (taux de mots reconnus), puis
   mouvement + netteté.
 - **`voix.json`** : la source de chaque réplique.
@@ -65,16 +66,15 @@ python3 montage/sons_cc0.py                                             # banque
 ## Direction artistique : `series/<histoire>/da.json`
 Chaque série a sa DA (schéma complet et commande `/da` : `.claude/skills/direction-artistique/SKILL.md`).
 Clés absentes = défauts de `montage/da.py`.
-- **Écriture** (`/ecris`, `/refais`) : bloc image dans chaque prompt, caméra favorite / interdite,
-  rythme, transitions, signature.
-- **Montage** : étalonnage (`eq` + `colorbalance` ombres / hautes lumières + vignette + grain, posé
-  avant l'agrandissement, pas sur les flashbacks), sous-titres (police, taille, couleurs, position,
-  animation pop / fondu / glisse), musique par défaut et niveaux, carte de fin (« PARTIE {n} »,
-  couleur, police), sons signature (`ouverture`, `silence_avant`, `eclair`, `fin`), mot clé coloré
-  par personnage. Une caméra interdite « push-in », « zoom punch » ou « ralenti » est aussi coupée
-  au montage. Transition hors DA = erreur de grammaire ; rythme et éclairs contrôlés selon la DA.
+- **Écriture** (`/ecris`, `/refais`) : bloc image dans chaque prompt (style, palette, lumière),
+  caméra favorite / interdite, rythme, transitions, musique et sons signature écrits dans le
+  découpage, signature.
+- **Montage : seulement les textes** — sous-titres (police, taille, couleurs, position, animation
+  pop / fondu / glisse, mot clé coloré par personnage) et carte de fin (« PARTIE {n} », couleur,
+  police). **La DA ne modifie jamais l'image** : aucun étalonnage, aucun filtre.
+  Transition hors DA = erreur de grammaire ; rythme et éclairs contrôlés selon la DA.
 ```bash
-python3 montage/da.py <histoire>                                   # DA lue + filtre d'étalonnage
+python3 montage/da.py <histoire>                                   # DA lue (bloc image, sous-titres)
 python3 montage/da.py <histoire> --da <fichier> --prompt-test --persos pato celeri --decor terrain
 python3 montage/extrait_da.py <histoire> --da <fichier> --sortie <mp4>   # extrait monté de ~10 s
 python3 montage/verifie_decoupage.py <histoire> P<n>               # découpage avant tournage
@@ -114,8 +114,8 @@ fruit-drama/
   "plans": [{
     "id": "P3-01", "clip": "clips/P3-01.mp4", "duree": 3.0,
     "in": null, "out": null,
-    "type": "ensemble", "camera": "auto", "transition_entree": "coupe",
-    "zoom_punch": null, "vitesse": 1.0, "flashback": false, "silence_avant": 0.0,
+    "type": "ensemble", "transition_entree": "coupe",
+    "flashback": false, "silence_avant": 0.0,
     "voix": [{"fichier": "voix/P3-V01.wav", "locuteur": "commentateur", "hors_champ": true,
               "texte": "Le CLASICO des jeunes !", "debut_dans_plan": null, "echo": false}],
     "sfx": [{"categorie": "crowd", "debut_dans_plan": 0.0, "gain_db": -10}],
@@ -126,13 +126,11 @@ fruit-drama/
 | Champ | Valeurs |
 |---|---|
 | `duree` | **obligatoire**, durée à l'écran : 1,5–3,5 s (4 s pour le dernier plan) |
-| `in` / `out` | `null` = choisis par le script ; sinon `in` en secondes dans le clip |
+| `clip` | `clips/<id>.mp4` : **1 plan = 1 clip**, généré dans l'ordre de prompts.md |
+| `in` / `out` | `null` = début du clip (ou de la réplique à l'écran) ; sinon `in` en secondes dans le clip |
 | `type` | `ensemble`, `gros_plan_extreme`, `gros_plan`, `insert`, `plongee_pov`, `face_a_face`, `contre_plongee`, `plan_moyen`, `par_dessus_epaule` — jamais deux fois de suite |
-| `camera` | `auto` (push-in si le clip est immobile), `push_in`, `fixe` |
 | `transition_entree` | `coupe`, `eclair`, `flash_blanc` (`noir` interdit : réservé à la fin) ; le 1er plan est en `coupe` |
-| `zoom_punch` | `null` ou `{"echelle": 1.6, "centre": [0.5, 0.35]}` (recadrage net) |
-| `vitesse` | 1.0 ; < 1 = ralenti interpolé |
-| `flashback` | `true` = N&B, grain, vignette (le clip est une copie d'une autre partie) |
+| `flashback` | `true` = le son du clip est coupé (clip repris d'une autre partie) ; l'image n'est pas modifiée |
 | `silence_avant` | silence voulu avant la 1re voix du plan (ex. 0.5 avant une révélation) |
 | `voix[].texte` | texte **sans balises d'émotion** ; **un seul** mot en MAJUSCULES = le mot vert (« Un-ZÉRO » : seule la partie en majuscules est verte) |
 | `voix[].fichier` | `voix/<id>.wav` : l'id de la réplique (`P3-V07`) est le nom sans extension |
@@ -147,9 +145,11 @@ Une voix peut être plus longue que son plan : elle déborde sur les suivants (L
 sous-titres suivent la voix. Seul un chevauchement entre deux voix est signalé.
 
 ## Ce que fait le montage
-- **Choix du in/out** : 0,3 s jetées au début et à la fin du clip ; réplique à l'écran → in
-  0,15 s avant le début de la phrase dans le clip ; sans voix → la portion où ça bouge le plus.
-- **Image** : 1080×1920, 30 i/s, Lanczos. Push-in 100→106 % sur les plans immobiles.
+- **Coupe** : les clips dans l'ordre, chacun coupé à sa `duree` : depuis 0,3 s après le début du
+  clip ; réplique à l'écran → depuis 0,15 s avant le début de la phrase dans le clip.
+- **Image : jamais modifiée** — seulement mise au format 1080×1920, 30 i/s (Lanczos). Pas
+  d'étalonnage, de push-in, de zoom, de ralenti ni de filtre. Les anciens champs `zoom_punch`,
+  `vitesse`, `camera` sont ignorés (avertissement dans le rapport).
 - **Transitions** : éclair = whip pan de 10 images (flou horizontal, A accélère, B arrive de la
   droite) + whoosh ; flash blanc de 3 images ; à la fin, coupe au pic puis 0,6 s de noir, la carte
   « PARTIE N » pendant 1,2 s et un boom.

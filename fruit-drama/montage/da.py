@@ -1,7 +1,9 @@
 """Direction artistique (DA) d'une série : series/<histoire>/da.json.
 
-Lue par /ecris et /refais (bloc image des prompts, caméra, rythme, transitions, signature)
-et par /monte (étalonnage, sous-titres, son, habillage, signature).
+Lue par /ecris et /refais : bloc image des prompts, caméra, rythme, transitions, musique,
+bruitages et signature (ils sont écrits dans le découpage).
+Au montage, la DA ne règle QUE les textes : sous-titres et carte de fin. Elle ne modifie
+jamais l'image (aucun étalonnage, aucun filtre) : les clips gardent leurs couleurs Grok.
 Toute clé absente prend la valeur par défaut ci-dessous (= la grammaire de base de la chaîne).
 """
 from __future__ import annotations
@@ -18,15 +20,7 @@ DEFAUT: dict = {
         "lumiere": "cinematic lighting with a golden rim light",
         "bloc_prompt": None,        # None = construit depuis style + palette + lumière
     },
-    # appliqué à chaque plan au montage (pas au noir ni à la carte de fin)
-    "etalonnage": {
-        "contraste": 1.0, "saturation": 1.0, "luminosite": 0.0, "gamma": 1.0,
-        "ombres": {"r": 0.0, "g": 0.0, "b": 0.0},          # teinte des ombres, -1..1 (colorbalance)
-        "hautes_lumieres": {"r": 0.0, "g": 0.0, "b": 0.0},  # teinte des hautes lumières
-        "grain": 0,                                        # 0 = aucun ; 3-6 = léger ; 8 = flashback
-        "vignette": False,
-    },
-    "camera": {"favoris": [], "interdits": []},   # mots-clés ; « push_in », « zoom_punch », « ralenti » agissent aussi au montage
+    "camera": {"favoris": [], "interdits": []},   # mouvements écrits dans les prompts vidéo
     "rythme": {"duree_moyenne": 2.25, "tolerance": 0.25},
     "transitions": {
         "autorisees": ["coupe", "eclair", "flash_blanc"],
@@ -39,18 +33,18 @@ DEFAUT: dict = {
         "position": 0.667,          # hauteur du centre des sous-titres (fraction de l'image)
         "animation": "pop",         # pop | fondu | glisse | aucune
     },
+    # son : choisi à l'écriture du découpage (champs « musique » et « sfx » des plans)
     "son": {
         "musique": [],              # dossiers de assets/musique/ autorisés pour la série
-        "musique_par_defaut": None,  # dossier utilisé si le découpage ne donne pas de musique
-        "musique_sous_voix_db": -18.0,
-        "ambiance_db": -12.0,       # ambiance des clips Grok sous la musique
+        "musique_par_defaut": None,  # piste mise par /ecris quand une scène n'en demande pas d'autre
         "sfx_signature": [],        # catégories de assets/sfx/ qui font la « couleur » sonore
     },
     "habillage": {
         "carte_fin": "PARTIE {n}", "couleur_titre": "#FFFFFF", "police_titre": "Anton",
         "miniature": "",
     },
-    # éléments récurrents : {"type": "ouverture", "description": …}
+    # éléments récurrents, appliqués par /ecris dans le découpage et les prompts :
+    #                       {"type": "ouverture", "description": …}
     #                       {"type": "son", "quand": "ouverture|silence_avant|eclair|fin", "sfx": <catégorie>, "gain_db": -6}
     #                       {"type": "mot_cle_locuteur", "locuteurs": [...], "couleur": "#FFD700"}
     "signature": [],
@@ -97,29 +91,6 @@ def bloc_prompt_image(da: dict) -> str:
     return ", ".join(morceaux)
 
 
-def filtre_etalonnage(da: dict) -> str | None:
-    """Filtre ffmpeg de l'étalonnage (None si neutre). Posé AVANT l'agrandissement :
-    grain plus fin et bien moins lourd à encoder (leçon du flashback)."""
-    e = da["etalonnage"]
-    f = []
-    if (e["contraste"], e["saturation"], e["luminosite"], e["gamma"]) != (1.0, 1.0, 0.0, 1.0):
-        f.append(f"eq=contrast={e['contraste']}:saturation={e['saturation']}:"
-                 f"brightness={e['luminosite']}:gamma={e['gamma']}")
-    o, h = e["ombres"], e["hautes_lumieres"]
-    if any(o.get(c, 0) for c in "rgb") or any(h.get(c, 0) for c in "rgb"):
-        f.append(f"colorbalance=rs={o.get('r', 0)}:gs={o.get('g', 0)}:bs={o.get('b', 0)}:"
-                 f"rh={h.get('r', 0)}:gh={h.get('g', 0)}:bh={h.get('b', 0)}")
-    if e["vignette"]:
-        f.append("vignette=angle=PI/5")
-    if e["grain"]:
-        f.append(f"noise=alls={int(e['grain'])}:allf=t")
-    return ",".join(f) or None
-
-
-def interdit(da: dict, mot: str) -> bool:
-    return any(mot in x.lower().replace("-", "_").replace(" ", "_") for x in da["camera"]["interdits"])
-
-
 def couleur_mot_cle(da: dict, locuteur: str) -> str:
     for s in da["signature"]:
         if s.get("type") == "mot_cle_locuteur" and locuteur in s.get("locuteurs", []):
@@ -129,6 +100,16 @@ def couleur_mot_cle(da: dict, locuteur: str) -> str:
 
 def signatures_son(da: dict, quand: str) -> list[dict]:
     return [s for s in da["signature"] if s.get("type") == "son" and s.get("quand") == quand]
+
+
+def sfx_signature_plan(da: dict, plan: dict, premier: bool = False) -> list[dict]:
+    """Bruitages signature que /ecris écrit dans les « sfx » d'un plan du découpage
+    (le montage ne lit plus la signature : il pose ce que dit le découpage)."""
+    quand = (["ouverture"] if premier else []) + (["silence_avant"] if plan.get("silence_avant") else []) \
+        + (["eclair"] if plan.get("transition_entree") == "eclair" else [])
+    return [{"categorie": sg["sfx"], "gain_db": sg.get("gain_db", -6.0),
+             "debut_dans_plan": float(sg.get("decalage", 0.0))}
+            for q in quand for sg in signatures_son(da, q)]
 
 
 def valider_da(da: dict) -> list[str]:
@@ -192,4 +173,4 @@ if __name__ == "__main__":
     else:
         print(f"DA « {d['nom']} » ({d.get('_fichier', 'défauts')})")
         print("Bloc image :", bloc_prompt_image(d))
-        print("Étalonnage :", filtre_etalonnage(d) or "neutre")
+        print("Sous-titres :", d["sous_titres"])

@@ -1,6 +1,6 @@
 ---
 name: range-episode
-description: Ranger automatiquement tout ce que l'utilisateur dépose en vrac (clips Grok de plan et clips voix aux noms aléatoires, decoupage.json, zips, banques de sons) dans series/<histoire>/P<n>/ — « /range <histoire> P<n> », « range P3 », « j'ai déposé les clips », « décale à partir de P3-12 », « échange P3-05 et P3-06 », « garde la v1 de P3-05 ». Écoute chaque clip (whisper) pour savoir quelle réplique il contient, range les clips muets par date, détecte les versions, extrait les voix hors champ, montre une planche de vérification avec le taux de mots reconnus, puis enchaîne sur /monte. Toutes les voix viennent de Grok (pas d'ElevenLabs).
+description: Ranger automatiquement tout ce que l'utilisateur dépose en vrac (clips Grok de plan et clips voix aux noms aléatoires, decoupage.json, zips, banques de sons) dans series/<histoire>/P<n>/ — « /range <histoire> P<n> », « range P3 », « j'ai déposé les clips », « décale à partir de P3-12 », « échange P3-05 et P3-06 », « garde la v1 de P3-05 ». Range les clips dans l'ordre de génération (= ordre de prompts.md, clips voix compris), vérifie à l'écoute (whisper) que chaque clip contient la réplique prévue, détecte les versions, extrait les voix hors champ, montre une planche de vérification avec le taux de mots reconnus, puis enchaîne sur /monte. Toutes les voix viennent de Grok (pas d'ElevenLabs).
 ---
 
 # range-episode — « /range <histoire> P<n> »
@@ -24,13 +24,15 @@ Le script : décompresse les zips (dates d'origine gardées), range le `.json` q
 `"plans"` en `decoupage.json` (l'ancien est gardé en copie), les sons d'un zip rangé par dossiers
 (`whoosh/`, `tension/`…) dans les banques, les clips dans `bruts/` (noms d'origine), les sons
 audio isolés dans `voix_brutes/`, puis :
-- **écoute** : chaque clip est transcrit (faster-whisper, en cache) et comparé aux répliques :
-  réplique à l'écran reconnue (≥ 60 %) → clip ancré sur son plan ; réplique hors champ
-  reconnue → **clip voix** (quel que soit le nom), son seul ;
-- **clips muets** : triés par date, associés aux plans encore libres dans l'ordre des id. Les plans
-  qui réutilisent le clip d'un autre plan (règle « un clip, plusieurs plans ») n'attendent rien.
-  S'il y a plus de clips que de plans libres, les clips consécutifs dont la 1re image se ressemble
-  le plus deviennent `P3-05_v1`, `P3-05_v2` ;
+- **ordre de génération** : l'utilisateur génère les clips un par un dans l'ordre de prompts.md
+  (chaque plan, puis le clip voix de sa réplique hors champ). Les clips sont triés par date et
+  posés dans cet ordre sur les prompts encore sans clip. S'il y a plus de clips que de prompts
+  libres, les clips consécutifs dont la 1re image se ressemble le plus deviennent `P3-05_v1`,
+  `P3-05_v2` ;
+- **vérification à l'écoute** : chaque clip est transcrit (faster-whisper, en cache). Réplique
+  prévue reconnue → taux ; réplique d'un autre prompt entendue → « ⚠ ordre de génération
+  décalé ? » → proposer `--echanger A B` / `--decaler X --de ±1` / `--placer clip X` (X = plan
+  ou clip voix `P3-V07`) ;
 - **version gardée** : la réplique la mieux dite d'abord (taux × 3), puis mouvement + netteté ;
   le rapport dit laquelle et pourquoi ;
 - **voix.json** : source de chaque réplique (son du clip du plan + début/fin de la phrase, ou
@@ -70,8 +72,8 @@ Lister ce qui manque (rapport « Ce qui manque »). Si **complet** → lancer di
 « monte quand même » → `/monte` (les absents deviennent des cartons MANQUANT).
 
 ## Pièges
-- L'association par date suppose que l'utilisateur génère et télécharge dans l'ordre du
-  découpage : la planche de vérification est **obligatoire** avant de monter.
+- Le rangement suppose que l'utilisateur génère et télécharge dans l'ordre de prompts.md : la
+  planche de vérification et les alertes « ordre décalé ? » sont **obligatoires** à regarder.
 - Ne jamais supprimer `bruts/` ni `voix_brutes/` : ce sont les originaux.
 - whisper confond parfois des homophones (« vieux » / « vieil ») : un 🔴 à 80-84 % avec un seul
   mot proche mérite une écoute avant de faire régénérer.

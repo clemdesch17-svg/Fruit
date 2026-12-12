@@ -1,8 +1,8 @@
 {
  "clips": {
   "grok_video_e5f0.mp4": {
-   "date": 1797109526.4271638,
-   "plan": "P2-07",
+   "date": 1797111682.5550947,
+   "plan": "P2-05",
    "version": 1,
    "entendu": [
     [
@@ -26,7 +26,7 @@
      1.44
     ],
     [
-     "tous",
+     "tou",
      1.44,
      1.94
     ],
@@ -41,7 +41,7 @@
      3.56
     ],
     [
-     "vais",
+     "vai",
      3.56,
      3.68
     ],
@@ -76,11 +76,13 @@
      5.28
     ]
    ],
+   "replique": "P2-V03",
+   "taux": 0.0,
    "choisi": true
   },
   "download_77e1.mp4": {
-   "date": 1797109166.4271638,
-   "plan": "P2-05",
+   "date": 1797111412.5550947,
+   "plan": "P2-04",
    "version": 1,
    "entendu": [
     [
@@ -159,12 +161,11 @@
    "duree": 8.04,
    "mouvement": 3.29,
    "nettete": 398.1,
-   "choisi": false,
-   "impose": true
+   "choisi": false
   },
   "video (9).mp4": {
-   "date": 1797109616.4271638,
-   "plan": "P2-12",
+   "date": 1797111952.5550947,
+   "plan": "P2-08",
    "version": 1,
    "entendu": [
     [
@@ -173,12 +174,12 @@
      0.8
     ],
     [
-     "mois",
+     "moi",
      0.8,
      1.42
     ],
     [
-     "plus",
+     "plu",
      2.2,
      2.32
     ],
@@ -208,12 +209,12 @@
      4.28
     ],
     [
-     "plus",
+     "plu",
      4.98,
      5.18
     ],
     [
-     "jamais",
+     "jamai",
      5.18,
      5.58
     ]
@@ -223,8 +224,8 @@
    "choisi": true
   },
   "grok_video_c04d.mp4": {
-   "date": 1797109256.4271638,
-   "plan": "P2-04",
+   "date": 1797111322.5550947,
+   "plan": "P2-03",
    "version": 1,
    "entendu": [
     [
@@ -260,9 +261,57 @@
    ],
    "choisi": true
   },
+  "grok_video_0b2c.mp4": {
+   "date": 1797111772.5550947,
+   "plan": "P2-07",
+   "version": 1,
+   "entendu": [
+    [
+     "sou",
+     0.0,
+     1.64
+    ],
+    [
+     "titre",
+     1.64,
+     6.94
+    ],
+    [
+     "realise",
+     6.94,
+     6.94
+    ],
+    [
+     "para",
+     6.94,
+     6.96
+    ],
+    [
+     "la",
+     6.96,
+     6.96
+    ],
+    [
+     "communaute",
+     6.96,
+     6.96
+    ],
+    [
+     "amara",
+     6.96,
+     6.96
+    ],
+    [
+     "org",
+     6.96,
+     6.96
+    ]
+   ],
+   "choisi": true
+  },
   "grok_video_8f3a.mp4": {
-   "date": 1797108896.4271638,
-   "plan": "P2-08",
+   "date": 1797111592.5550947,
+   "plan": "P2-06",
    "version": 1,
    "entendu": [
     [
@@ -291,7 +340,7 @@
      3.84
     ],
     [
-     "mois",
+     "moi",
      3.84,
      4.16
     ],
@@ -306,7 +355,7 @@
      4.48
     ],
     [
-     "attendais",
+     "attendai",
      4.48,
      4.9
     ],
@@ -326,12 +375,10 @@
      5.66
     ]
    ],
-   "replique": "P2-V03",
-   "taux": 1.0,
    "choisi": true
   },
   "IMG_4471.mp4": {
-   "date": 1797109346.4271638,
+   "date": 1797111232.5550947,
    "plan": "P2-02",
    "version": 1,
    "entendu": [
@@ -356,12 +403,12 @@
      1.58
     ],
     [
-     "maches",
+     "mache",
      1.58,
      1.88
     ],
     [
-     "gamins",
+     "gamin",
      2.08,
      2.44
     ],
@@ -396,25 +443,25 @@
      4.74
     ],
     [
-     "carrieres",
+     "carriere",
      4.74,
      5.32
     ]
    ],
    "replique": "P2-V01",
-   "taux": 0.846,
+   "taux": 0.923,
    "choisi": true
   },
   "grok-video-2b91e7.mp4": {
-   "date": 1797108986.4271638,
+   "date": 1797111142.5550947,
    "plan": "P2-01",
    "version": 1,
    "entendu": [],
    "choisi": true
   },
   "grok_video_91aa.mp4": {
-   "date": 1797109436.0,
-   "plan": "P2-05",
+   "date": 1797111502.0,
+   "plan": "P2-04",
    "version": 2,
    "entendu": [
     [
@@ -493,11 +540,10 @@
    "duree": 8.04,
    "mouvement": 3.55,
    "nettete": 415.8,
-   "choisi": true,
-   "impose": true
+   "choisi": true
   },
   "video (7).mp4": {
-   "date": 1797109076.0,
+   "date": 1797111862.0,
    "plan": null,
    "version": null,
    "entendu": [
@@ -587,77 +633,51 @@
      5.32
     ],
     [
-     "15",
+     "quinze",
      5.38,
      5.56
     ],
     [
-     "heures",
+     "heure",
      5.56,
      5.94
     ]
    ],
+   "clip_voix": "P2-V04",
    "replique": "P2-V04",
-   "taux": 0.944,
-   "clip_voix": "P2-V04"
+   "taux": 1.0
   }
  },
  "voix": {},
  "journal": [
   {
-   "date": "2026-12-12T21:54:19",
+   "date": "2026-12-12T22:31:48",
    "notes": [
     "zip décompressé : grok_export_lot2.zip",
-    "découpage rangé : P2_decoupage_final.json → decoupage.json (13 plans)",
-    "grok_video_8f3a.mp4 : contient P2-V03 (100% des mots reconnus) → P2-08",
-    "video (7).mp4 : clip voix de P2-V04 (hors champ, 94% des mots reconnus)",
-    "download_77e1.mp4 : contient P2-V02 (85% des mots reconnus) → P2-05",
-    "IMG_4471.mp4 : contient P2-V01 (85% des mots reconnus) → P2-02",
-    "grok_video_91aa.mp4 : contient P2-V02 (92% des mots reconnus) → P2-05",
-    "video (9).mp4 : contient P2-V05 (100% des mots reconnus) → P2-12",
-    "P2-05 : 2 versions → v2 (mots reconnus 92%, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 85%, mouvement 3.29, netteté 398.1)"
+    "découpage rangé : P2_decoupage_final.json → decoupage.json (8 plans)",
+    "⚠ grok_video_8f3a.mp4 rangé sur P2-05 mais on y entend P2-V03 (« T'es PRÊT, gamin. Six mois que j'attenda… », prévu sur P2-06) : ordre de génération décalé ? → --decaler / --echanger / --placer",
+    "⚠ grok_video_e5f0.mp4 rangé sur P2-06 : la réplique P2-V03 n'y est pas reconnue (0 %)",
+    "video (7).mp4 : clip voix de P2-V04 (son seul)",
+    "P2-04 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
    ]
   },
   {
-   "date": "2026-12-12T21:55:50",
+   "date": "2026-12-12T22:31:55",
    "notes": [
-    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
-   ]
-  },
-  {
-   "date": "2026-12-12T21:58:20",
-   "notes": [
-    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
-   ]
-  },
-  {
-   "date": "2026-12-12T22:00:13",
-   "notes": [
-    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
-   ]
-  },
-  {
-   "date": "2026-12-12T22:02:59",
-   "notes": [
-    "P2-05 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)",
-    "P2-05 : v1 imposée"
-   ]
-  },
-  {
-   "date": "2026-12-12T22:04:31",
-   "notes": [
-    "P2-05 : v2 imposée"
+    "clips de P2-05 et P2-06 échangés",
+    "P2-04 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)"
    ]
   }
  ],
  "_fichiers_generes": [
-  "P2-07.mp4",
-  "P2-05_v1.mp4",
-  "P2-05_v2.mp4",
   "P2-05.mp4",
-  "P2-12.mp4",
+  "P2-04_v1.mp4",
+  "P2-04_v2.mp4",
   "P2-04.mp4",
   "P2-08.mp4",
+  "P2-03.mp4",
+  "P2-07.mp4",
+  "P2-06.mp4",
   "P2-02.mp4",
   "P2-01.mp4"
  ]

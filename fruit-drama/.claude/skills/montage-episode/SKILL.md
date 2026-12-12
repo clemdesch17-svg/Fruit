@@ -11,9 +11,8 @@ Tout est dans `fruit-drama/montage/` (doc : `montage/README.md`). La grammaire e
 ## Déroulé
 1. **Vérifier le dossier** `fruit-drama/series/<histoire>/P<n>/` : `decoupage.json`, `clips/`,
    `voix.json` (écrit par /range : source de chaque réplique), `voix/` (répliques hors champ).
-   La DA de la série (`series/<histoire>/da.json`, skill direction-artistique) règle l'étalonnage,
-   les sous-titres, la musique, la carte de fin et les sons signature ; sans da.json, les défauts
-   de `montage/da.py` s'appliquent (Anton 134, mot clé #39FF14, « PARTIE N » blanc).
+   Au montage, la DA (`series/<histoire>/da.json`) ne règle que les sous-titres et la carte de fin ;
+   elle ne modifie jamais l'image. Sans da.json : Anton 134, mot clé #39FF14, « PARTIE N » blanc.
 2. **Lancer** (en arrière-plan, 1 à 10 min selon le nombre de plans) :
    ```bash
    cd fruit-drama && python3 montage/monte_episode.py <histoire> P<n>
@@ -28,10 +27,10 @@ Tout est dans `fruit-drama/montage/` (doc : `montage/README.md`). La grammaire e
 6. Commit + push (jamais `build/`, déjà ignoré).
 
 ## Ce que le script fait seul (ne pas refaire à la main)
-- in/out automatiques : 0,3 s jetées au début et à la fin ; réplique à l'écran → in 0,15 s avant
-  la phrase dans le clip ; plan sans voix → la portion qui bouge le plus.
-- Push-in 100→106 % si le clip est presque immobile (`camera: auto`), zoom_punch, ralenti
-  minterpolate, flashback N&B + grain + vignette, flash blanc, éclair whip-pan + whoosh.
+- Les clips dans l'ordre, chacun coupé à sa durée : depuis 0,3 s après le début du clip ; réplique
+  à l'écran → depuis 0,15 s avant la phrase dans le clip.
+- **L'image n'est jamais modifiée** (ni couleur, ni zoom, ni push-in, ni ralenti) : seulement mise
+  au format 1080×1920. Transitions : flash blanc, éclair whip-pan + whoosh.
 - Réplique à l'écran : le son entier du clip du plan, calé sur l'image (synchro native), prolongé
   après la coupe jusqu'à la fin de la phrase (L-cut) ; chevauchement avec la réplique d'avant signalé.
 - Réplique hors champ : `voix/<id>.wav` (clip voix nettoyé), J-cut (0,2 s), ≤ 0,25 s entre deux

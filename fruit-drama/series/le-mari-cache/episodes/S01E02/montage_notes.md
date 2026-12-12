@@ -14,3 +14,4 @@
 | C07b v1 | REJET | bouche cachée par la main + crache du jus pendant la réplique → désynchro ; à refaire depuis depart_C07b.jpg |
 | C07 v2 | 0-7,2 s | lèvres qui bougent enfin ; « Cette voix… c'est… c'est mon mari ? … Non, c'est pas possible ! » (0-7,0, un peu lent, pauses dramatiques) ; « Chou » sauté ; le verre ne tombe pas. RETENU (v1 en secours) |
 | C07b v2 | 0-5,9 s | « Ton mari ? Le gros tas du canapé ? Attends, tu te fous de moi ? » (0-5,6) ; crache le jus sur « Ton mari » (gag), puis lèvres qui bougent bien ; parti de l'image d'origine, pas de depart_C07b |
+| C08 | 0-6 s | réplique parfaite 0-5,6 ; tête coco OK, Coco remet le col de Pino, Pino muet, taches de jus sur le costume |

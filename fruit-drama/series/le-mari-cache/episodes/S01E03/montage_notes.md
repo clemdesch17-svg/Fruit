@@ -8,3 +8,4 @@
 | C03 v1 | REJET | voix « low » → marmonné : « procursion », « vigni », « vit » ; image bonne (depart_C03.jpg) |
 | C03 v2 | 0-2,75 + 3,82-5,45 (punch 1,08) | « C'est bon, mon cœur, il a signé. » net ; « Demain à midi » sonne « à huit » → coupé ; « on prend tout son argent. » net |
 | C04 | 0-6,2 s | réplique 0-6,0, « semblant » un peu avalé (sous-titre SEMBLANT) ; tête coco OK, bouche qui bouge, colère froide |
+| C04b | 0-6 s | réplique parfaite 0-5,8 (« 11 h 58 » net) ; Pruneau se tourne vers Coco |

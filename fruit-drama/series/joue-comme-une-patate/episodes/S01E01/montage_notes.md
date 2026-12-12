@@ -6,3 +6,4 @@
 - C05 v1 : image et jeu très bons, mais « une merde » prononcé « une mère de » → à refaire avec « un déchet » (même image de départ : assets/depart_C05.jpg). Secours : garder 2.3-5.9 (« Il réussira jamais dans le foot. Jamais. »). Fond -22 dB → débruiteur.
 - C05 v2 : OK. « Votre fils est un déchet, madame. Il réussira jamais dans le foot. Jamais. » net. M. Golden furieux, bouche animée. Fond -27.5 dB → débruiteur. Garder 0-6.1.
 - C06 : OK. Réplique complète et juste, Maman en larmes qui relève la tête, bouche animée. Blanc 0.8 s entre les 2 phrases (OK). Fond -32.7 dB. Garder 0-5.95.
+- C07 : OK. « Ferme-la, la bonniche. Demain, sept heures, chez moi. Et tu nettoies mes chiottes. » net (« chiottes » passe). Lancé depuis le plan large (pas depart_C07), raccord OK. Blanc 1.1 s après « bonniche » → 2 plans : 0-1.6 + 2.3-6.1 punch. Fond -24 dB → débruiteur.

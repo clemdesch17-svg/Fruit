@@ -41,7 +41,7 @@ clips=[
  ("COCO","the coconut man in the cream-white suit","Hier soir, ma femme m'a pas pardonné. Elle a fait semblant... pour me voler.","hurt, cold, slow")),
 ("C04b","11 h 58",["PRUNEAU"],BUREAU,
  "medium close-up: Mr Pruneau looking at his gold pocket watch (no numbers visible), worried, lips slightly parted.",
- "a slow push-in on his face","Mr Pruneau looks at his pocket watch, then up at Coco, worried.",
+ "a slow push-in on his face","Mr Pruneau glances at the phone in his hand (screen facing away from the camera), then turns his head toward Coco, worried; the phone never covers his mouth.",
  ("PRUNEAU","the old prune man","Il est onze heures cinquante-huit, patron. L'argent part dans deux minutes. On bloque ?","worried, urgent but polite")),
 ("C05","Coco laisse faire",["COCO_AFTER"],BUREAU,
  "close-up of Coco turning from the window, a cold confident half-smile appearing, lips slightly parted.",

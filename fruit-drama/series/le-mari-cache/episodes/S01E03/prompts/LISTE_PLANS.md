@@ -108,7 +108,7 @@ Create one single vertical 9:16 image, no comment. Use the attached reference im
 Pixar-style 3D animation, vertical 9:16, sharp, high detail.
 Start exactly on the start image. Camera: a slow push-in on his face. No cuts.
 Same characters, no morphing, nobody looks at the camera.
-Action: Mr Pruneau looks at his pocket watch, then up at Coco, worried.
+Action: Mr Pruneau glances at the phone in his hand (screen facing away from the camera), then turns his head toward Coco, worried; the phone never covers his mouth.
 Only PRUNEAU speaks (the old prune man). 
 PRUNEAU's voice: very old, thin, trembling, polite, worried, urgent but polite, pronounces every word distinctly, the sentence lasts about 5 seconds. PRUNEAU speaks out loud on screen (not a voice-over, not a thought): his mouth opens and closes on every syllable, perfectly lip-synced, his mouth stays visible in frame the whole time.
 At the very first frame, PRUNEAU says once, in French: "Il est onze heures cinquante-huit, patron. L'argent part dans deux minutes. On bloque ?"

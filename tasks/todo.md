@@ -51,5 +51,5 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] P1 montage + QA + publish (final.mp4 86,9 s, publish.md) — à publier par l'utilisateur
 - [x] P2 « Six mois » : 16 clips (S01E02/prompts/LISTE_PLANS.md) — tournage
 - [x] P2 montage + QA + publish (final.mp4 90,4 s)
-- [ ] P3 : DEMANDE UTILISATEUR = plus fluide, plus de plans, meilleure qualité → ~28-32 plans de 1,5-3 s (au lieu de 16 × 5,5 s), clips d'action muets coupés en 2-3 plans, contrechamps/réactions, enchaînement image de fin → image de départ, plans foot vitesse réelle, netteté au montage
+- [ ] P3 « Le Clasico » : 22 clips écrits (S01E03/prompts/LISTE_PLANS.md, DECOUPAGE.md) — tournage. DEMANDE UTILISATEUR = plus fluide, plus de plans, meilleure qualité → ~28-32 plans de 1,5-3 s (au lieu de 16 × 5,5 s), clips d'action muets coupés en 2-3 plans, contrechamps/réactions, enchaînement image de fin → image de départ, plans foot vitesse réelle, netteté au montage
 - [ ] P4 (P3/P4 = scènes de match : 1 action par clip, ralentis, gros plans pied/ballon, clips d'action muets)

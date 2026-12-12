@@ -13,3 +13,4 @@
 | C09 v2 | 0-5.7 | OK, texte exact (« vieux con » ≈ « vieil con »). Lancé depuis l'image de C08 : Pato regarde en l'air, pas vers sa mère (passe comme une promesse). Fond -42.8 dB. |
 | C10 v1 | REJETÉ (utilisateur) | « slow motion » → ballon qui flotte, trop mou, pas naturel ; bruits de fond (-18 dB, impacts/ambiance). Refait vitesse réelle, cadrage plus serré, plan muet = son coupé au montage. |
 | C10 v2 | 2.8-6.0, SON COUPÉ | Clip 6 s. Début bizarre (ballon qui flotte) → ne garder que la fin (demande utilisateur) : contact poitrine ~3 s, pied sur le ballon 4.5 s. Plan muet. |
+| C11 | 0-5.9 | OK, « Là... » avalé → sous-titre « T'es PRÊT, gamin. Six mois que j'attendais de voir ça. ». Céleri sourit vraiment, très bon. Fond -24.8 dB → débruiteur. |

@@ -71,7 +71,7 @@ clips=[
  "a slow push-in on his face","Mr Pruneau speaks into the microphone with a cold polite smile, looking over his glasses; his hands stay on his cane, never near his mouth.",
  ("PRUNEAU","the old prune man","Et Monsieur Pino... votre promotion est annulée. Rendez votre badge à la sortie.","polite, cold, slow")),
 ("C10","Fraisia supplie",["FRAISIA_GALA"],SCENE.replace("the stage of","the foot of the stage at"),
- "medium close-up: Fraisia at the foot of the stage, looking up, hands joined, mascara running down her cheeks.",
+ "medium close-up: Fraisia at the foot of the stage, looking up, hands joined at chest level (never near her mouth), mascara running down her cheeks, lips slightly parted, her mouth clearly visible.",
  "a slow push-in on her face","Fraisia reaches up toward the stage, crying, trembling lips, desperate fake sweet smile.",
  ("FRAISIA","the strawberry woman in the gold gown","Mon amour, pardon ! Je t'ai toujours aimé, toi et tes poils ! Rentre avec moi !","desperate, crying, fake sweet")),
 ("C10b","Coco lui renvoie sa phrase",["COCO_AFTER"],SCENE,

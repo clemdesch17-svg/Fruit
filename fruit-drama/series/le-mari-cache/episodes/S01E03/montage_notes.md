@@ -6,3 +6,4 @@
 | C01b | 0-4,35 s | « Et il a signé sans lire. Une procuration, mon chéri. » net ; « le pigeon parfait » mâché (« poyant ») → coupé à 4,35 s |
 | C02 | 0-5,5 s | réplique parfaite 0-5,3 ; Pruneau téléphone (dos de l'écran), Coco bras croisés au fond |
 | C03 v1 | REJET | voix « low » → marmonné : « procursion », « vigni », « vit » ; image bonne (depart_C03.jpg) |
+| C03 v2 | 0-2,75 + 3,82-5,45 (punch 1,08) | « C'est bon, mon cœur, il a signé. » net ; « Demain à midi » sonne « à huit » → coupé ; « on prend tout son argent. » net |

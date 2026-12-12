@@ -16,3 +16,4 @@
 | C07b v2 | 0-5,9 s | « Ton mari ? Le gros tas du canapé ? Attends, tu te fous de moi ? » (0-5,6) ; crache le jus sur « Ton mari » (gag), puis lèvres qui bougent bien ; parti de l'image d'origine, pas de depart_C07b |
 | C08 | 0-6 s | réplique parfaite 0-5,6 ; tête coco OK, Coco remet le col de Pino, Pino muet, taches de jus sur le costume |
 | C09 v1 | REJET | micro au niveau de la poitrine, il ne parle pas dedans ; bouche quasi immobile sous la barbe → on dirait une pensée |
+| C09 v2 | 0-5,9 s | réplique complète 0-5,5 (« gros tas » un peu collé), micro à main devant le menton, bouche qui bouge bien, tête coco OK ; plan plus large que prévu |

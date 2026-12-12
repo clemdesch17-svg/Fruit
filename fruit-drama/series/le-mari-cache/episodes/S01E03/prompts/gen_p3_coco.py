@@ -56,7 +56,7 @@ clips=[
  "a fast push-in on his face, his mouth always in frame","Pino stares at the laptop in total shock, sweat drops, his hands far from his mouth.",
  ("PINO","the pineapple man in the electric blue suit","Attends... douze euros ?! Il y a douze euros sur son compte ! C'est quoi ce délire ?!","panicked, shocked")),
 ("C08","Coco entre",["COCO_AFTER","PRUNEAU"],PORTE,
- "low-angle medium shot: Coco standing in the open front door, backlit by daylight, calm and powerful, lips slightly parted, Mr Pruneau just behind his shoulder with his cane, mouth closed.",
+ "low-angle medium shot: Coco standing just inside the open front door, his face and mouth well lit by the warm light of the room, calm and powerful, lips slightly parted, Mr Pruneau just behind his shoulder with his cane, mouth closed.",
  "a slow low-angle push-in on Coco","Coco steps in through the door, calm and cold; Mr Pruneau keeps his mouth closed.",
  ("COCO","the coconut man in the cream-white suit","Rien n'est à mon nom, chou. Ni la boîte, ni la maison. Même pas le canapé.","calm, cold, a small smile in the voice")),
 ("C09","La preuve",["PRUNEAU","COCO_AFTER"],PORTE,

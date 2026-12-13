@@ -1,12 +1,10 @@
 ---
-description: Monte une partie depuis son decoupage.json puis la contrôle — usage : /monte <histoire> P<n>
+description: Monte une partie depuis son decoupage.json (montage simple) puis la contrôle — usage : /monte <histoire> P<n>
 argument-hint: <histoire> P<n>
 ---
 
-Monte la partie `$ARGUMENTS` avec le skill **montage-episode**, puis analyse le résultat avec le
-skill **controle-episode**.
+Monte la partie `$ARGUMENTS` avec le skill **montage-episode** :
 
 1. `cd fruit-drama && python3 montage/monte_episode.py $ARGUMENTS` (en arrière-plan).
-2. Si le découpage est refusé : transmettre `export/P<n>_grammaire.md` (corrections pour le créatif), s'arrêter.
-3. Sinon : regarder la planche, lire le rapport, envoyer `P<n>_final.mp4` + planche + rapport,
-   et résumer ce qu'il faut refaire, par responsable, avec l'id de chaque plan.
+2. Regarder quelques images de la vidéo, lire `export/P<n>_rapport.md`.
+3. Envoyer `P<n>_final.mp4` et résumer : durée, plans manquants, voix à régénérer, alertes.

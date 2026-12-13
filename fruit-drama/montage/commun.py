@@ -27,35 +27,17 @@ MUSIQUE = ASSETS / "musique"
 W, H, FPS = 1080, 1920, 30
 SR = 48000                       # fréquence audio de travail
 
-# --- Grammaire (brief §4 et §5) ---------------------------------------------------
+# --- Découpage -------------------------------------------------------------------
 TYPES = {
     "ensemble", "gros_plan_extreme", "gros_plan", "insert", "plongee_pov",
     "face_a_face", "contre_plongee", "plan_moyen", "par_dessus_epaule",
 }
-TRANSITIONS = {"coupe", "eclair", "flash_blanc", "noir"}
-CAMERAS = {"auto", "push_in", "fixe"}
-OVERLAYS = {"score", "notification", "horloge"}
-
-DUREE_MIN, DUREE_MAX, DUREE_MAX_FINAL = 1.5, 3.5, 4.0
-MOYENNE_MIN, MOYENNE_MAX = 2.0, 2.5
-JETER_DEBUT = 0.3                # s jetées au début d'un clip Grok
-JETER_FIN = 0.3                  # s évitées à la fin
-AVANCE_VOIX = 0.15               # la voix démarre 0,15 s après le in
-J_CUT = 0.2                      # la voix du plan suivant démarre 0,2 s avant la coupe
-SILENCE_MAX_REPLIQUES = 0.25
-ECLAIR_IMAGES = 10               # 8 à 12 images à 30 i/s
-ECLAIR_DEMI = ECLAIR_IMAGES // 2
-ECLAIR_POST = 10                 # images de A à lire après la coupe (speed ramp)
-FLASH_IMAGES = 3
-PUSH_IN = 0.06                   # 100 % -> 106 %
-SEUIL_IMMOBILE = 1.2             # mouvement moyen (0-255, image 90x160) sous lequel on ajoute un push-in
+JETER_DEBUT = 0.3                # s sautées au début d'un clip Grok
+AVANCE_VOIX = 0.15               # un plan à réplique démarre 0,15 s avant la phrase
 
 VOIX_LUFS = -16.0
-MUSIQUE_SOUS_VOIX_DB = -18.0
-MUSIQUE_REMONTEE_DB = 6.0
 FINAL_LUFS, FINAL_TP = -14.0, -1.0
 
-VERT = "#39FF14"
 
 
 def run(cmd: list[str], entree: bytes | None = None) -> subprocess.CompletedProcess:

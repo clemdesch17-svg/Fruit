@@ -73,6 +73,10 @@ DEC = {
              voix=[voix("P2-V05", "pato", "Six mois. Plus personne va rire de MOI. Plus jamais.")]),
     ],
 }
+DECORS = {"P2-01": "escaliers", "P2-02": "vestiaire", "P2-03": "vestiaire", "P2-04": "salon",
+          "P2-05": "salon", "P2-06": "terrain", "P2-07": "terrain", "P2-08": "terrain"}
+for p in DEC["plans"]:           # lieu de chaque plan : éclair à chaque changement
+    p["decor"] = DECORS[p["id"]]
 for p in DEC["plans"]:           # « in » est un mot-clé Python
     if "in_" in p:
         p["in"] = p.pop("in_")

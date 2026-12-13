@@ -1,6 +1,6 @@
 ---
 name: "fruit-drama-showrunner"
-description: "Créer une série TikTok fruit drama originale : concepts, bible des personnages (bible.json), planche casting, direction artistique et 4 parties de 85-95 s, écrites et testées par des sous-agents. Utilisé par /serie et /ecris."
+description: "Créer une série TikTok fruit drama originale : concepts, bible des personnages (bible.json), planche casting, direction artistique (prompts) et 4 parties de 85-95 s, écrites et testées par des sous-agents. Utilisé par /serie et /ecris."
 ---
 
 # Fruit Drama Showrunner
@@ -21,13 +21,14 @@ s'applique.
   jeu (EN), voix_grok (EN), couleur, expression_signature}}, decors {id: description EN},
   regles_image, arc {P1..P4}, parties_publiees`.
   `casting.png` = la planche validée par l'utilisateur, déposée dans le même dossier.
-- **Direction artistique** : une série = une DA. Dès que la bible est validée, enchaîner sur
-  `/da <slug>` (skill `direction-artistique`) : 2 propositions, l'utilisateur choisit, puis
-  `da.json`. Le bloc de style global de la bible (point 4 plus bas) devient `da.image.bloc_prompt`.
+- **Direction artistique** : une série = une DA, écrite dans `series/<slug>/da.json` (schéma :
+  `montage/da.py`). Elle sert aux prompts seulement (style, palette, lumière, caméra, durée
+  moyenne des plans, musique). Le bloc de style global de la bible (point 4 plus bas) devient
+  `da.image`. Le montage ne la lit pas.
 - **Scripts** : `series/<slug>/P<n>/script.md` (beats numérotés, répliques exactes avec UN mot clé
   en MAJUSCULES, ce qu'on voit, son). Puis `/ecris <slug> P<n>` fait le découpage et les prompts
   (skill `fruit-drama-production-pack`).
-- La dernière ligne de livraison devient : « Prochaine étape : /da <slug>, puis /ecris <slug> P1. »
+- La dernière ligne de livraison devient : « Prochaine étape : /ecris <slug> P1. »
 
 ---
 

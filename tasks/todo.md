@@ -98,3 +98,10 @@ Doc utilisateur : https://claude.ai/artifact/CjC6nqo4xPFYDd1ViMVthN (4 parties).
 - [x] range : clips rangés dans l'ordre des prompts (date), clips voix compris ; whisper vérifie (test --desordre : alerte « ordre décalé ? », corrigée par --echanger)
 - [x] prompts.md numéroté dans l'ordre de génération, clip voix après son plan ; 1 plan = 1 clip (verifie_decoupage refuse clip réutilisé, zoom_punch, vitesse, push_in)
 - [x] extrait_da (son des rushes coupé hors réplique : whisper n'entend que la réplique), skills, README, commandes ; test _test-grok P2 range + monte OK
+
+## Retour aux vidéos simples (demande 2026-12-12)
+- [x] monte_episode.py réécrit (~480 → court) : clips dans l'ordre coupés à leur durée ; son des clips tel quel + L-cut (plan suivant -14 dB dessous) ; musique basse avec ducking (mesuré : -9 dB quand on parle) ; sous-titres fixes Anton blanc contour noir mot clé vert ; éclair + whoosh seulement au changement de decor (testé : 3 éclairs aux 3 changements) ; 0,3 s de noir + PARTIE N centrée + boom ; flashback N&B seulement si demandé ; alertes chevauchement / réplique coupée
+- [x] supprimé : étalonnage, DA au montage, /da, extrait_da.py, grammaire.py, skill direction-artistique, propositions de DA, push-in, zoom, speed ramp, grain, vignette, flash blanc, bruitages auto, overlays, refus de grammaire
+- [x] controle court : durée totale, plans manquants, voix mal reconnues (+ alertes du montage)
+- [x] da.json = prompts seulement ; verifie_decoupage simplifié (decor obligatoire) ; skills, commandes, README
+- [x] tests : _test-grok P2 (range + monte), _test-montage, _test-manquant

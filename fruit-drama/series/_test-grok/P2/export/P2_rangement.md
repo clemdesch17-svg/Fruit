@@ -4,7 +4,6 @@
 
 ## Ce qui a été fait
 
-- clips de P2-05 et P2-06 échangés
 - P2-04 : 2 versions → v2 (mots reconnus 92 %, mouvement 3.55, netteté 415.8) gardée contre v1 (mots reconnus 84 %, mouvement 3.29, netteté 398.1)
 
 ## Clips

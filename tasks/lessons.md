@@ -65,3 +65,5 @@ Format : [date] | ce qui a mal tourné | règle pour l'éviter
 [2026-12-12] | prompt de test DA : la lumière du décor de la bible (« golden hour ») contredisait la DA froide | mettre le bloc de DA après le décor, marqué prioritaire sur la lumière du lieu
 [2026-12-12] | étalonnage « chaud » ajouté au montage sur des clips Grok déjà dorés → image orange, jugée horrible | ne jamais modifier l'image au montage : couleur, lumière, cadrage et mouvement se demandent dans les prompts
 [2026-12-12] | rangement par reconnaissance de réplique + clips réutilisés/zoomés = chaîne trop compliquée pour l'utilisateur | 1 plan = 1 clip, généré dans l'ordre de la liste de prompts ; whisper sert seulement à vérifier
+[2026-12-13] | accumulation d'effets (DA au montage, étalonnage, zooms, bruitages auto, rapport long) : l'utilisateur veut des vidéos simples | partir du résultat simple qui plaît (premières parties) et n'ajouter un effet que s'il est demandé
+[2026-12-13] | sous-titre visible sur la 1re image du noir de fin (fin ASS = fin des plans, arrondi) | terminer les sous-titres une demi-image avant la fin des plans

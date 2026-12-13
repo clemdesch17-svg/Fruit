@@ -12,5 +12,3 @@ series/*/P*/voix_brutes/
 series/_test-grok/P*/clips/
 series/_test-grok/P*/voix/
 .env
-series/_da-*/
-series/*/da/propositions/*.mp4

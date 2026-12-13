@@ -1,6 +1,6 @@
 ---
 name: "fruit-drama-production-pack"
-description: "Transformer une partie de fruit drama en découpage cinéma (decoupage.json, 35-45 plans, 85-95 s) et en liste de prompts Grok Image + Grok Imagine numérotés dans l'ordre de génération (prompts.md), voix comprises (Grok), dans la direction artistique de la série (da.json). Utilisé par /ecris et /refais."
+description: "Transformer une partie de fruit drama en découpage cinéma (decoupage.json, 35-45 plans, 85-95 s) et en liste de prompts Grok Image + Grok Imagine numérotés dans l'ordre de génération (prompts.md), voix comprises (Grok), dans la direction artistique de la série (da.json, prompts seulement). Montage simple : clips dans l'ordre, éclair seulement au changement de lieu. Utilisé par /ecris et /refais."
 ---
 
 # Fruit Drama Production Pack
@@ -12,17 +12,20 @@ autre chose, c'est cette section qui s'applique. Le reste des règles d'origine 
 
 **Comment l'utilisateur travaille** : il génère les clips **un par un dans Grok, dans l'ordre
 exact de la liste de prompts**. Le montage ne fait que : mettre les clips dans cet ordre, couper
-chacun à sa durée, ajouter les éclairs prévus, les sous-titres, la musique, les bruitages et la
-carte de fin. **Le montage ne modifie jamais l'image** (pas de couleur, pas de zoom, pas de
-recadrage, pas de ralenti, pas de push-in) : tout ce qu'on veut voir — lumière, couleur,
-cadrage, mouvement de caméra, vitesse — s'écrit dans les prompts.
+chacun à sa durée, garder le son des clips, poser une musique basse, les sous-titres karaoké,
+un éclair (+ whoosh) **uniquement quand le lieu change** (champ `decor`), des coupes sèches
+partout ailleurs, et la carte « PARTIE N » (+ boom). **Le montage ne modifie jamais l'image**
+(pas de couleur, de zoom, de ralenti, de push-in, de grain) et n'ajoute aucun autre bruitage :
+tout ce qu'on veut voir ou entendre — lumière, couleur, cadrage, mouvement de caméra, vitesse,
+bruits — s'écrit dans les prompts. Objectif : des vidéos simples, comme les premières parties,
+avec plus de plans et plus de fluidité.
 
 **Entrées** (toutes dans `fruit-drama/series/<histoire>/`) :
 - `bible.json` : personnages (visuel EN copié mot pour mot, `positions` sur la planche, `jeu`,
   `voix_grok`), décors, règles d'image, arc, parties publiées ;
 - `casting.png` : la planche casting validée (image1 de chaque prompt qui part de la planche) ;
-- `da.json` : la direction artistique (skill `direction-artistique`). Elle sert aux prompts
-  (style, palette, lumière, cadrages) et aux sous-titres. Si elle manque : `/da <histoire>` d'abord ;
+- `da.json` : la direction artistique, pour les prompts seulement (style, palette, lumière,
+  caméra, durée moyenne, musique). Si elle manque, la proposer à l'utilisateur en une question ;
 - le script de la partie (doc utilisateur, `references/`, ou `episodes/S01E0n/shots.json` pour une
   partie déjà publiée).
 
@@ -55,7 +58,7 @@ réutilisé par un autre plan, jamais de `zoom_punch`, `vitesse` ou `camera` dan
 - une réplique Grok dure ~3 à 5 s : prévoir au moins 5 s de plans entre deux répliques à l'écran
   successives (sinon le son du clip suivant arrive avant la fin de la phrase) ;
 - `texte` de chaque voix = la réplique exacte, avec **un seul mot en MAJUSCULES** (le mot clé,
-  affiché dans la couleur de la DA) ; `fichier: "voix/P<n>-Vxx.wav"` ; ids des voix dans l'ordre.
+  affiché en vert) ; `fichier: "voix/P<n>-Vxx.wav"` ; ids des voix dans l'ordre.
 
 **Durées** : une partie fait **85 à 95 s**, **35 à 45 plans**, durée moyenne = `da.rythme.duree_moyenne`
 (± `tolerance`), chaque plan entre 1,5 et 3,5 s (4 s pour le dernier). Ces chiffres remplacent
@@ -72,22 +75,22 @@ réutilisé par un autre plan, jamais de `zoom_punch`, `vitesse` ou `camera` dan
   s'imposent à tous les décors (c'est Grok qui fait la couleur, pas le montage) ;
 - mouvements de caméra : dans les prompts vidéo, `camera.favoris` en priorité, jamais
   `camera.interdits` ;
-- transitions : seulement `transitions.autorisees`, selon `transitions.regles` (ex. éclair = changement
-  de lieu), au moins `min_eclairs`, au plus `max_flash_blanc` ;
-- son : `musique` du découpage prise dans `son.musique` (`musique_par_defaut` sinon) ; sons
-  signature de la DA écrits dans les `sfx` des plans (`sfx_signature_plan()` de `montage/da.py`) ;
+- `rythme.duree_moyenne` : durée moyenne visée des plans ;
+- `musique` : les dossiers de musique à mettre dans le champ `musique` du découpage ;
 - `signature` : appliquer chaque élément récurrent (ex. « ouverture » = le 1er prompt est un plan
   qui bouge avant la première réplique).
 
-**Format de `decoupage.json`** (lu par `montage/grammaire.py`, ne pas inventer de champ) :
+**Transitions** : rien à écrire. Le monteur met un éclair à chaque changement de `decor` et des
+coupes sèches partout ailleurs. Un même lieu garde exactement le même nom de `decor`.
+
+**Format de `decoupage.json`** (lu par `montage/monte_episode.py`, ne pas inventer de champ) :
 ```json
 {"histoire": "<slug>", "partie": 2,
  "musique": [{"de": 0.0, "a": 30.0, "piste": "epique"}, {"de": 30.0, "a": null, "piste": "tension"}],
  "plans": [
   {"id": "P2-01", "clip": "clips/P2-01.mp4", "duree": 2.2, "type": "ensemble",
    "personnages": ["pato"], "decor": "terrain", "description": "ce qu'on voit, en français",
-   "transition_entree": "coupe", "depart": "planche", "voix": [],
-   "sfx": [{"categorie": "crowd", "debut_dans_plan": 0.0, "gain_db": -6}]},
+   "depart": "planche", "voix": []},
   {"id": "P2-02", "clip": "clips/P2-02.mp4", "duree": 1.5, "type": "gros_plan",
    "personnages": ["celeri"], "decor": "terrain", "depart": "maitre SC1",
    "voix": [{"fichier": "voix/P2-V01.wav", "locuteur": "celeri",
@@ -99,18 +102,16 @@ réutilisé par un autre plan, jamais de `zoom_punch`, `vitesse` ou `camera` dan
  ]}
 ```
 Ici, l'ordre de génération est : #1 P2-01, #2 P2-02, #3 P2-03, #4 clip voix P2-V02.
-Champs optionnels connus : `in` (à éviter : le monteur coupe seul), `transition_entree`
-(coupe / eclair / flash_blanc), `flashback` (le son du clip est coupé), `silence_avant`,
-`overlay` (`{"modele": "score"|"notification"|"horloge", …}`), `sfx` (catégorie = dossier de la
-banque de sons, `debut_dans_plan`, `gain_db`), et dans une voix `debut_dans_plan`, `echo`,
-`hors_champ`. `depart` et `decor` sont lus par prompts.md et ignorés du monteur.
+Champs optionnels : `in` (à éviter : le monteur coupe seul), `flashback` (noir et blanc, son du
+clip coupé — seulement si l'histoire le demande), `silence_avant` (avant une réplique hors champ),
+`titre_carte`, et dans une voix `hors_champ`. `depart` sert à prompts.md.
 
 **Vérification obligatoire avant de livrer** :
 ```bash
 cd fruit-drama && python3 montage/verifie_decoupage.py <histoire> P<n>
 ```
-Zéro erreur exigée (types, durées, comptes, transitions et rythme de la DA, règle bouche, temps
-entre répliques à l'écran, 1 plan = 1 clip, rien qui modifie l'image). Le sous-agent de contrôle
+Zéro erreur exigée (types, durées, nombre de plans, `decor` partout, un mot clé par réplique,
+règle bouche, temps entre répliques, 1 plan = 1 clip, rien qui modifie l'image). Le sous-agent de contrôle
 (étape 3) lit aussi ce rapport.
 
 ## Règle d'or 3 : la bouche et les plans maîtres

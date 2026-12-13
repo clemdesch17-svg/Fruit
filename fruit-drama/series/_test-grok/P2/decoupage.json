@@ -19,7 +19,8 @@
         "pato"
       ],
       "description": "le pneu dans les escaliers",
-      "voix": []
+      "voix": [],
+      "decor": "escaliers"
     },
     {
       "id": "P2-02",
@@ -36,7 +37,8 @@
           "locuteur": "celeri",
           "texte": "Le TALENT gagne des matchs, gamin. Le travail, lui, il gagne des carrières."
         }
-      ]
+      ],
+      "decor": "vestiaire"
     },
     {
       "id": "P2-03",
@@ -47,7 +49,8 @@
         "pato"
       ],
       "description": "contrôle de la poitrine",
-      "voix": []
+      "voix": [],
+      "decor": "vestiaire"
     },
     {
       "id": "P2-04",
@@ -65,7 +68,8 @@
           "locuteur": "pato",
           "texte": "Je m'arrêterai quand ce vieux CON dira mon nom avec respect. Pas avant."
         }
-      ]
+      ],
+      "decor": "salon"
     },
     {
       "id": "P2-05",
@@ -76,7 +80,8 @@
         "pato"
       ],
       "description": "Pato, autre phrase (son = ambiance)",
-      "voix": []
+      "voix": [],
+      "decor": "salon"
     },
     {
       "id": "P2-06",
@@ -93,7 +98,8 @@
           "locuteur": "celeri",
           "texte": "T'es PRÊT, gamin. Six mois que j'attendais de voir ça."
         }
-      ]
+      ],
+      "decor": "terrain"
     },
     {
       "id": "P2-07",
@@ -112,7 +118,8 @@
           "hors_champ": true
         }
       ],
-      "silence_avant": 0.4
+      "silence_avant": 0.4,
+      "decor": "terrain"
     },
     {
       "id": "P2-08",
@@ -129,7 +136,8 @@
           "locuteur": "pato",
           "texte": "Six mois. Plus personne va rire de MOI. Plus jamais."
         }
-      ]
+      ],
+      "decor": "terrain"
     }
   ]
 }

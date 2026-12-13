@@ -1,6 +1,6 @@
 {
  "nom": "foot dramatique",
- "resume": "Drame sportif chaud : soleil couchant et projecteurs de stade, bleu-rouge (FC Potager) contre blanc-or (Real Pépins), mot clé vert, musique épique, éclairs sur les changements de lieu.",
+ "resume": "Drame sportif chaud : soleil couchant et projecteurs de stade, bleu-rouge (FC Potager) contre blanc-or (Real Pépins). Sert aux prompts uniquement.",
  "image": {
   "style": "premium 3D animated movie, Pixar / DreamWorks quality, stylized but very attractive, human-like fruit people, smooth stylized textures, NOT realistic skin, ultra detailed, crisp sharp focus",
   "palette": [
@@ -31,61 +31,16 @@
   "duree_moyenne": 2.3,
   "tolerance": 0.25
  },
- "transitions": {
-  "autorisees": [
-   "coupe",
-   "eclair",
-   "flash_blanc"
-  ],
-  "regles": {
-   "coupe": "par défaut",
-   "eclair": "à chaque changement de lieu, et seulement là",
-   "flash_blanc": "un but ou une révélation : 1 ou 2 par partie"
-  },
-  "min_eclairs": 3,
-  "max_flash_blanc": 2
- },
- "sous_titres": {
-  "police": "Anton",
-  "taille": 134,
-  "couleur_texte": "#FFFFFF",
-  "couleur_mot_cle": "#39FF14",
-  "position": 0.667,
-  "animation": "pop"
- },
- "son": {
-  "musique": [
-   "epique",
-   "tension",
-   "victoire",
-   "triste"
-  ],
-  "musique_par_defaut": "epique",
-  "sfx_signature": [
-   "crowd",
-   "whoosh",
-   "boom",
-   "heartbeat",
-   "impact"
-  ]
- },
- "habillage": {
-  "carte_fin": "PARTIE {n}",
-  "couleur_titre": "#FFD24A",
-  "police_titre": "Anton",
-  "miniature": "gros plan du visage de Pato (ou du héros de la partie), regard intense, projecteurs et coucher de soleil derrière, 3 à 5 mots en Anton blanc contour noir avec le mot clé en vert, fond chaud bleu-rouge contre blanc-or"
- },
+ "musique": [
+  "epique",
+  "tension",
+  "victoire",
+  "triste"
+ ],
  "signature": [
   {
    "type": "ouverture",
    "description": "chaque partie s'ouvre sur un plan EN MOUVEMENT lié au foot (ballon frappé, course, projecteur qui s'allume, crampons) avant la première réplique"
-  },
-  {
-   "type": "son",
-   "quand": "silence_avant",
-   "sfx": "heartbeat",
-   "gain_db": -8,
-   "description": "un battement de cœur sous chaque silence avant une révélation"
   }
  ]
 }

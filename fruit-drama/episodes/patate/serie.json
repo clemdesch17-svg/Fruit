@@ -1,0 +1,11 @@
+{
+  "nom": "Joue comme une patate",
+  "musique": "percussions",
+  "ambiance": "stade",
+  "couleur_mots_cles": "#FFE500",
+  "persos": ["Pato", "Golden", "Céleri", "Maman", "Potager", "Pépins"],
+  "mots_cles": ["patate", "clasico", "bouffon", "minable", "but", "payer", "ménage"],
+  "debruiter": false,
+  "fin_texte": "PARTIE 4 ?",
+  "fin_duree": 1.5
+}

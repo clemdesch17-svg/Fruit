@@ -24,7 +24,7 @@ def norm(m):
 def lire(path):
     items, scene = [], {"n": 0, "lieu": ""}
     for ligne in open(path, encoding="utf-8"):
-        l = ligne.strip()
+        l = re.sub(r"\s*\[\d+[a-z]?\]\s*$", "", ligne.strip())  # « [12] » = n° de plan du doc
         if not l or l.startswith("# ") or l.startswith(">"):
             continue
         if l.startswith("## "):

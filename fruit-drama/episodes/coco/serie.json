@@ -1,0 +1,12 @@
+{
+  "nom": "Le coco qu'elle a jeté (test de la chaîne)",
+  "musique": "tension",
+  "ambiance": "interieur",
+  "couleur_mots_cles": "#FFE500",
+  "persos": ["Coco", "Fraisia", "Pino", "Pruneau"],
+  "mots_cles": ["procuration", "fondation", "douze"],
+  "debruiter": false,
+  "fin_texte": "PARTIE 2 ?",
+  "hook": null,
+  "regles": {}
+}

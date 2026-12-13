@@ -37,3 +37,22 @@ Outil réel de l'utilisateur : Grok Imagine / Grok Image (prompts compatibles Ve
 - [ ] ~~4.~~ abandonné (P1) prompts/LISTE_PLANS.md : plans manquants à générer (nouveau hook « fruit dans le pressoir » + alternatives, retour du Durian au climax…)
 - [ ] ~~5.~~ abandonné (P1) Livrer final.mp4, qa_report.md, publish.md + résumé des changements ; commit + push
 - [x] 6. P2 montée (53,2 s, QA passe) au format ~1 min (rushes/ + LISTE_PLANS + rushes.py/edit.py/qa.py V2 testés dessus) (remplace la proposition 30 s)
+
+## [2026-12-13] CHAÎNE DE MONTAGE « FLUIDE » (prompt utilisateur : clips Grok → épisode ~90 s)
+Plan :
+- [x] Structure : episodes/<serie>_<ep>/{clips,work,out}, assets/{sfx,music,ambiances}, tools/
+- [x] tools/probe.py — inventaire + audio 48 kHz extrait (la vidéo n'est encodée qu'une fois, au rendu)
+- [x] tools/analyse.py — faster-whisper mot par mot, zones mortes (diff d'images), zoom lent (recherche d'échelle), pic de mouvement → work/analyse.json
+- [x] tools/edl.py — règles §2 : cœur du clip, dialogue ±0,15 s, découpe > 4 s (réaction de l'autre en L-cut, sinon punch-in 1,15 max 1/15 s), J/L-cuts alternés, SFX → work/edl.json + out/edl.md (éditable)
+- [x] tools/sound.py — timeline voix (numpy), voix égalisées, lit ambiance + musique avec ducking, SFX, loudnorm 2 passes −14 LUFS / TP −1
+- [x] tools/subs.py — .ass 1-2 mots MAJ, Anton blanc contour noir, mots-clés jaunes, zones sûres
+- [x] tools/render.py — un seul encodage H.264 veryfast crf 18 + AAC 192k
+- [x] tools/qa.py — cibles §4 + planche contact + clips à regénérer → out/rapport.md (code retour ≠ 0 si échec)
+- [x] tools/shotlist.py — script.md → liste de clips Grok 3-6 s + prompts anti-temps-mort
+- [x] 5 skills : montage-fluide, son-tiktok, sous-titres-tiktok, qa-montage, shotlist-grok
+- [x] Test à blanc sur les rushes « Le coco » P3 (17 clips) en attendant l'épisode de l'utilisateur
+- Résultat du test à blanc (17 clips Coco P3, 8 s chacun) : 82,6 s, 42 plans, moy. 1,97 s, synchro OK, −14,1 LUFS, 1er mot 0,15 s.
+  Échecs dus à la matière : 5 plans > 4 s (pas de clip de réaction), 42 < 45 plans, 12 silences (assets/music et assets/ambiances vides).
+  Avec un lit sonore de test (non livré) : 0 silence → la mécanique son marche.
+- [ ] Utilisateur : déposer musiques / ambiances / bruitages libres de droits dans assets/
+- [ ] Utilisateur : donner l'épisode (clips dans episodes/<serie>_<ep>/clips/ + script.md) → run.py, montrer EDL + rapport + planche

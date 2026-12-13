@@ -1,6 +1,6 @@
 ---
 name: fd-edit
-description: Montage d'un épisode fruit drama d'environ 1 minute à partir des rushes de l'utilisateur (episodes/<ID>/rushes/) — inventaire ffprobe, planches 4 i/s à regarder, choix des meilleurs passages et des variantes, coupes dans le mouvement (1-2,5 s), sous-titres fd-captions, coupe nette sur le cliffhanger, edit/montage.md. Scripts rushes.py + edit.py. À utiliser dès que l'utilisateur dépose ou envoie des clips.
+description: (Ancienne méthode, plans choisis à la main via shots.json — pour des clips Grok à monter en ~90 s fluide, utiliser montage-fluide.) Montage d'un épisode fruit drama d'environ 1 minute à partir des rushes de l'utilisateur (episodes/<ID>/rushes/) — inventaire ffprobe, planches 4 i/s à regarder, choix des meilleurs passages et des variantes, coupes dans le mouvement (1-2,5 s), sous-titres fd-captions, coupe nette sur le cliffhanger, edit/montage.md. Scripts rushes.py + edit.py. À utiliser dès que l'utilisateur dépose ou envoie des clips.
 ---
 
 # fd-edit — monter à partir de MES rushes

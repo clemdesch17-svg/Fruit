@@ -3,3 +3,5 @@
 __pycache__/
 fruit-drama/series/*/rendus/_montage/
 fruit-drama/series/*/episodes/*/_montage/
+fruit-drama/episodes/*/work/
+fruit-drama/episodes/*/out/*.mp4
